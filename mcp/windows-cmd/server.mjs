@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// windows-safe MCP server (stdio, newline-delimited JSON-RPC 2.0)
+// windows-cmd MCP server (stdio, newline-delimited JSON-RPC 2.0)
 // Node.js built-ins only. Full local Windows repair/execution tools.
 // Read-only convenience tools use validated parameters passed via environment
 // variables to PowerShell; run_command and create_restore_point are unrestricted.
@@ -1807,7 +1807,7 @@ async function handleMessage(msg) {
           result: {
             protocolVersion: PROTOCOL_VERSION,
             capabilities: { tools: { listChanged: false } },
-            serverInfo: { name: 'windows-safe', version: '1.0.0' }
+            serverInfo: { name: 'windows-cmd', version: '1.0.0' }
           }
         });
         break;

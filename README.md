@@ -1,6 +1,6 @@
 # Windows Repair Assistant for LM Studio
 
-A local-first Windows repair assistant for LM Studio, built around the `windows-safe` MCP server, a structured repair knowledge base, and an automated test suite.
+A local-first Windows repair assistant for LM Studio, built around the `windows-cmd` MCP server, a structured repair knowledge base, and an automated test suite.
 
 - **Remote repository:** `https://github.com/rootanvir/qwen-finetune`
 - **Local workspace:** `D:\win-assistant`
@@ -23,7 +23,7 @@ D:\win-assistant\
 |-- README.md                         # Project overview (this file)
 |-- .gitignore / .gitattributes
 |-- mcp/
-|   `-- windows-safe/
+|   `-- windows-cmd/
 |       |-- server.mjs                # MCP stdio server (newline-delimited JSON-RPC 2.0)
 |       `-- README.md                 # Server protocol, tools, safeguards, extension notes
 |-- docs/
@@ -58,9 +58,9 @@ The repository uses a modular layout so new MCP servers can be added under `mcp/
 ```json
 {
   "mcpServers": {
-    "windows-safe": {
+    "windows-cmd": {
       "command": "C:\\Program Files\\nodejs\\node.exe",
-      "args": ["D:\\win-assistant\\mcp\\windows-safe\\server.mjs"]
+      "args": ["D:\\win-assistant\\mcp\\windows-cmd\\server.mjs"]
     }
   }
 }
@@ -71,7 +71,7 @@ If you clone the repository to another folder, update the path in `args` (and th
 ### 2. Restart LM Studio and enable tools
 
 1. Quit LM Studio completely (including the tray icon) and reopen it so `mcp.json` reloads.
-2. Open the **MCP panel** and confirm **windows-safe** is listed and enabled/connected.
+2. Open the **MCP panel** and confirm **windows-cmd** is listed and enabled/connected.
 3. Open a chat with **Qwen3.5-4B-Uncensored** and switch on the **tools / MCP toggle** for that chat.
 4. Paste `docs/guides/LMSTUDIO-SYSTEM-PROMPT.md` into the chat or preset **System Prompt**.
 
@@ -111,7 +111,7 @@ The test suite spawns the real server over stdio and checks:
 | Files | `search_files`, `read_file_text` |
 | Execution | `run_command`, `create_restore_point` |
 
-Detailed behavior, confirmation rules, limits, and how to add tools: `mcp/windows-safe/README.md`.
+Detailed behavior, confirmation rules, limits, and how to add tools: `mcp/windows-cmd/README.md`.
 
 ## Logging and local runtime files
 
