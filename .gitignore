@@ -1,0 +1,22 @@
+# Runtime logs and temporary files
+logs/*
+!logs/.gitkeep
+tmp-test.txt
+tmp/
+*.tmp
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Local environment / secrets
+.env
+.env.*
+*.local
+
+# OS and editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
