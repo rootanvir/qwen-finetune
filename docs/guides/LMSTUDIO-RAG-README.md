@@ -1,8 +1,8 @@
 # LM Studio Setup: windows-cmd MCP + Repair Docs (RAG)
 
 This folder is a local Windows repair assistant setup for LM Studio with a small 4B model (Qwen3.5-4B-Uncensored). It has two parts:
-1. **windows-cmd MCP server** — live tools that inspect and control this PC (`D:\win-assistant\mcp\windows-cmd\server.mjs`).
-2. **Repair docs** — reference files the model can retrieve in chat (`D:\win-assistant\docs\`, organized into `guides/`, `reference/`, and `sources/`; see `docs/README.md`).
+1. **windows-cmd MCP server** — live tools that inspect and control this PC (`D:\qwen-finetune\mcp\windows-cmd\server.mjs`).
+2. **Repair docs** — reference files the model can retrieve in chat (`D:\qwen-finetune\docs\`, organized into `guides/`, `reference/`, and `sources/`; see `docs/README.md`).
 
 Labels in LM Studio can move slightly between versions; the steps below match recent desktop releases (0.3.x/0.4.x).
 
@@ -17,7 +17,7 @@ Labels in LM Studio can move slightly between versions; the steps below match re
   "mcpServers": {
     "windows-cmd": {
       "command": "C:\\Program Files\\nodejs\\node.exe",
-      "args": ["D:\\win-assistant\\mcp\\windows-cmd\\server.mjs"]
+      "args": ["D:\\qwen-finetune\\mcp\\windows-cmd\\server.mjs"]
     }
   }
 }
@@ -26,9 +26,9 @@ Labels in LM Studio can move slightly between versions; the steps below match re
 Quick sanity checks in PowerShell:
 
 ```powershell
-& 'C:\Program Files\nodejs\node.exe' --check 'D:\win-assistant\mcp\windows-cmd\server.mjs'
-& 'C:\Program Files\nodejs\node.exe' 'D:\win-assistant\mcp\windows-cmd\server.mjs' --check-critical 'Get-Date'          # prints NORMAL
-& 'C:\Program Files\nodejs\node.exe' 'D:\win-assistant\mcp\windows-cmd\server.mjs' --check-critical 'Remove-Item C:\temp\x.txt'  # prints CRITICAL
+& 'C:\Program Files\nodejs\node.exe' --check 'D:\qwen-finetune\mcp\windows-cmd\server.mjs'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs' --check-critical 'Get-Date'          # prints NORMAL
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs' --check-critical 'Remove-Item C:\temp\x.txt'  # prints CRITICAL
 ```
 
 If you edit `mcp.json` in LM Studio's UI instead, keep the same `command` and `args` values and keep valid JSON.
@@ -42,9 +42,9 @@ If you edit `mcp.json` in LM Studio's UI instead, keep the same `command` and `a
 
 1. Open the **MCP** panel (sidebar / Integrations / Developer section; wording varies by version). You should see a server named **windows-cmd**.
 2. If it shows an error or is not listed:
-   - Confirm the `command` path is exactly `C:\Program Files\nodejs\node.exe` and the `args` path is exactly `D:\win-assistant\mcp\windows-cmd\server.mjs`.
-   - Run the server manually from PowerShell to see errors: `& 'C:\Program Files\nodejs\node.exe' 'D:\win-assistant\mcp\windows-cmd\server.mjs'` (it waits for JSON-RPC input; press Ctrl+C to stop).
-   - Check `D:\win-assistant\logs\mcp-calls.log` for calls and errors.
+   - Confirm the `command` path is exactly `C:\Program Files\nodejs\node.exe` and the `args` path is exactly `D:\qwen-finetune\mcp\windows-cmd\server.mjs`.
+   - Run the server manually from PowerShell to see errors: `& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs'` (it waits for JSON-RPC input; press Ctrl+C to stop).
+   - Check `D:\qwen-finetune\logs\mcp-calls.log` for calls and errors.
 3. Make sure the server is enabled (green/connected). Reload or restart LM Studio after changing `mcp.json`.
 
 ## 4. Enable tools for the chat
@@ -64,9 +64,9 @@ If you edit `mcp.json` in LM Studio's UI instead, keep the same `command` and `a
 - Critical commands (Remove-Item, Stop-Service, reg add/delete, shutdown, bcdedit, format, del /f, rd /s, winget uninstall, msiexec /x, Set-ExecutionPolicy, Set-MpPreference, and others) show a native **Yes/No popup** titled "LM Studio wants to run a critical command" before running. Default button is No. `create_restore_point` uses the same popup, then UAC.
 - If you click No, the tool returns "Cancelled by user. Command was not run." If UAC is cancelled, it returns "Elevation cancelled or failed."
 - Non-critical commands (Get-*, ipconfig, ping, winget install, New-Item, mkdir, sfc, DISM /RestoreHealth, Start-Service, etc.) run directly without a popup.
-- Every tools/call is logged to `D:\win-assistant\logs\mcp-calls.log` (timestamp, tool, arguments, exit code, output length, critical/confirmed).
+- Every tools/call is logged to `D:\qwen-finetune\logs\mcp-calls.log` (timestamp, tool, arguments, exit code, output length, critical/confirmed).
 - Some read-only tools need Administrator for full data (BitLocker, restore points, SMART counters, NetSecurity firewall commands). They return a clear "not available" message when access is denied instead of failing silently; use an elevated `run_command` when you need those details.
-- The server works only inside `D:\win-assistant` for its logs/temp files; your commands can of course affect the rest of Windows (that is the point), so review what the model asks to run.
+- The server works only inside `D:\qwen-finetune` for its logs/temp files; your commands can of course affect the rest of Windows (that is the point), so review what the model asks to run.
 
 ## 5. RAG: attach docs to a chat (file search / documents)
 
@@ -82,17 +82,17 @@ LM Studio can retrieve relevant chunks from documents attached to a chat. This n
 ### 5.2 Attach documents/files
 
 1. Start a chat with the chat model loaded.
-2. Use the **attach / paperclip** button (or drag files into the chat window; some versions have "Add documents" or a "Documents / RAG" section) and select files from `D:\win-assistant\docs\`.
+2. Use the **attach / paperclip** button (or drag files into the chat window; some versions have "Add documents" or a "Documents / RAG" section) and select files from `D:\qwen-finetune\docs\`.
 3. Attach these **first** (recommended order):
-   - `D:\win-assistant\docs\reference\windows-commands-reference.md` — master command reference by topic.
-   - `D:\win-assistant\docs\reference\troubleshooting-playbooks.md` — 46 symptom->diagnostic->fix playbooks.
+   - `D:\qwen-finetune\docs\reference\windows-commands-reference.md` — master command reference by topic.
+   - `D:\qwen-finetune\docs\reference\troubleshooting-playbooks.md` — 46 symptom->diagnostic->fix playbooks.
 4. Wait until LM Studio finishes parsing/chunking/indexing (document/chunk count appears). If prompted for an embedding model, choose **nomic-embed-text**.
 5. Keep the **retrieval / file-search (RAG) toggle** for the chat enabled.
 6. Ask a test question that requires the docs: "According to troubleshooting-playbooks.md, list the first three read-only diagnostics for a DNS failure." The answer should reflect the attached doc.
 
 ### 5.3 Attaching folders
 
-- You can drag a **folder** (e.g., `D:\win-assistant\docs\sources\web`) into the chat if your LM Studio version supports folder drops; it will try to add supported files inside. Start with single files instead of the whole folder so a 4B model is not overwhelmed.
+- You can drag a **folder** (e.g., `D:\qwen-finetune\docs\sources\web`) into the chat if your LM Studio version supports folder drops; it will try to add supported files inside. Start with single files instead of the whole folder so a 4B model is not overwhelmed.
 - `.md`, `.txt`, and text-based formats are best. `docs\sources\official-help\*.cab` files are compressed offline PowerShell help packages, not readable documents for RAG — do not attach `.cab` files. `docs\sources\web\*.md` are plain markdown and can be attached selectively.
 - If folder attach is unavailable, attach individual files or paste the relevant section into the chat.
 
@@ -115,7 +115,7 @@ Keep retrieval simple and focused; too many documents dilute results:
 
 ## 6. Set the system prompt
 
-1. Open the chat or model preset settings and paste the contents of `D:\win-assistant\docs\guides\LMSTUDIO-SYSTEM-PROMPT.md` into the **System Prompt** field.
+1. Open the chat or model preset settings and paste the contents of `D:\qwen-finetune\docs\guides\LMSTUDIO-SYSTEM-PROMPT.md` into the **System Prompt** field.
 2. Save the preset so it applies to repair chats.
 3. Start with a simple prompt ("My Wi-Fi keeps disconnecting, please diagnose it") and let the model follow the loop: diagnose -> hypothesis -> smallest fix -> verify.
 
@@ -145,5 +145,5 @@ A Yes/No popup should appear; if you click No, the model should say the command 
 | Popup/UAC cancelled | Nothing critical ran (or elevation failed); ask the user before retrying. |
 | RAG can't find info | Confirm docs attached and indexed, embedding model `nomic-embed-text` downloaded/selected, retrieval toggle on; reduce to 2-3 relevant docs; read the relevant doc section and quote it. |
 | nomic-embed-text missing | Re-download it in LM Studio model search; RAG needs an embedding model. |
-| Logs / cleanup | Call log: `D:\win-assistant\logs\mcp-calls.log`; temporary run files live only under `D:\win-assistant\logs\tmp` and are cleaned after each call. Run the automated tests with `node D:\win-assistant\tests\test-mcp.mjs`. |
+| Logs / cleanup | Call log: `D:\qwen-finetune\logs\mcp-calls.log`; temporary run files live only under `D:\qwen-finetune\logs\tmp` and are cleaned after each call. Run the automated tests with `node D:\qwen-finetune\tests\test-mcp.mjs`. |
 | Backup of LM Studio config | Original `mcp.json` saved at `C:\Users\t4nv1r\.lmstudio\mcp.json.bak`. |

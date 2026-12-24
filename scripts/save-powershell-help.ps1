@@ -8,7 +8,7 @@
     reported and do not abort the remaining modules.
 
 .EXAMPLE
-    powershell -NoProfile -ExecutionPolicy Bypass -File D:\win-assistant\scripts\save-powershell-help.ps1
+    powershell -NoProfile -ExecutionPolicy Bypass -File D:\qwen-finetune\scripts\save-powershell-help.ps1
 #>
 [CmdletBinding()]
 param(

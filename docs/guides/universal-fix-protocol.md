@@ -222,6 +222,6 @@ Status: FIXED / NOT FIXED (next step) / BLOCKED (<reason>, manual steps + what t
 - File/completion tools: `run_command` executes arbitrary PowerShell/cmd. Critical commands show a Yes/No popup; **only** the commands listed in the server's rule trigger it. Non-critical commands run directly. Do not split a critical action into several non-critical commands to avoid the popup — that defeats the safeguard.
 - Always ask in chat before any critical or irreversible action if you are unsure; explain the risk and the undo.
 - Never disable Windows Firewall/Defender as a "fix"; add a scoped rule/exclusion only with a clear reason and the user's consent.
-- Never edit `C:\Users\t4nv1r\.lmstudio\models`, LM Studio's model files, or unrelated personal files. The MCP server writes only to `D:\win-assistant\logs` (log and temporary run files).
+- Never edit `C:\Users\t4nv1r\.lmstudio\models`, LM Studio's model files, or unrelated personal files. The MCP server writes only to `D:\qwen-finetune\logs` (log and temporary run files).
 - Do not install third-party "cleaner", "optimizer", or "driver updater" tools; use built-in Windows tools and official vendor/Microsoft sources.
 - When instructions require a Microsoft download (ISO, Update Catalog KB, driver), treat it as a manual step for the user unless a command documented in the reference covers it.

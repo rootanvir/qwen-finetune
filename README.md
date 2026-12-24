@@ -1,9 +1,9 @@
-# Windows Repair Assistant for LM Studio
+# qwen-finetune - Windows Repair Assistant for LM Studio
 
-A local-first Windows repair assistant for LM Studio, built around the `windows-cmd` MCP server, a structured repair knowledge base, and an automated test suite.
+`qwen-finetune` is a local-first Windows repair assistant for LM Studio, built around the `windows-cmd` MCP server, a structured repair knowledge base, and an automated test suite. The repository is also the workspace for the Qwen fine-tuning work; future datasets, training configs, and model notes can be added as top-level folders without disturbing the assistant runtime.
 
 - **Remote repository:** `https://github.com/rootanvir/qwen-finetune`
-- **Local workspace:** `D:\win-assistant`
+- **Local workspace:** `D:\qwen-finetune`
 - **Target model:** Qwen3.5-4B-Uncensored (GGUF) in LM Studio
 - **Runtime:** Node.js built-ins only (no `npm install`, no third-party packages) + Windows PowerShell 5.1
 
@@ -19,7 +19,7 @@ A local-first Windows repair assistant for LM Studio, built around the `windows-
 ## Repository layout
 
 ```text
-D:\win-assistant\
+D:\qwen-finetune\
 |-- README.md                         # Project overview (this file)
 |-- .gitignore / .gitattributes
 |-- mcp/
@@ -60,7 +60,7 @@ The repository uses a modular layout so new MCP servers can be added under `mcp/
   "mcpServers": {
     "windows-cmd": {
       "command": "C:\\Program Files\\nodejs\\node.exe",
-      "args": ["D:\\win-assistant\\mcp\\windows-cmd\\server.mjs"]
+      "args": ["D:\\qwen-finetune\\mcp\\windows-cmd\\server.mjs"]
     }
   }
 }
@@ -86,7 +86,7 @@ Full instructions, test prompts, and troubleshooting: `docs/guides/LMSTUDIO-RAG-
 ## Testing
 
 ```powershell
-& 'C:\Program Files\nodejs\node.exe' 'D:\win-assistant\tests\test-mcp.mjs'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\tests\test-mcp.mjs'
 ```
 
 The test suite spawns the real server over stdio and checks:
@@ -117,16 +117,16 @@ Detailed behavior, confirmation rules, limits, and how to add tools: `mcp/window
 
 - Every `tools/call` is appended to `logs/mcp-calls.log` as a JSON line: `timestamp`, `tool`, `args`, `exitCode`, `outputLength`, `critical`, `confirmed` (plus `note` for cancellations/timeouts/errors).
 - Temporary run directories and battery reports live under `logs/tmp/` and are deleted after each call. Both `logs/mcp-calls.log` and `logs/tmp/` are git-ignored.
-- The server writes only inside `D:\win-assistant\logs`; `run_command` can of course affect the rest of Windows by design.
+- The server writes only inside `D:\qwen-finetune\logs`; `run_command` can of course affect the rest of Windows by design.
 
 ## Regenerating documentation
 
 ```powershell
 # Re-download the 40 official Microsoft Learn pages into docs\sources\web
-& 'C:\Program Files\nodejs\node.exe' 'D:\win-assistant\scripts\fetch-learn-docs.mjs'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\scripts\fetch-learn-docs.mjs'
 
 # Rebuild offline PowerShell help into docs\sources\official-help (120 s timeout per module attempt)
-powershell -NoProfile -ExecutionPolicy Bypass -File 'D:\win-assistant\scripts\save-powershell-help.ps1'
+powershell -NoProfile -ExecutionPolicy Bypass -File 'D:\qwen-finetune\scripts\save-powershell-help.ps1'
 ```
 
 `fetch-learn-docs.mjs` only sends GET requests to `learn.microsoft.com`; it drops any redirect that leaves that host. `save-powershell-help.ps1` uses `Save-Help` and reports per-module status.

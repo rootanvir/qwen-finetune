@@ -4,18 +4,18 @@
 
 - **Protocol version:** `2024-11-05`
 - **Methods:** `initialize`, `notifications/initialized` (notification, no response), `ping`, `tools/list`, `tools/call`
-- **Runtime files:** logs in `D:\win-assistant\logs\mcp-calls.log`; per-call temporary files under `D:\win-assistant\logs\tmp\` (removed after each call)
+- **Runtime files:** logs in `D:\qwen-finetune\logs\mcp-calls.log`; per-call temporary files under `D:\qwen-finetune\logs\tmp\` (removed after each call)
 - **Node path on this PC:** `C:\Program Files\nodejs\node.exe`
 
 ## Run manually
 
 ```powershell
 # Start the stdio server (waits for JSON-RPC lines; Ctrl+C to stop)
-& 'C:\Program Files\nodejs\node.exe' 'D:\win-assistant\mcp\windows-cmd\server.mjs'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs'
 
 # Test the critical-command classifier without starting the server
-& 'C:\Program Files\nodejs\node.exe' 'D:\win-assistant\mcp\windows-cmd\server.mjs' --check-critical 'Get-Date'
-& 'C:\Program Files\nodejs\node.exe' 'D:\win-assistant\mcp\windows-cmd\server.mjs' --check-critical 'Remove-Item C:\temp\x.txt'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs' --check-critical 'Get-Date'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs' --check-critical 'Remove-Item C:\temp\x.txt'
 ```
 
 Example LM Studio `mcp.json` entry:
@@ -25,7 +25,7 @@ Example LM Studio `mcp.json` entry:
   "mcpServers": {
     "windows-cmd": {
       "command": "C:\\Program Files\\nodejs\\node.exe",
-      "args": ["D:\\win-assistant\\mcp\\windows-cmd\\server.mjs"]
+      "args": ["D:\\qwen-finetune\\mcp\\windows-cmd\\server.mjs"]
     }
   }
 }

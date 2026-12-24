@@ -47,7 +47,7 @@ Notes:
 # List (including hidden/system)
 Get-ChildItem -Force; Get-ChildItem -Recurse -File -ErrorAction SilentlyContinue
 # Change location
-Set-Location 'D:\win-assistant'
+Set-Location 'D:\qwen-finetune'
 # Test and inspect
 Test-Path 'C:\Windows\System32\drivers\etc\hosts'; Get-Item 'C:\Windows\notepad.exe' | Select-Object FullName, Length, CreationTime, LastWriteTime, VersionInfo
 (Get-Item 'C:\Windows\notepad.exe').VersionInfo | Select-Object FileVersion, ProductVersion, CompanyName, FileDescription
@@ -75,7 +75,7 @@ Select-String -LiteralPath 'C:\Windows\System32\drivers\etc\hosts' -Pattern '^[^
 ```
 ```cmd
 dir /a
-cd /d D:\win-assistant
+cd /d D:\qwen-finetune
 mkdir C:\Temp\Test
 robocopy C:\Source C:\Dest /E /COPY:DAT /R:2 /W:2 /LOG+:C:\Temp\robocopy.log
 findstr /n /i "error" C:\Temp\Test\notes.txt
@@ -103,7 +103,7 @@ Get-ChildItem 'C:\Users\t4nv1r' -Recurse -File -ErrorAction SilentlyContinue |
 Get-ChildItem 'C:\Logs' -Filter '*.log' -Recurse -File -ErrorAction SilentlyContinue |
   Select-String -Pattern 'timeout|failed' -List | Select-Object Path, LineNumber, Line
 # Content search only in text-like files
-Get-ChildItem 'D:\win-assistant' -Recurse -File -Include '*.md','*.txt','*.ps1','*.log' -ErrorAction SilentlyContinue |
+Get-ChildItem 'D:\qwen-finetune' -Recurse -File -Include '*.md','*.txt','*.ps1','*.log' -ErrorAction SilentlyContinue |
   Select-String -Pattern 'Restore-Computer'
 # Search in the registry (slow; narrow the path first)
 Get-ChildItem 'HKCU:\Software' -Recurse -ErrorAction SilentlyContinue |

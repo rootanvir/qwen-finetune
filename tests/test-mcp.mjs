@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Automated tests for D:\win-assistant\mcp\windows-cmd\server.mjs.
+// Automated tests for D:\qwen-finetune\mcp\windows-cmd\server.mjs.
 // Never calls a critical command and never triggers a confirmation dialog.
 
 import { spawn, spawnSync } from 'node:child_process';
@@ -8,7 +8,7 @@ import os from 'node:os';
 import path from 'node:path';
 import readline from 'node:readline';
 
-const BASE = 'D:\\win-assistant';
+const BASE = 'D:\\qwen-finetune';
 const SERVER = path.join(BASE, 'mcp', 'windows-cmd', 'server.mjs');
 const DOCS = path.join(BASE, 'docs');
 const GUIDES = path.join(DOCS, 'guides');
@@ -176,7 +176,7 @@ function checkDocsAndConfig() {
   const entry = mcp && mcp.mcpServers ? mcp.mcpServers['windows-cmd'] : null;
   check('mcp.json: command and args exact',
     !!entry && entry.command === 'C:\\Program Files\\nodejs\\node.exe' &&
-    Array.isArray(entry.args) && entry.args.length === 1 && entry.args[0] === 'D:\\win-assistant\\mcp\\windows-cmd\\server.mjs',
+    Array.isArray(entry.args) && entry.args.length === 1 && entry.args[0] === 'D:\\qwen-finetune\\mcp\\windows-cmd\\server.mjs',
     entry ? JSON.stringify(entry) : 'missing');
   let bak = null;
   try { bak = JSON.parse(fs.readFileSync(MCP_BAK, 'utf8')); } catch (e) { bak = null; }
@@ -413,7 +413,7 @@ async function main() {
 
     // non-critical write runs WITHOUT dialog and creates the file
     let writeCallPassed = false;
-    const writeCmd = "New-Item -ItemType File -Path 'D:\\win-assistant\\tmp-test.txt' -Force";
+    const writeCmd = "New-Item -ItemType File -Path 'D:\\qwen-finetune\\tmp-test.txt' -Force";
     try {
       const { resp: rw } = await callTool('run_command', { command: writeCmd }, 45000);
       const tw = resultText(rw);
@@ -509,7 +509,7 @@ async function main() {
   cliCheck('Get-Volume | Format-List', 'NORMAL', '"Get-Volume | Format-List"');
   cliCheck('ipconfig /all', 'NORMAL');
   cliCheck('winget install Git.Git', 'NORMAL');
-  cliCheck("New-Item -ItemType File -Path 'D:\\win-assistant\\tmp-test.txt' -Force", 'NORMAL', 'New-Item ...');
+  cliCheck("New-Item -ItemType File -Path 'D:\\qwen-finetune\\tmp-test.txt' -Force", 'NORMAL', 'New-Item ...');
   cliCheck('mkdir C:\\Temp\\Test', 'NORMAL');
   cliCheck('sfc /scannow', 'NORMAL');
   cliCheck('DISM /Online /Cleanup-Image /RestoreHealth', 'NORMAL');

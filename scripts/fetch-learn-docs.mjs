@@ -148,7 +148,7 @@ async function fetchPage(slug, url) {
     method: 'GET',
     redirect: 'follow',
     headers: {
-      'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) win-assistant-doc-fetch/1.0',
+      'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) qwen-finetune-doc-fetch/1.0',
       'accept': 'text/html,application/xhtml+xml'
     },
     signal: AbortSignal.timeout(30000)
