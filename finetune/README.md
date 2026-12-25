@@ -1,4 +1,4 @@
-# Win-CMD Qwen3.5-4B fine-tune (from today's 1400-case test results)
+# Cross-OS (Windows/Linux/macOS) System Admin Qwen3.5-4B fine-tune
 
 ## Why this must run on Kaggle / cloud GPU
 - This laptop has **no NVIDIA CUDA GPU** (AMD Ryzen 5 5500U + Radeon iGPU, 15.4 GB RAM).
@@ -9,30 +9,31 @@
 ## What's in this folder
 | File | Purpose |
 |---|---|
-| `dataset/train.jsonl` | 1,416 training examples (`messages`: system/user/assistant) — Windows + Linux/macOS gaps |
-| `dataset/val.jsonl` | 75 validation examples |
-| `dataset/all.jsonl` | all 1,491 examples |
-| `dataset/stats.json` | counts, sources, hashes |
-| `build-dataset.mjs` | dataset builder (re-runnable from test results) |
-| `train_qlora_kaggle.py` | Unsloth + LoRA training script for Kaggle |
-| `win-cmd-qlora-kaggle.ipynb` | ready Kaggle notebook |
-| `win-cmd-qa-dataset.zip` | upload this as a Kaggle Dataset ("win-cmd-qa") |
+| `cross-os-sysadmin-qa-dataset.zip` | upload this as a Kaggle Dataset (`cross-os-sysadmin-qa`) |
+| `cross-os-sysadmin-qlora-kaggle.ipynb` | upload/import as the Kaggle notebook |
+| `README.md` | instructions |
 
-## Dataset composition (1,491 examples; non-overlapping design)
+Dataset source files, the builder, and the standalone training script are kept in `scripts\finetune-source\` (`dataset\train.jsonl`, `val.jsonl`, `all.jsonl`, `stats.json`, `build-dataset.mjs`, `train_qlora_kaggle.py`).
+
+## Dataset composition (1,859 examples; non-overlapping design)
 - 1,210 passing answers from the 1400-case Windows knowledge test (cleaned)
 - 24 manually audited valid answers from that test
 - 67 passing Windows answers from the earlier 100-case test
 - **113 curated Windows corrections**: Event IDs, BSOD stop codes, recovery cmdlets (`Checkpoint-Computer`, `Enable-ComputerRestore`, `Restore-Computer`, `reagentc`), BitLocker cmdlets, partitions/storage, WMI classes, `ms-settings:` URIs, GUI shortcuts, service startup type, `Disable-LocalUser`, DNS/firewall cmdlets, PowerShell basics.
 - **110 gap-only Linux/macOS additions** — no overlap with common commands the base model already knows: `du -sh .`, `networksetup -listallhardwareports`, less-common Linux admin (`ss -tulpn`, `lsof -i :port`, `journalctl` flags, `resolvectl`, `ufw`/`firewall-cmd`/`nft`, `lsblk -f`, `smartctl`, `fsck`, `dpkg -S`/`rpm -qf`, `dmesg -T`, `hostnamectl`, `crontab`), macOS admin (`launchctl`, `diskutil`, `hdiutil`, `pmset`, `caffeinate`, `defaults`, `log show`/`log stream`, `mdfind`/`mdls`, `pbcopy`/`pbpaste`, `xattr`, `system_profiler`, `softwareupdate`, `xcode-select`, `spctl`, `csrutil`, `brew` casks/services, `dscl`/`sysadminctl`, `systemsetup`, `scutil`, `networksetup`), and BSD-vs-GNU differences (`sed -i ''`, `date -v`, `stat -f`, `realpath`, `chflags`).
 
-> Note: this is a small SFT set (~1.3k). It teaches syntax/format and patches common mistakes; evaluate on the 70-example validation split and re-run the 190 failed test cases after training.
+- **141 Linux full-system additions** — system info, files/permissions/ACLs, disks/LVM/RAID/LUKS/SMART, processes/services, systemd/journald, users, networking, firewall/security, apt/dnf/yum/rpm/pacman/snap/flatpak, cron/systemd timers/boot, and shell execution/chaining.
+- **142 macOS full-system additions** — system info, files/xattrs/ACLs, diskutil/APFS/hdiutil/Time Machine, launchd/brew services, processes, users/Directory Services, networksetup/scutil/pf/socketfilterfw, codesign/spctl/pkgutil/softwareupdate/brew, unified logs, and shell/AppleScript execution.
+- **86 multi-command / chaining additions** — one command line or script combining several steps using PowerShell `;`, `|`, variables (`$x = ...; ... $x`) and `$(...)`, `ForEach-Object`, cmd `for /f` / `&&` / `|`, Linux/macOS `xargs` and command substitution. Teaches the model to combine work in one call and feed one command's output into the next command.
+
+> Note: this is an SFT set (~1.9k). It teaches syntax/format and patches common mistakes; evaluate on the 93-example validation split and re-run the 190 failed test cases after training.
 
 ## Kaggle steps (free GPU)
-1. Create a Kaggle account → **Datasets → New Dataset** → upload `win-cmd-qa-dataset.zip` → name it `win-cmd-qa`.
+1. Create a Kaggle account → **Datasets → New Dataset** → upload `cross-os-sysadmin-qa-dataset.zip` → name it `cross-os-sysadmin-qa`.
 2. Create a **New Notebook**:
-   - Add the `win-cmd-qa` dataset as Input.
+   - Add the `cross-os-sysadmin-qa` dataset as Input.
    - Settings → Accelerator → **GPU T4 x2** (or P100/L4 if available), Internet **On**.
-3. Copy the cells from `win-cmd-qlora-kaggle.ipynb` (or upload `train_qlora_kaggle.py` into `/kaggle/working/` and run it).
+3. Upload/import `cross-os-sysadmin-qlora-kaggle.ipynb` and run it (standalone script: `scripts\finetune-source\train_qlora_kaggle.py`).
 4. Default run = 16-bit LoRA (`load_in_16bit=True`) on `Qwen/Qwen3.5-4B`.
    - If you get CUDA OOM → set environment `USE_4BIT=1` (4-bit QLoRA; Unsloth warns Qwen3.5 prefers 16-bit).
    - To also export `q4_k_m` GGUF on Kaggle: `SAVE_GGUF=1` (takes extra time; Kaggle CPU conversion may be slow).

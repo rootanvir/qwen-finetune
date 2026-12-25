@@ -20,3 +20,7 @@ Desktop.ini
 .DS_Store
 .vscode/
 .idea/
+
+# Local model artifacts (not committed)
+model-out/
+*.gguf

@@ -1,4 +1,4 @@
-# Fine-tune Qwen3.5-4B on today's Windows knowledge dataset with Unsloth + LoRA.
+# Fine-tune Qwen3.5-4B on the cross-OS (Windows/Linux/macOS) system admin dataset with Unsloth + LoRA.
 # Designed for a Kaggle notebook (GPU T4 x2 / P100 / L4). Run every cell top-to-bottom.
 # Env options:
 #   USE_4BIT=1   -> use 4-bit QLoRA (fallback if 16-bit LoRA OOMs on 16 GB T4; Unsloth notes Qwen3.5 prefers 16-bit)
@@ -14,11 +14,26 @@ from unsloth import FastLanguageModel
 from trl import SFTConfig, SFTTrainer
 
 # ----------------------------- paths -----------------------------
-DATASET_DIR = Path(os.environ.get("DATASET_DIR", "/kaggle/input/win-cmd-qa"))
+DATASET_DIR = Path(os.environ.get("DATASET_DIR", "/kaggle/input/cross-os-sysadmin-qa"))
+if not (DATASET_DIR / "train.jsonl").exists():
+    # Kaggle mounts attached datasets under /kaggle/input/<slug>; find the folder
+    # containing both train.jsonl and val.jsonl in case the slug/mount differs.
+    input_root = Path("/kaggle/input")
+    candidates = sorted(p.parent for p in input_root.rglob("train.jsonl")
+                        if (p.parent / "val.jsonl").exists()) if input_root.exists() else []
+    if not candidates:
+        raise FileNotFoundError(
+            "train.jsonl not found under /kaggle/input; attach the cross-os-sysadmin-qa dataset"
+        )
+    DATASET_DIR = candidates[0]
+print("Using DATASET_DIR:", DATASET_DIR, flush=True)
+print("Dataset files:", sorted(p.name for p in DATASET_DIR.iterdir()), flush=True)
+if not (DATASET_DIR / "val.jsonl").exists():
+    raise FileNotFoundError(f"val.jsonl not found in {DATASET_DIR}")
 OUT_DIR = Path(os.environ.get("OUT_DIR", "/kaggle/working/finetuned"))
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-MODEL_NAME = os.environ.get("MODEL_NAME", "Qwen/Qwen3.5-4B")
+MODEL_NAME = os.environ.get("MODEL_NAME", "DreamFast/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive-Safetensor-Benchmark")
 USE_4BIT = os.environ.get("USE_4BIT", "0") == "1"
 SAVE_GGUF = os.environ.get("SAVE_GGUF", "0") == "1"
 MAX_SEQ_LENGTH = int(os.environ.get("MAX_SEQ_LENGTH", "1024"))
@@ -115,13 +130,17 @@ samples = [
     "What does Windows Event ID 4740 mean? Answer in one short line.",
     "List available System Restore points in PowerShell.",
     "Disable the local user account alice using PowerShell.",
+    "Show the top 5 processes by memory with name and MB in one PowerShell command.",
+    "Resolve example.com to an IP address and ping that IP in one PowerShell command.",
+    "On Linux, show the PID listening on port 8080 and pass it to ps using xargs in one command.",
+    "On macOS, show the SHA-256 hash of ~/Downloads/file.zip.",
 ]
 for q in samples:
     msgs = [
         {"role": "system", "content": "You are a precise Windows system administration expert. Reply with only the exact command(s) or a short direct answer."},
         {"role": "user", "content": q},
     ]
-    inputs = tokenizer.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, return_tensors="pt").to("cuda")
+    inputs = tokenizer.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, enable_thinking=False, return_tensors="pt").to("cuda")
     out = model.generate(input_ids=inputs, max_new_tokens=64, do_sample=False, temperature=0.0)
     text = tokenizer.decode(out[0][inputs.shape[1]:], skip_special_tokens=True)
     print("Q:", q)
