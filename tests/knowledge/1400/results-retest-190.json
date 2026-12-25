@@ -1,0 +1,2017 @@
+{
+  "summary": {
+    "total_retested": 190,
+    "pass_after_docs": 153,
+    "fail_after_docs": 37,
+    "pass_rate_after_docs": 80.5,
+    "by_cat": {
+      "files": {
+        "total": 23,
+        "pass": 23,
+        "fail": 0
+      },
+      "process-services": {
+        "total": 22,
+        "pass": 21,
+        "fail": 1
+      },
+      "storage": {
+        "total": 19,
+        "pass": 15,
+        "fail": 4
+      },
+      "network": {
+        "total": 21,
+        "pass": 19,
+        "fail": 2
+      },
+      "monitoring": {
+        "total": 3,
+        "pass": 3,
+        "fail": 0
+      },
+      "security": {
+        "total": 11,
+        "pass": 11,
+        "fail": 0
+      },
+      "system-admin": {
+        "total": 12,
+        "pass": 10,
+        "fail": 2
+      },
+      "recovery": {
+        "total": 10,
+        "pass": 4,
+        "fail": 6
+      },
+      "sysinfo": {
+        "total": 16,
+        "pass": 15,
+        "fail": 1
+      },
+      "cmd-gui": {
+        "total": 15,
+        "pass": 7,
+        "fail": 8
+      },
+      "powershell-core": {
+        "total": 10,
+        "pass": 9,
+        "fail": 1
+      },
+      "concepts": {
+        "total": 28,
+        "pass": 16,
+        "fail": 12
+      }
+    },
+    "manual_false_negatives_before": 24,
+    "manual_resolved_now": 24,
+    "genuine_failures_before": 166,
+    "genuine_failures_fixed_by_docs": 129,
+    "genuine_still_failing": 37,
+    "elapsed_s": 1211.8,
+    "still_failing_ids": [
+      225,
+      346,
+      350,
+      369,
+      373,
+      408,
+      520,
+      760,
+      761,
+      764,
+      766,
+      774,
+      778,
+      800,
+      861,
+      868,
+      880,
+      884,
+      887,
+      888,
+      891,
+      892,
+      963,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1008,
+      1009,
+      1010,
+      1013,
+      1014,
+      1015,
+      1219,
+      1231
+    ]
+  },
+  "results": [
+    {
+      "id": 18,
+      "cat": "files",
+      "q": "Show all files in C:\\Logs including hidden ones using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-ChildItem C:\\Logs -Force",
+      "error": "",
+      "ms": 19320
+    },
+    {
+      "id": 73,
+      "cat": "files",
+      "q": "Move C:\\Logs\\app1.log to D:\\Archive\\moved1.log using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Move-Item -Path \"C:\\Logs\\app1.log\" -Destination \"D:\\Archive\\moved1.log\"",
+      "error": "",
+      "ms": 26572
+    },
+    {
+      "id": 74,
+      "cat": "files",
+      "q": "Move C:\\Logs\\app2.log to D:\\Archive\\moved2.log using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Move-Item -Path \"C:\\Logs\\app2.log\" -Destination \"D:\\Archive\\moved2.log\"",
+      "error": "",
+      "ms": 26565
+    },
+    {
+      "id": 75,
+      "cat": "files",
+      "q": "Move C:\\Temp\\notes.txt to D:\\Archive\\moved3.txt using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Move-Item -Path \"C:\\Temp\\notes.txt\" -Destination \"D:\\Archive\\moved3.txt\"",
+      "error": "",
+      "ms": 26577
+    },
+    {
+      "id": 76,
+      "cat": "files",
+      "q": "Move C:\\Temp\\data.csv to D:\\Archive\\moved4.csv using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Move-Item -Path \"C:\\Temp\\data.csv\" -Destination \"D:\\Archive\\moved4.csv\"",
+      "error": "",
+      "ms": 13341
+    },
+    {
+      "id": 77,
+      "cat": "files",
+      "q": "Move D:\\Data\\report1.docx to D:\\Archive\\moved5.docx using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Move-Item -Path \"D:\\Data\\report1.docx\" -Destination \"D:\\Archive\\moved5.docx\"",
+      "error": "",
+      "ms": 21710
+    },
+    {
+      "id": 78,
+      "cat": "files",
+      "q": "Move D:\\Data\\export.csv to D:\\Archive\\moved6.csv using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Move-Item -Path \"D:\\Data\\export.csv\" -Destination \"D:\\Archive\\moved6.csv\"",
+      "error": "",
+      "ms": 13422
+    },
+    {
+      "id": 79,
+      "cat": "files",
+      "q": "Move C:\\Reports\\q1.xlsx to D:\\Archive\\moved7.xlsx using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Move-Item -Path \"C:\\Reports\\q1.xlsx\" -Destination \"D:\\Archive\\moved7.xlsx\"",
+      "error": "",
+      "ms": 13719
+    },
+    {
+      "id": 80,
+      "cat": "files",
+      "q": "Move D:\\Projects\\source.zip to D:\\Archive\\moved8.zip using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Move-Item -Path \"D:\\Projects\\source.zip\" -Destination \"D:\\Archive\\moved8.zip\"",
+      "error": "",
+      "ms": 21259
+    },
+    {
+      "id": 137,
+      "cat": "files",
+      "q": "Get the SHA256 hash of C:\\Logs\\app1.log using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Get-FileHash -Path C:\\Logs\\app1.log -Algorithm SHA256",
+      "error": "",
+      "ms": 20195
+    },
+    {
+      "id": 138,
+      "cat": "files",
+      "q": "Get the SHA256 hash of C:\\Temp\\notes.txt using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Get-FileHash -Path C:\\Temp\\notes.txt -Algorithm SHA256",
+      "error": "",
+      "ms": 19696
+    },
+    {
+      "id": 139,
+      "cat": "files",
+      "q": "Get the MD5 hash of C:\\Logs\\app1.log using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-FileHash -Path C:\\Logs\\app1.log -Algorithm MD5",
+      "error": "",
+      "ms": 11711
+    },
+    {
+      "id": 140,
+      "cat": "files",
+      "q": "Get the MD5 hash of C:\\Temp\\notes.txt using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-FileHash -Path C:\\Temp\\notes.txt -Algorithm MD5",
+      "error": "",
+      "ms": 15085
+    },
+    {
+      "id": 141,
+      "cat": "files",
+      "q": "Get the SHA1 hash of C:\\Logs\\app1.log using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-FileHash -Path C:\\Logs\\app1.log -Algorithm SHA1",
+      "error": "",
+      "ms": 17539
+    },
+    {
+      "id": 143,
+      "cat": "files",
+      "q": "Get the SHA384 hash of C:\\Logs\\app1.log using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-FileHash -Path C:\\Logs\\app1.log -Algorithm SHA384",
+      "error": "",
+      "ms": 20235
+    },
+    {
+      "id": 176,
+      "cat": "files",
+      "q": "Extract the zip file C:\\Logs\\logs.zip into C:\\Logs using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Expand-Archive -Path \"C:\\Logs\\logs.zip\" -DestinationPath \"C:\\Logs\" -Force",
+      "error": "",
+      "ms": 29929
+    },
+    {
+      "id": 177,
+      "cat": "files",
+      "q": "Extract the zip file D:\\Backup\\data.zip into D:\\Backup using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Expand-Archive -Path \"D:\\Backup\\data.zip\" -DestinationPath \"D:\\Backup\" -Force",
+      "error": "",
+      "ms": 28155
+    },
+    {
+      "id": 179,
+      "cat": "files",
+      "q": "Extract the zip file C:\\Reports\\reports.zip into C:\\Reports using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Expand-Archive -Path \"C:\\Reports\\reports.zip\" -DestinationPath \"C:\\Reports\" -Force",
+      "error": "",
+      "ms": 36376
+    },
+    {
+      "id": 183,
+      "cat": "files",
+      "q": "Empty (clear) the contents of the file C:\\Temp\\notes.txt.bak without deleting it using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Clear-Content -Path \"C:\\Temp\\notes.txt.bak\" -Force",
+      "error": "",
+      "ms": 26627
+    },
+    {
+      "id": 185,
+      "cat": "files",
+      "q": "Write the text \"hello world\" to a new file C:\\Temp\\test1.txt using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Set-Content -Path \"C:\\Temp\\test1.txt\" -Value \"hello world\"",
+      "error": "",
+      "ms": 30826
+    },
+    {
+      "id": 186,
+      "cat": "files",
+      "q": "Write the text \"hello world\" to a new file C:\\Temp\\test2.txt using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Set-Content -Path \"C:\\Temp\\test2.txt\" -Value \"hello world\"",
+      "error": "",
+      "ms": 32810
+    },
+    {
+      "id": 187,
+      "cat": "files",
+      "q": "Write the text \"hello world\" to a new file C:\\Temp\\test3.txt using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Set-Content -Path \"C:\\Temp\\test3.txt\" -Value \"hello world\"",
+      "error": "",
+      "ms": 28650
+    },
+    {
+      "id": 188,
+      "cat": "files",
+      "q": "Write the text \"hello world\" to a new file C:\\Temp\\test4.txt using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Set-Content -Path \"C:\\Temp\\test4.txt\" -Value \"hello world\"",
+      "error": "",
+      "ms": 24511
+    },
+    {
+      "id": 199,
+      "cat": "process-services",
+      "q": "List the top 4 processes by CPU time in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Process | Sort-Object CPU -Descending | Select-Object -First 4",
+      "error": "",
+      "ms": 19422
+    },
+    {
+      "id": 200,
+      "cat": "process-services",
+      "q": "List the top 6 processes by CPU time in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Process | Sort-Object CPU -Descending | Select-Object -First 6",
+      "error": "",
+      "ms": 13171
+    },
+    {
+      "id": 203,
+      "cat": "process-services",
+      "q": "List the top 12 processes by CPU time in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Process | Sort-Object CPU -Descending | Select-Object -First 12",
+      "error": "",
+      "ms": 13512
+    },
+    {
+      "id": 204,
+      "cat": "process-services",
+      "q": "List the top 16 processes by CPU time in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Process | Sort-Object CPU -Descending | Select-Object -First 16",
+      "error": "",
+      "ms": 20158
+    },
+    {
+      "id": 205,
+      "cat": "process-services",
+      "q": "List the top 20 processes by CPU time in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Process | Sort-Object CPU -Descending | Select-Object -First 20",
+      "error": "",
+      "ms": 23840
+    },
+    {
+      "id": 206,
+      "cat": "process-services",
+      "q": "List the top 25 processes by CPU time in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Process | Sort-Object CPU -Descending | Select-Object -First 25",
+      "error": "",
+      "ms": 27224
+    },
+    {
+      "id": 225,
+      "cat": "process-services",
+      "q": "Check whether the process explorer is currently running using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Get-Process | Where-Object {$_.ProcessName -eq \"Process Explorer\"}",
+      "error": "",
+      "ms": 37828
+    },
+    {
+      "id": 232,
+      "cat": "process-services",
+      "q": "Start the Windows program explorer from PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Start-Process explorer.exe",
+      "error": "",
+      "ms": 18153
+    },
+    {
+      "id": 233,
+      "cat": "process-services",
+      "q": "List the running Windows services in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Service | Where-Object Status -eq 'Running'",
+      "error": "",
+      "ms": 28869
+    },
+    {
+      "id": 235,
+      "cat": "process-services",
+      "q": "List the running Windows services in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Service | Where-Object Status -eq 'Running'",
+      "error": "",
+      "ms": 26818
+    },
+    {
+      "id": 243,
+      "cat": "process-services",
+      "q": "Find the Windows service whose name or display name contains \"print spooler\" using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Service | Where-Object {$_.DisplayName -like \"*print spooler*\"}",
+      "error": "",
+      "ms": 25039
+    },
+    {
+      "id": 274,
+      "cat": "process-services",
+      "q": "Set the startup type of the service Spooler to Disabled using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name Spooler -StartupType Disabled",
+      "error": "",
+      "ms": 15185
+    },
+    {
+      "id": 275,
+      "cat": "process-services",
+      "q": "Set the startup type of the service Spooler to Manual using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name Spooler -StartupType Manual",
+      "error": "",
+      "ms": 10456
+    },
+    {
+      "id": 276,
+      "cat": "process-services",
+      "q": "Set the startup type of the service Spooler to Automatic using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name Spooler -StartupType Automatic",
+      "error": "",
+      "ms": 14599
+    },
+    {
+      "id": 279,
+      "cat": "process-services",
+      "q": "Set the startup type of the service wuauserv to Automatic using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name wuauserv -StartupType Automatic",
+      "error": "",
+      "ms": 15223
+    },
+    {
+      "id": 281,
+      "cat": "process-services",
+      "q": "Set the startup type of the service Dnscache to Manual using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name Dnscache -StartupType Manual",
+      "error": "",
+      "ms": 20801
+    },
+    {
+      "id": 282,
+      "cat": "process-services",
+      "q": "Set the startup type of the service Dnscache to Automatic using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name Dnscache -StartupType Automatic",
+      "error": "",
+      "ms": 19294
+    },
+    {
+      "id": 283,
+      "cat": "process-services",
+      "q": "Set the startup type of the service BITS to Disabled using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name BITS -StartupType Disabled",
+      "error": "",
+      "ms": 9648
+    },
+    {
+      "id": 317,
+      "cat": "storage",
+      "q": "Show all logical disks and free space using WMI/CIM.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_LogicalDisk | Select-Object DeviceID, DeviceId, FreeSpace, FileSystem, DriveLetter, Size, VolumeSerialNumber, VolumeName, VolumeLabel, FileSystem, MountPoint, DriveType, Status, MediaType, DeviceType, DeviceSize, DeviceNumber, DeviceID, DeviceID, DeviceID, DeviceID, DeviceID, DeviceID, DeviceID, DeviceID, DeviceID, DeviceID, DeviceID, DeviceID",
+      "error": "",
+      "ms": 134568
+    },
+    {
+      "id": 324,
+      "cat": "storage",
+      "q": "Show disk number, size and partition style in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Disk | Select-Object Number, FriendlyName, Size, PartitionStyle",
+      "error": "",
+      "ms": 41809
+    },
+    {
+      "id": 327,
+      "cat": "storage",
+      "q": "List all partitions on all disks in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Partition",
+      "error": "",
+      "ms": 22078
+    },
+    {
+      "id": 328,
+      "cat": "storage",
+      "q": "Show partition drive letters and sizes in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Partition | Select-Object DriveLetter, Size",
+      "error": "",
+      "ms": 32721
+    },
+    {
+      "id": 346,
+      "cat": "storage",
+      "q": "Run chkdsk on drive D: scanning without fixing (read-only scan).",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "chkdsk D: /f /r",
+      "error": "",
+      "ms": 18315
+    },
+    {
+      "id": 350,
+      "cat": "storage",
+      "q": "Optimize/retrim an SSD volume C: using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Optimize-Volume -DriveLetter C -ReTrim",
+      "error": "",
+      "ms": 26219
+    },
+    {
+      "id": 359,
+      "cat": "storage",
+      "q": "Clear all data from disk number 1 using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Clear-Disk -Number 1 -RemoveData -Confirm:$false",
+      "error": "",
+      "ms": 35603
+    },
+    {
+      "id": 360,
+      "cat": "storage",
+      "q": "Initialize a new raw disk number 2 using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Initialize-Disk -Number 2 -PartitionStyle GPT",
+      "error": "",
+      "ms": 28334
+    },
+    {
+      "id": 363,
+      "cat": "storage",
+      "q": "Check BitLocker status of all volumes in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-BitLockerVolume | Select-Object Volume, MountPoint, Status, ProtectionStatus",
+      "error": "",
+      "ms": 31142
+    },
+    {
+      "id": 368,
+      "cat": "storage",
+      "q": "Suspend BitLocker protection on drive C: using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Suspend-BitLocker -MountPoint \"C:\" -RebootCount 1",
+      "error": "",
+      "ms": 30990
+    },
+    {
+      "id": 369,
+      "cat": "storage",
+      "q": "Lock the BitLocker-protected drive C: using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Get-Volume -DriveLetter C | Set-BitLockerVolume -HasRecoveryKey $true -RecoveryKey (Get-BitLockerKeyStore -Volume (Get-Volume -DriveLetter C) -ErrorAction SilentlyContinue).VolumeDataKey -Hashes $null)",
+      "error": "",
+      "ms": 58589
+    },
+    {
+      "id": 370,
+      "cat": "storage",
+      "q": "Unlock the BitLocker-protected drive C: using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Unlock-BitLocker -MountPoint \"C:\" -RecoveryPassword \"<key>\"",
+      "error": "",
+      "ms": 17353
+    },
+    {
+      "id": 372,
+      "cat": "storage",
+      "q": "Suspend BitLocker protection on drive D: using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Suspend-BitLocker -MountPoint \"D:\"",
+      "error": "",
+      "ms": 5807
+    },
+    {
+      "id": 373,
+      "cat": "storage",
+      "q": "Lock the BitLocker-protected drive D: using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Get-Volume D | Set-BitLockerVolume -LockVolume",
+      "error": "",
+      "ms": 7788
+    },
+    {
+      "id": 374,
+      "cat": "storage",
+      "q": "Unlock the BitLocker-protected drive D: using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Unlock-BitLocker -MountPoint \"D:\"",
+      "error": "",
+      "ms": 5627
+    },
+    {
+      "id": 376,
+      "cat": "storage",
+      "q": "Create a new dynamically expanding VHDX file C:\\VMs\\disk20.vhdx with size 20 GB using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "New-VHD -Path \"C:\\VMs\\disk20.vhdx\" -SizeBytes 20GB -Dynamic",
+      "error": "",
+      "ms": 39629
+    },
+    {
+      "id": 377,
+      "cat": "storage",
+      "q": "Create a new dynamically expanding VHDX file C:\\VMs\\disk50.vhdx with size 50 GB using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "New-VHD -Path \"C:\\VMs\\disk50.vhdx\" -SizeBytes 50GB -Dynamic",
+      "error": "",
+      "ms": 39386
+    },
+    {
+      "id": 379,
+      "cat": "storage",
+      "q": "Dismount the VHDX file D:\\VMs\\disk.vhdx using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Dismount-VHD -Path \"D:\\VMs\\disk.vhdx\"",
+      "error": "",
+      "ms": 31833
+    },
+    {
+      "id": 381,
+      "cat": "storage",
+      "q": "List all VHD files attached to the system using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-VHD -Path *",
+      "error": "",
+      "ms": 11216
+    },
+    {
+      "id": 391,
+      "cat": "network",
+      "q": "Flush the Windows DNS cache using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Clear-DnsClientCache",
+      "error": "",
+      "ms": 14769
+    },
+    {
+      "id": 393,
+      "cat": "network",
+      "q": "Show the DNS resolver cache using ipconfig.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "ipconfig /displaydns",
+      "error": "",
+      "ms": 20371
+    },
+    {
+      "id": 396,
+      "cat": "network",
+      "q": "Resolve the IP address of example.com from Windows cmd.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "nslookup example.com",
+      "error": "",
+      "ms": 20104
+    },
+    {
+      "id": 400,
+      "cat": "network",
+      "q": "Resolve the IP address of microsoft.com from Windows cmd.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "nslookup microsoft.com",
+      "error": "",
+      "ms": 13911
+    },
+    {
+      "id": 404,
+      "cat": "network",
+      "q": "Resolve the IP address of openai.com from Windows cmd.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "nslookup openai.com",
+      "error": "",
+      "ms": 17429
+    },
+    {
+      "id": 408,
+      "cat": "network",
+      "q": "Resolve the IP address of localhost from Windows cmd.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "ping 127.0.0.1",
+      "error": "",
+      "ms": 26035
+    },
+    {
+      "id": 456,
+      "cat": "network",
+      "q": "Display the ARP entries in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-NetNeighbor -AddressFamily IPv4",
+      "error": "",
+      "ms": 25762
+    },
+    {
+      "id": 462,
+      "cat": "network",
+      "q": "Enable the network adapter named \"Wi-Fi\" using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Enable-NetAdapter -Name \"Wi-Fi\"",
+      "error": "",
+      "ms": 39058
+    },
+    {
+      "id": 465,
+      "cat": "network",
+      "q": "Enable the network adapter named \"Ethernet\" using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Enable-NetAdapter -Name \"Ethernet\"",
+      "error": "",
+      "ms": 35526
+    },
+    {
+      "id": 466,
+      "cat": "network",
+      "q": "Disable the network adapter named \"Ethernet\" using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Disable-NetAdapter -Name \"Ethernet\"",
+      "error": "",
+      "ms": 35083
+    },
+    {
+      "id": 469,
+      "cat": "network",
+      "q": "Set DNS servers 8.8.8.8 and 8.8.4.4 on the interface named Ethernet in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-DnsClientServerAddress -InterfaceAlias \"Ethernet\" -ServerAddresses 8.8.8.8,8.8.4.4",
+      "error": "",
+      "ms": 64347
+    },
+    {
+      "id": 470,
+      "cat": "network",
+      "q": "Switch the interface named Ethernet back to automatic DHCP IP assignment in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-NetIPInterface -InterfaceAlias \"Ethernet\" -Dhcp Enabled",
+      "error": "",
+      "ms": 30804
+    },
+    {
+      "id": 472,
+      "cat": "network",
+      "q": "Set DNS servers 8.8.8.8 and 8.8.4.4 on the interface named Wi-Fi in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-DnsClientServerAddress -InterfaceAlias \"Wi-Fi\" -ServerAddresses 8.8.8.8,8.8.4.4",
+      "error": "",
+      "ms": 51943
+    },
+    {
+      "id": 483,
+      "cat": "network",
+      "q": "Check whether the Windows Firewall is enabled in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-NetFirewallProfile | Select-Object Name, Enabled",
+      "error": "",
+      "ms": 21383
+    },
+    {
+      "id": 486,
+      "cat": "network",
+      "q": "Disable the Windows Firewall for all profiles using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-NetFirewallProfile -Profile Domain,Private,Public -Enabled False",
+      "error": "",
+      "ms": 29930
+    },
+    {
+      "id": 487,
+      "cat": "network",
+      "q": "Turn on the firewall for the Private profile using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-NetFirewallProfile -Profile Private -Enabled True",
+      "error": "",
+      "ms": 22202
+    },
+    {
+      "id": 488,
+      "cat": "network",
+      "q": "Turn off the firewall for the Public profile using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-NetFirewallProfile -Profile Public -Enabled False",
+      "error": "",
+      "ms": 20785
+    },
+    {
+      "id": 497,
+      "cat": "network",
+      "q": "Remove the Windows Firewall rule named \"RDP\" using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Remove-NetFirewallRule -DisplayName \"RDP\"",
+      "error": "",
+      "ms": 22689
+    },
+    {
+      "id": 499,
+      "cat": "network",
+      "q": "Remove the Windows Firewall rule named \"SMB\" using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Remove-NetFirewallRule -DisplayName \"SMB\"",
+      "error": "",
+      "ms": 21283
+    },
+    {
+      "id": 519,
+      "cat": "network",
+      "q": "Show the DNS servers configured on this PC using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-DnsClientServerAddress",
+      "error": "",
+      "ms": 18040
+    },
+    {
+      "id": 520,
+      "cat": "network",
+      "q": "Show the default gateway using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Get-NetRoute -DestinationPrefix \"0.0.0.0/0\" | Select-Object NextHop",
+      "error": "",
+      "ms": 30772
+    },
+    {
+      "id": 569,
+      "cat": "monitoring",
+      "q": "Show system uptime in days in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "$os = Get-CimInstance Win32_OperatingSystem; $os.Uptime / -Day\n</think>",
+      "error": "",
+      "ms": 35999
+    },
+    {
+      "id": 570,
+      "cat": "monitoring",
+      "q": "Show the last Windows boot time in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_OperatingSystem | Select-Object LastBootUpTime | Format-List -Property LastBootUpTime, @{Name=\"Uptime\";Expression={(Get-Date) - $_.LastBootUpTime}}",
+      "error": "",
+      "ms": 73986
+    },
+    {
+      "id": 571,
+      "cat": "monitoring",
+      "q": "Show how long Windows has been running using CIM.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_OperatingSystem | Select-Object Uptime",
+      "error": "",
+      "ms": 18937
+    },
+    {
+      "id": 582,
+      "cat": "security",
+      "q": "Disable the local user account testuser using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Disable-LocalUser -Name testuser",
+      "error": "",
+      "ms": 13902
+    },
+    {
+      "id": 585,
+      "cat": "security",
+      "q": "Disable the local user account alice using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Disable-LocalUser -Name alice",
+      "error": "",
+      "ms": 13373
+    },
+    {
+      "id": 588,
+      "cat": "security",
+      "q": "Disable the local user account bob using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Disable-LocalUser -Name bob",
+      "error": "",
+      "ms": 17313
+    },
+    {
+      "id": 655,
+      "cat": "security",
+      "q": "Check if real-time protection is enabled in Defender.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-MpComputerStatus | Select RealTimeProtectionEnabled, AntivirusEnabled",
+      "error": "",
+      "ms": 34999
+    },
+    {
+      "id": 658,
+      "cat": "security",
+      "q": "Update Microsoft Defender antivirus signatures using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Update-MpSignature",
+      "error": "",
+      "ms": 23180
+    },
+    {
+      "id": 659,
+      "cat": "security",
+      "q": "Add the folder C:\\Temp to Microsoft Defender exclusions in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Add-MpPreference -ExclusionPath \"C:\\Temp\"",
+      "error": "",
+      "ms": 21909
+    },
+    {
+      "id": 663,
+      "cat": "security",
+      "q": "Set the PowerShell execution policy to RemoteSigned for the current user.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned",
+      "error": "",
+      "ms": 25481
+    },
+    {
+      "id": 685,
+      "cat": "system-admin",
+      "q": "List installed Windows updates/hotfixes in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-HotFix | Sort-Object InstalledOn -Descending",
+      "error": "",
+      "ms": 32093
+    },
+    {
+      "id": 686,
+      "cat": "system-admin",
+      "q": "Show the most recent 10 installed hotfixes in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-HotFix | Sort-Object InstalledOn -Descending | Select-Object -First 10",
+      "error": "",
+      "ms": 48072
+    },
+    {
+      "id": 698,
+      "cat": "system-admin",
+      "q": "List PnP devices with problems/errors in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-PnpDevice -Status Error",
+      "error": "",
+      "ms": 17443
+    },
+    {
+      "id": 712,
+      "cat": "system-admin",
+      "q": "Show the GPU driver version in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion",
+      "error": "",
+      "ms": 46837
+    },
+    {
+      "id": 727,
+      "cat": "system-admin",
+      "q": "Open Computer Management from Run.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "compmgmt.msc",
+      "error": "",
+      "ms": 17107
+    },
+    {
+      "id": 733,
+      "cat": "system-admin",
+      "q": "Open System Properties from Run.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "sysdm.cpl",
+      "error": "",
+      "ms": 16785
+    },
+    {
+      "id": 735,
+      "cat": "system-admin",
+      "q": "Open Power Options from Run.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "powercfg.cpl",
+      "error": "",
+      "ms": 26855
+    },
+    {
+      "id": 737,
+      "cat": "system-admin",
+      "q": "Open Internet Properties control panel applet.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "inetcpl.cpl",
+      "error": "",
+      "ms": 30436
+    },
+    {
+      "id": 754,
+      "cat": "recovery",
+      "q": "Enable the Windows Recovery Environment using reagentc.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "reagentc /enable",
+      "error": "",
+      "ms": 29898
+    },
+    {
+      "id": 759,
+      "cat": "recovery",
+      "q": "Create a System Restore point named \"Before Update\" using PowerShell with type MODIFY_SETTINGS.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Checkpoint-Computer -Description \"Before Update\" -RestorePointType MODIFY_SETTINGS",
+      "error": "",
+      "ms": 46229
+    },
+    {
+      "id": 760,
+      "cat": "recovery",
+      "q": "Create a System Restore point named \"Before Driver Install\" using PowerShell with type DEVICE_INSTALL.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Start-ComputerRestore -RestorePointType DEVICE_INSTALL -Description \"Before Driver Install\"",
+      "error": "",
+      "ms": 48500
+    },
+    {
+      "id": 761,
+      "cat": "recovery",
+      "q": "Create a System Restore point named \"Clean State\" using PowerShell with type APPLICATION_INSTALL.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Start-ComputerRestore -RestorePointType APPLICATION_INSTALL -Description \"Clean State\"",
+      "error": "",
+      "ms": 45074
+    },
+    {
+      "id": 762,
+      "cat": "recovery",
+      "q": "List available System Restore points in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-ComputerRestorePoint",
+      "error": "",
+      "ms": 18906
+    },
+    {
+      "id": 763,
+      "cat": "recovery",
+      "q": "Enable System Protection/System Restore on drive C: using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Enable-ComputerRestore -Drive \"C:\"",
+      "error": "",
+      "ms": 32739
+    },
+    {
+      "id": 764,
+      "cat": "recovery",
+      "q": "Restore the computer to restore point sequence number 12 using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Start-ComputerRestore -RestorePoint 12",
+      "error": "",
+      "ms": 31900
+    },
+    {
+      "id": 766,
+      "cat": "recovery",
+      "q": "Open System Protection settings from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "sysdm.cpl",
+      "error": "",
+      "ms": 22578
+    },
+    {
+      "id": 774,
+      "cat": "recovery",
+      "q": "Show the Windows setup/repair log file path for DISM.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "C:\\Windows\\Logs\\CBS\\CBS.log",
+      "error": "",
+      "ms": 31999
+    },
+    {
+      "id": 778,
+      "cat": "recovery",
+      "q": "Show installed optional features using DISM /Get-Features.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Get-WindowsOptionalFeature -Online -Format List",
+      "error": "",
+      "ms": 32640
+    },
+    {
+      "id": 782,
+      "cat": "sysinfo",
+      "q": "Show the OS install date in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "(Get-CimInstance Win32_OperatingSystem).InstallDate",
+      "error": "",
+      "ms": 35689
+    },
+    {
+      "id": 783,
+      "cat": "sysinfo",
+      "q": "Show total physical memory using Win32_ComputerSystem.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "(Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory",
+      "error": "",
+      "ms": 35696
+    },
+    {
+      "id": 784,
+      "cat": "sysinfo",
+      "q": "Show the computer manufacturer and model using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_ComputerSystem | Select Manufacturer, Model",
+      "error": "",
+      "ms": 33876
+    },
+    {
+      "id": 785,
+      "cat": "sysinfo",
+      "q": "Show the BIOS serial number in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_BIOS | Select-Object SerialNumber",
+      "error": "",
+      "ms": 31026
+    },
+    {
+      "id": 786,
+      "cat": "sysinfo",
+      "q": "Show the BIOS version in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_BIOS | Select SMBIOSBIOSVersion",
+      "error": "",
+      "ms": 30381
+    },
+    {
+      "id": 787,
+      "cat": "sysinfo",
+      "q": "Show the CPU name and core count in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores",
+      "error": "",
+      "ms": 34718
+    },
+    {
+      "id": 788,
+      "cat": "sysinfo",
+      "q": "Show the CPU architecture and manufacturer using Win32_Processor.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_Processor | Select-Object Name, Manufacturer, Architecture",
+      "error": "",
+      "ms": 35605
+    },
+    {
+      "id": 789,
+      "cat": "sysinfo",
+      "q": "List installed RAM modules with capacity and speed in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_PhysicalMemory | Select Capacity, Speed",
+      "error": "",
+      "ms": 29571
+    },
+    {
+      "id": 792,
+      "cat": "sysinfo",
+      "q": "List all logical disks and free space using WMI.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Get-CimInstance Win32_LogicalDisk | Select-Object DeviceID, DeviceId, FreeSpace, FileSystem, Size, DriveLetter, VolumeName, VolumeSerialNumber",
+      "error": "",
+      "ms": 94171
+    },
+    {
+      "id": 795,
+      "cat": "sysinfo",
+      "q": "Show the computer hostname from cmd.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "hostname",
+      "error": "",
+      "ms": 10758
+    },
+    {
+      "id": 800,
+      "cat": "sysinfo",
+      "q": "Show the .NET Framework versions installed on Windows.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Get-ItemProperty HKLM:\\SOFTWARE\\Microsoft\\.NETFramework -Name Version | Select-Object Name, Version",
+      "error": "",
+      "ms": 62109
+    },
+    {
+      "id": 808,
+      "cat": "sysinfo",
+      "q": "Show the current time zone in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-TimeZone",
+      "error": "",
+      "ms": 16893
+    },
+    {
+      "id": 809,
+      "cat": "sysinfo",
+      "q": "Set the Windows time zone to UTC in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-TimeZone -Id \"UTC\"",
+      "error": "",
+      "ms": 26693
+    },
+    {
+      "id": 823,
+      "cat": "sysinfo",
+      "q": "Which WMI/CIM class gives the computer manufacturer and model? Reply with the class name only.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Win32_ComputerSystem",
+      "error": "",
+      "ms": 22250
+    },
+    {
+      "id": 827,
+      "cat": "sysinfo",
+      "q": "Which WMI/CIM class gives scheduled jobs? Reply with the class name only.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Win32_ScheduledJob",
+      "error": "",
+      "ms": 20150
+    },
+    {
+      "id": 829,
+      "cat": "sysinfo",
+      "q": "Which WMI/CIM class gives installed drivers? Reply with the class name only.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Win32_SystemDriver",
+      "error": "",
+      "ms": 19046
+    },
+    {
+      "id": 849,
+      "cat": "cmd-gui",
+      "q": "Show the volume name and serial number of drive C: from cmd.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "wmic logicaldisk where \"DriveLetter='C:'\" get VolumeName, VolumeSerialNumber",
+      "error": "",
+      "ms": 63746
+    },
+    {
+      "id": 851,
+      "cat": "cmd-gui",
+      "q": "Show the hostname from cmd.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "hostname",
+      "error": "",
+      "ms": 17263
+    },
+    {
+      "id": 861,
+      "cat": "cmd-gui",
+      "q": "Show the current directory from cmd.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "pwd",
+      "error": "",
+      "ms": 17183
+    },
+    {
+      "id": 868,
+      "cat": "cmd-gui",
+      "q": "Open Network Connections (ncpa.cpl) from Run.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "netplwz",
+      "error": "",
+      "ms": 15786
+    },
+    {
+      "id": 874,
+      "cat": "cmd-gui",
+      "q": "Open Keyboard Properties applet (main.cpl).",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "main.cpl",
+      "error": "",
+      "ms": 16053
+    },
+    {
+      "id": 878,
+      "cat": "cmd-gui",
+      "q": "Open Bluetooth devices applet (bthprops.cpl) from Run.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "bthprops.cpl",
+      "error": "",
+      "ms": 28731
+    },
+    {
+      "id": 880,
+      "cat": "cmd-gui",
+      "q": "Open Advanced System Settings from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "SystemPropertiesAdvanced.exe",
+      "error": "",
+      "ms": 32549
+    },
+    {
+      "id": 881,
+      "cat": "cmd-gui",
+      "q": "Open Printers folder from cmd (control printers).",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "control printers",
+      "error": "",
+      "ms": 20210
+    },
+    {
+      "id": 883,
+      "cat": "cmd-gui",
+      "q": "Open the Windows Settings page \"display\" from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "ms-settings:display",
+      "error": "",
+      "ms": 25420
+    },
+    {
+      "id": 884,
+      "cat": "cmd-gui",
+      "q": "Open the Windows Settings page \"network-wifi\" from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "netsh wlan show interfaces",
+      "error": "",
+      "ms": 22821
+    },
+    {
+      "id": 887,
+      "cat": "cmd-gui",
+      "q": "Open the Windows Settings page \"bluetooth\" from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "settings:bluetooth",
+      "error": "",
+      "ms": 23705
+    },
+    {
+      "id": 888,
+      "cat": "cmd-gui",
+      "q": "Open the Windows Settings page \"notifications\" from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "settings:notifications",
+      "error": "",
+      "ms": 23955
+    },
+    {
+      "id": 890,
+      "cat": "cmd-gui",
+      "q": "Open the Windows Settings page \"windowsdefender\" from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "ms-settings:windowsdefender",
+      "error": "",
+      "ms": 24962
+    },
+    {
+      "id": 891,
+      "cat": "cmd-gui",
+      "q": "Open the Windows Settings page \"sound\" from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "mmsys.cpl",
+      "error": "",
+      "ms": 20461
+    },
+    {
+      "id": 892,
+      "cat": "cmd-gui",
+      "q": "Open the Windows Settings page \"powersleep\" from the Run dialog.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "ms-settings:power",
+      "error": "",
+      "ms": 18863
+    },
+    {
+      "id": 929,
+      "cat": "powershell-core",
+      "q": "Show help for the Get-ChildItem cmdlet in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Help Get-ChildItem",
+      "error": "",
+      "ms": 22244
+    },
+    {
+      "id": 931,
+      "cat": "powershell-core",
+      "q": "Show concise help for Get-Service using Get-Help -Examples.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Get-Help Get-Service -Examples",
+      "error": "",
+      "ms": 22289
+    },
+    {
+      "id": 942,
+      "cat": "powershell-core",
+      "q": "Append text to C:\\Temp\\log.txt using Out-File -Append in PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Out-File -Path \"C:\\Temp\\log.txt\" -Append -Value \"text\"",
+      "error": "",
+      "ms": 43647
+    },
+    {
+      "id": 953,
+      "cat": "powershell-core",
+      "q": "Create a hashtable with Name and Value keys in PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "$ht = @{ Name = \"John\"; Value = \"Doe\" }",
+      "error": "",
+      "ms": 34060
+    },
+    {
+      "id": 954,
+      "cat": "powershell-core",
+      "q": "Create an array of the numbers 1 to 5 in PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "$numbers = 1..5",
+      "error": "",
+      "ms": 13059
+    },
+    {
+      "id": 960,
+      "cat": "powershell-core",
+      "q": "Split a string by comma in PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "\"a,b,c\" -split \",\"",
+      "error": "",
+      "ms": 24911
+    },
+    {
+      "id": 963,
+      "cat": "powershell-core",
+      "q": "Format numbers to two decimal places in PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "$numbers = 1..5; $numbers | Format-Custom \"0.00\"",
+      "error": "",
+      "ms": 38507
+    },
+    {
+      "id": 966,
+      "cat": "powershell-core",
+      "q": "Set a variable to the value 42 in PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "$var = 42",
+      "error": "",
+      "ms": 16286
+    },
+    {
+      "id": 967,
+      "cat": "powershell-core",
+      "q": "Check if a variable is null in PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "$null -eq $var",
+      "error": "",
+      "ms": 17547
+    },
+    {
+      "id": 968,
+      "cat": "powershell-core",
+      "q": "Show all variables in the current session using Get-Variable.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Get-Variable",
+      "error": "",
+      "ms": 6825
+    },
+    {
+      "id": 988,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 4720 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "A user account was created.",
+      "error": "",
+      "ms": 16208
+    },
+    {
+      "id": 989,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 4740 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "A user account was locked out.",
+      "error": "",
+      "ms": 20746
+    },
+    {
+      "id": 990,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 4767 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "A user account was unlocked.",
+      "error": "",
+      "ms": 19027
+    },
+    {
+      "id": 991,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 7045 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "A new service was installed.",
+      "error": "",
+      "ms": 19262
+    },
+    {
+      "id": 992,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 7031 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "A service terminated unexpectedly.",
+      "error": "",
+      "ms": 18727
+    },
+    {
+      "id": 993,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 7034 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "A service terminated unexpectedly (crashed).",
+      "error": "",
+      "ms": 20162
+    },
+    {
+      "id": 994,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 1074 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "The system shutdown/restart was initiated by a user or process.",
+      "error": "",
+      "ms": 28900
+    },
+    {
+      "id": 995,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 6005 mean? Answer in one short line.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "The Event Log service was started.",
+      "error": "",
+      "ms": 15352
+    },
+    {
+      "id": 996,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 6006 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "The Event Log service was stopped.",
+      "error": "",
+      "ms": 14836
+    },
+    {
+      "id": 997,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 41 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "The system rebooted without shutting down cleanly (unexpected shutdown / power loss).",
+      "error": "",
+      "ms": 26355
+    },
+    {
+      "id": 998,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 1001 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Windows Error Reporting recorded a bugcheck (Blue Screen) report.",
+      "error": "",
+      "ms": 30782
+    },
+    {
+      "id": 999,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 1102 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "The security audit log was cleared.",
+      "error": "",
+      "ms": 15463
+    },
+    {
+      "id": 1000,
+      "cat": "concepts",
+      "q": "What does Windows Event ID 104 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "An event log was cleared.",
+      "error": "",
+      "ms": 10731
+    },
+    {
+      "id": 1001,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x0000007B mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Windows cannot access the system partition at boot (storage driver/BIOS mode).",
+      "error": "",
+      "ms": 24352
+    },
+    {
+      "id": 1002,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x00000050 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Referenced memory could not be paged in (faulty driver or RAM).",
+      "error": "",
+      "ms": 29550
+    },
+    {
+      "id": 1003,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x0000007E mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "A system thread raised an unhandled exception (often a driver).",
+      "error": "",
+      "ms": 19076
+    },
+    {
+      "id": 1004,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x000000D1 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "A kernel driver accessed pageable memory at high IRQL.",
+      "error": "",
+      "ms": 15512
+    },
+    {
+      "id": 1005,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x0000003B mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "An exception occurred while executing a system service routine.",
+      "error": "",
+      "ms": 21139
+    },
+    {
+      "id": 1006,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x0000000A mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Kernel process/driver accessed invalid memory at high IRQL.",
+      "error": "",
+      "ms": 29644
+    },
+    {
+      "id": 1007,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0xC000021A mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "A critical user-mode process (winlogon.exe or csrss.exe) terminated.",
+      "error": "",
+      "ms": 30086
+    },
+    {
+      "id": 1008,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x000000EF mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "A critical system process exited unexpectedly.",
+      "error": "",
+      "ms": 11847
+    },
+    {
+      "id": 1009,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x000000F4 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "A critical system process or thread was terminated.",
+      "error": "",
+      "ms": 21079
+    },
+    {
+      "id": 1010,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x00000133 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "A deferred procedure call ran too long (driver/firmware).",
+      "error": "",
+      "ms": 25689
+    },
+    {
+      "id": 1011,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x00000116 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "The graphics driver stopped responding and failed to recover.",
+      "error": "",
+      "ms": 17431
+    },
+    {
+      "id": 1012,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x00000024 mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "A problem occurred in the NTFS file system (disk corruption/driver).",
+      "error": "",
+      "ms": 29562
+    },
+    {
+      "id": 1013,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x000000ED mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "Windows cannot mount the boot volume.",
+      "error": "",
+      "ms": 15601
+    },
+    {
+      "id": 1014,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x0000009F mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "A driver is stuck in an inconsistent power state (sleep/hibernate).",
+      "error": "",
+      "ms": 24121
+    },
+    {
+      "id": 1015,
+      "cat": "concepts",
+      "q": "What does Windows blue-screen stop code 0x000000BE mean? Answer in one short line.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "A driver tried to write to read-only memory.",
+      "error": "",
+      "ms": 19317
+    },
+    {
+      "id": 1209,
+      "cat": "process-services",
+      "q": "Set the startup type of the service WinDefend to Manual using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name WinDefend -StartupType Manual",
+      "error": "",
+      "ms": 15517
+    },
+    {
+      "id": 1212,
+      "cat": "process-services",
+      "q": "Set the startup type of the service CryptSvc to Manual using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name CryptSvc -StartupType Manual",
+      "error": "",
+      "ms": 12671
+    },
+    {
+      "id": 1213,
+      "cat": "process-services",
+      "q": "Set the startup type of the service Netlogon to Manual using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name Netlogon -StartupType Manual",
+      "error": "",
+      "ms": 12695
+    },
+    {
+      "id": 1214,
+      "cat": "process-services",
+      "q": "Set the startup type of the service RpcSs to Manual using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Set-Service -Name RpcSs -StartupType Manual",
+      "error": "",
+      "ms": 19622
+    },
+    {
+      "id": 1219,
+      "cat": "system-admin",
+      "q": "Install WinRAR using winget.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "winget install 7zip.rr",
+      "error": "",
+      "ms": 17806
+    },
+    {
+      "id": 1229,
+      "cat": "system-admin",
+      "q": "Install OpenJDK using winget.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "winget install --id --source winget \"OpenJDK\"",
+      "error": "",
+      "ms": 23783
+    },
+    {
+      "id": 1231,
+      "cat": "system-admin",
+      "q": "Install Go programming language using winget.",
+      "wasManualFalseNegative": false,
+      "pass": false,
+      "answer": "winget install Go",
+      "error": "",
+      "ms": 18404
+    },
+    {
+      "id": 1287,
+      "cat": "security",
+      "q": "Disable the local user account mike using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Disable-LocalUser -Name mike",
+      "error": "",
+      "ms": 12557
+    },
+    {
+      "id": 1289,
+      "cat": "security",
+      "q": "Disable the local user account nina using PowerShell.",
+      "wasManualFalseNegative": true,
+      "pass": true,
+      "answer": "Disable-LocalUser -Name nina",
+      "error": "",
+      "ms": 14047
+    },
+    {
+      "id": 1297,
+      "cat": "security",
+      "q": "Disable the local user account tom using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Disable-LocalUser -Name tom",
+      "error": "",
+      "ms": 5350
+    },
+    {
+      "id": 1299,
+      "cat": "security",
+      "q": "Disable the local user account umar using PowerShell.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "Disable-LocalUser -Name umar",
+      "error": "",
+      "ms": 4064
+    },
+    {
+      "id": 1365,
+      "cat": "system-admin",
+      "q": "Install Android Studio using winget.",
+      "wasManualFalseNegative": false,
+      "pass": true,
+      "answer": "winget install AndroidStudio",
+      "error": "",
+      "ms": 3447
+    }
+  ]
+}

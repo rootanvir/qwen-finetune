@@ -1,0 +1,29 @@
+{
+  "total": 1491,
+  "train": 1416,
+  "val": 75,
+  "from_1400_pass": 1210,
+  "from_1400_manual_audit": 24,
+  "from_100_pass": 67,
+  "curated_added": 223,
+  "duplicate_questions_removed": 59,
+  "categories": {
+    "files": 170,
+    "network": 262,
+    "system-admin": 111,
+    "cmd-gui": 62,
+    "security": 115,
+    "recovery": 31,
+    "storage": 54,
+    "powershell-core": 58,
+    "win-admin": 8,
+    "process-services": 168,
+    "curated": 249,
+    "sysinfo": 41,
+    "monitoring": 81,
+    "concepts": 48,
+    "win-ps": 19,
+    "win-more": 14
+  },
+  "sha256_train": "bc95903269e90e3358ae7e8e842308bbd7138f62aee484166db91449192baa6e"
+}

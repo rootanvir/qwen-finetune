@@ -1,0 +1,189 @@
+{
+  "phase": "done",
+  "total": 1000,
+  "completed": 1000,
+  "pass": 1000,
+  "fail": 0,
+  "percent": 100,
+  "elapsed_s": 53.2,
+  "rate_per_s": 18.81,
+  "eta_s": 0,
+  "updated_at": "2026-12-25T07:11:30.274Z",
+  "active": [],
+  "by_cat": {
+    "protocol": {
+      "total": 25,
+      "pass": 25,
+      "fail": 0
+    },
+    "schema": {
+      "total": 60,
+      "pass": 60,
+      "fail": 0
+    },
+    "read-basic": {
+      "total": 81,
+      "pass": 81,
+      "fail": 0
+    },
+    "param-processes": {
+      "total": 25,
+      "pass": 25,
+      "fail": 0
+    },
+    "param-services": {
+      "total": 47,
+      "pass": 47,
+      "fail": 0
+    },
+    "param-events": {
+      "total": 16,
+      "pass": 16,
+      "fail": 0
+    },
+    "param-firewall": {
+      "total": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    "param-search": {
+      "total": 36,
+      "pass": 36,
+      "fail": 0
+    },
+    "param-readfile": {
+      "total": 30,
+      "pass": 30,
+      "fail": 0
+    },
+    "run_command": {
+      "total": 156,
+      "pass": 156,
+      "fail": 0
+    },
+    "validation": {
+      "total": 26,
+      "pass": 26,
+      "fail": 0
+    },
+    "classifier": {
+      "total": 472,
+      "pass": 472,
+      "fail": 0
+    },
+    "integrity": {
+      "total": 14,
+      "pass": 14,
+      "fail": 0
+    }
+  },
+  "last_results": [
+    {
+      "id": 528,
+      "cat": "integrity",
+      "pass": true,
+      "name": "server call log grew during test run"
+    },
+    {
+      "id": 527,
+      "cat": "integrity",
+      "pass": true,
+      "name": "docs reference file unchanged by test run"
+    },
+    {
+      "id": 526,
+      "cat": "integrity",
+      "pass": true,
+      "name": "mcp.json unchanged by test run"
+    },
+    {
+      "id": 525,
+      "cat": "integrity",
+      "pass": true,
+      "name": "no leftover run-* or battery-* temp entries in logs tmp"
+    },
+    {
+      "id": 524,
+      "cat": "integrity",
+      "pass": true,
+      "name": "no stray tmp-test.txt in base folder"
+    }
+  ],
+  "summary": {
+    "total": 1000,
+    "completed": 1000,
+    "pass": 1000,
+    "fail": 0,
+    "percent": 100,
+    "elapsed_s": 53.1,
+    "by_cat": {
+      "protocol": {
+        "total": 25,
+        "pass": 25,
+        "fail": 0
+      },
+      "schema": {
+        "total": 60,
+        "pass": 60,
+        "fail": 0
+      },
+      "read-basic": {
+        "total": 81,
+        "pass": 81,
+        "fail": 0
+      },
+      "param-processes": {
+        "total": 25,
+        "pass": 25,
+        "fail": 0
+      },
+      "param-services": {
+        "total": 47,
+        "pass": 47,
+        "fail": 0
+      },
+      "param-events": {
+        "total": 16,
+        "pass": 16,
+        "fail": 0
+      },
+      "param-firewall": {
+        "total": 12,
+        "pass": 12,
+        "fail": 0
+      },
+      "param-search": {
+        "total": 36,
+        "pass": 36,
+        "fail": 0
+      },
+      "param-readfile": {
+        "total": 30,
+        "pass": 30,
+        "fail": 0
+      },
+      "run_command": {
+        "total": 156,
+        "pass": 156,
+        "fail": 0
+      },
+      "validation": {
+        "total": 26,
+        "pass": 26,
+        "fail": 0
+      },
+      "classifier": {
+        "total": 472,
+        "pass": 472,
+        "fail": 0
+      },
+      "integrity": {
+        "total": 14,
+        "pass": 14,
+        "fail": 0
+      }
+    },
+    "failed_ids": []
+  },
+  "sandbox_cleaned": true
+}

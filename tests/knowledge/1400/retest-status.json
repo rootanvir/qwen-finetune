@@ -1,0 +1,188 @@
+{
+  "phase": "done",
+  "total": 190,
+  "completed": 190,
+  "pass": 153,
+  "fail": 37,
+  "percent": 100,
+  "elapsed_s": 1211.8,
+  "rate_per_s": 0.157,
+  "eta_s": 0,
+  "updated_at": "2026-12-25T09:19:23.361Z",
+  "active": [],
+  "by_cat": {
+    "files": {
+      "total": 23,
+      "pass": 23,
+      "fail": 0
+    },
+    "process-services": {
+      "total": 22,
+      "pass": 21,
+      "fail": 1
+    },
+    "storage": {
+      "total": 19,
+      "pass": 15,
+      "fail": 4
+    },
+    "network": {
+      "total": 21,
+      "pass": 19,
+      "fail": 2
+    },
+    "monitoring": {
+      "total": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "security": {
+      "total": 11,
+      "pass": 11,
+      "fail": 0
+    },
+    "system-admin": {
+      "total": 12,
+      "pass": 10,
+      "fail": 2
+    },
+    "recovery": {
+      "total": 10,
+      "pass": 4,
+      "fail": 6
+    },
+    "sysinfo": {
+      "total": 16,
+      "pass": 15,
+      "fail": 1
+    },
+    "cmd-gui": {
+      "total": 15,
+      "pass": 7,
+      "fail": 8
+    },
+    "powershell-core": {
+      "total": 10,
+      "pass": 9,
+      "fail": 1
+    },
+    "concepts": {
+      "total": 28,
+      "pass": 16,
+      "fail": 12
+    }
+  },
+  "summary": {
+    "total_retested": 190,
+    "pass_after_docs": 153,
+    "fail_after_docs": 37,
+    "pass_rate_after_docs": 80.5,
+    "by_cat": {
+      "files": {
+        "total": 23,
+        "pass": 23,
+        "fail": 0
+      },
+      "process-services": {
+        "total": 22,
+        "pass": 21,
+        "fail": 1
+      },
+      "storage": {
+        "total": 19,
+        "pass": 15,
+        "fail": 4
+      },
+      "network": {
+        "total": 21,
+        "pass": 19,
+        "fail": 2
+      },
+      "monitoring": {
+        "total": 3,
+        "pass": 3,
+        "fail": 0
+      },
+      "security": {
+        "total": 11,
+        "pass": 11,
+        "fail": 0
+      },
+      "system-admin": {
+        "total": 12,
+        "pass": 10,
+        "fail": 2
+      },
+      "recovery": {
+        "total": 10,
+        "pass": 4,
+        "fail": 6
+      },
+      "sysinfo": {
+        "total": 16,
+        "pass": 15,
+        "fail": 1
+      },
+      "cmd-gui": {
+        "total": 15,
+        "pass": 7,
+        "fail": 8
+      },
+      "powershell-core": {
+        "total": 10,
+        "pass": 9,
+        "fail": 1
+      },
+      "concepts": {
+        "total": 28,
+        "pass": 16,
+        "fail": 12
+      }
+    },
+    "manual_false_negatives_before": 24,
+    "manual_resolved_now": 24,
+    "genuine_failures_before": 166,
+    "genuine_failures_fixed_by_docs": 129,
+    "genuine_still_failing": 37,
+    "elapsed_s": 1211.8,
+    "still_failing_ids": [
+      225,
+      346,
+      350,
+      369,
+      373,
+      408,
+      520,
+      760,
+      761,
+      764,
+      766,
+      774,
+      778,
+      800,
+      861,
+      868,
+      880,
+      884,
+      887,
+      888,
+      891,
+      892,
+      963,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1008,
+      1009,
+      1010,
+      1013,
+      1014,
+      1015,
+      1219,
+      1231
+    ]
+  }
+}

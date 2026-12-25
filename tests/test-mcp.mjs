@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Automated tests for D:\qwen-finetune\mcp\windows-cmd\server.mjs.
+// Automated tests for D:\qwen-finetune\mcp\system-cmd\server.mjs.
 // Never calls a critical command and never triggers a confirmation dialog.
 
 import { spawn, spawnSync } from 'node:child_process';
@@ -9,7 +9,7 @@ import path from 'node:path';
 import readline from 'node:readline';
 
 const BASE = 'D:\\qwen-finetune';
-const SERVER = path.join(BASE, 'mcp', 'windows-cmd', 'server.mjs');
+const SERVER = path.join(BASE, 'mcp', 'system-cmd', 'server.mjs');
 const DOCS = path.join(BASE, 'docs');
 const GUIDES = path.join(DOCS, 'guides');
 const REFERENCE = path.join(DOCS, 'reference');
@@ -172,11 +172,11 @@ function checkDocsAndConfig() {
   try { mcp = JSON.parse(fs.readFileSync(MCP_JSON, 'utf8')); } catch (e) { mcp = null; }
   check('mcp.json: valid JSON', mcp !== null);
   const keys = mcp && mcp.mcpServers ? Object.keys(mcp.mcpServers) : [];
-  check('mcp.json: only windows-cmd server registered', keys.length === 1 && keys[0] === 'windows-cmd', keys.join(',') || 'none');
-  const entry = mcp && mcp.mcpServers ? mcp.mcpServers['windows-cmd'] : null;
+  check('mcp.json: only system-cmd server registered', keys.length === 1 && keys[0] === 'system-cmd', keys.join(',') || 'none');
+  const entry = mcp && mcp.mcpServers ? mcp.mcpServers['system-cmd'] : null;
   check('mcp.json: command and args exact',
     !!entry && entry.command === 'C:\\Program Files\\nodejs\\node.exe' &&
-    Array.isArray(entry.args) && entry.args.length === 1 && entry.args[0] === 'D:\\qwen-finetune\\mcp\\windows-cmd\\server.mjs',
+    Array.isArray(entry.args) && entry.args.length === 1 && entry.args[0] === 'D:\\qwen-finetune\\mcp\\system-cmd\\server.mjs',
     entry ? JSON.stringify(entry) : 'missing');
   let bak = null;
   try { bak = JSON.parse(fs.readFileSync(MCP_BAK, 'utf8')); } catch (e) { bak = null; }
@@ -274,7 +274,7 @@ async function main() {
     }, 15000);
     const ir = init.result || {};
     check('initialize: protocolVersion 2024-11-05 echoed', ir.protocolVersion === '2024-11-05', String(ir.protocolVersion));
-    check('initialize: serverInfo + tools capability present', ir.serverInfo && ir.serverInfo.name === 'windows-cmd' && ir.capabilities && ir.capabilities.tools !== undefined, JSON.stringify(ir.serverInfo || {}));
+    check('initialize: serverInfo + tools capability present', ir.serverInfo && ir.serverInfo.name === 'system-cmd' && ir.capabilities && ir.capabilities.tools !== undefined, JSON.stringify(ir.serverInfo || {}));
     notify('notifications/initialized');
 
     // ping

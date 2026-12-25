@@ -1,0 +1,1001 @@
+id,category,phase,pass,name,detail,ms
+1,protocol,proto,PASS,"initialize returns jsonrpc 2.0","",59
+2,protocol,proto,PASS,"initialize echoes numeric id","",1
+3,protocol,proto,PASS,"initialize protocolVersion is 2024-11-05","",0
+4,protocol,proto,PASS,"initialize capabilities.tools present with listChanged false","",1
+5,protocol,proto,PASS,"initialize serverInfo name=windows-cmd with version","",1
+6,protocol,proto,PASS,"notifications/initialized produces no response","",0
+7,protocol,proto,PASS,"ping returns empty object result","",1
+8,protocol,proto,PASS,"string id is echoed with type preserved","",0
+9,protocol,proto,PASS,"tools/list returns jsonrpc 2.0 and result.tools array","",1
+10,protocol,proto,PASS,"tools/list exposes exactly 29 tools","",0
+11,protocol,proto,PASS,"tools/list names are unique","",0
+12,protocol,proto,PASS,"tools/list names match [a-z0-9_]+","",1
+13,protocol,proto,PASS,"tools/list every description non-empty (>= 10 chars)","",1
+14,protocol,proto,PASS,"tools/list every inputSchema.type is object","",0
+15,protocol,proto,PASS,"tools/list every inputSchema.properties is plain object","",0
+16,protocol,proto,PASS,"tools/list exact tool name set matches contract","",0
+17,protocol,proto,PASS,"unknown tool returns JSON-RPC error -32602","",2
+18,protocol,proto,PASS,"tools/call missing name returns -32602 Unknown tool (missing)","",1
+19,protocol,proto,PASS,"tools/call without params returns -32602","",1
+20,protocol,proto,PASS,"invalid JSON line returns parse error -32700 with id null","",0
+21,protocol,proto,PASS,"request without method returns -32600 Invalid Request","",1
+22,protocol,proto,PASS,"unknown method returns -32601 Method not found","",1
+23,protocol,proto,PASS,"unknown notification produces no response","",0
+24,protocol,proto,PASS,"tools/call get_system_info with arguments omitted returns text content","",1493
+25,protocol,proto,PASS,"validation error returns result.isError=true and text starting with Error:","",1
+26,schema,pool,PASS,"get_system_info: schema shape valid","",1
+27,schema,pool,PASS,"get_system_info: parameter contract matches","",1
+28,schema,pool,PASS,"get_disk_health: schema shape valid","",2
+29,schema,pool,PASS,"get_disk_health: parameter contract matches","",6
+30,schema,pool,PASS,"list_processes: schema shape valid","",2
+31,schema,pool,PASS,"list_processes: parameter contract matches","",4
+32,schema,pool,PASS,"list_services: schema shape valid","",9
+33,schema,pool,PASS,"list_services: parameter contract matches","",4
+34,schema,pool,PASS,"get_event_logs: schema shape valid","",4
+35,schema,pool,PASS,"get_event_logs: parameter contract matches","",5
+36,schema,pool,PASS,"get_network_info: schema shape valid","",5
+37,schema,pool,PASS,"get_network_info: parameter contract matches","",5
+38,schema,pool,PASS,"get_firewall_rules: schema shape valid","",5
+39,schema,pool,PASS,"get_firewall_rules: parameter contract matches","",6
+40,schema,pool,PASS,"list_installed_apps: schema shape valid","",6
+41,schema,pool,PASS,"list_installed_apps: parameter contract matches","",5
+42,schema,pool,PASS,"list_hotfixes: schema shape valid","",6
+43,schema,pool,PASS,"list_hotfixes: parameter contract matches","",11
+44,schema,pool,PASS,"get_startup_items: schema shape valid","",14
+45,schema,pool,PASS,"get_startup_items: parameter contract matches","",4
+46,schema,pool,PASS,"get_scheduled_tasks: schema shape valid","",5
+47,schema,pool,PASS,"get_scheduled_tasks: parameter contract matches","",4
+48,schema,pool,PASS,"search_files: schema shape valid","",6
+49,schema,pool,PASS,"search_files: parameter contract matches","",7
+50,schema,pool,PASS,"read_file_text: schema shape valid","",7
+51,schema,pool,PASS,"read_file_text: parameter contract matches","",8
+52,schema,pool,PASS,"get_restore_points: schema shape valid","",7
+53,schema,pool,PASS,"get_restore_points: parameter contract matches","",7
+54,schema,pool,PASS,"get_recent_changes: schema shape valid","",7
+55,schema,pool,PASS,"get_recent_changes: parameter contract matches","",7
+56,schema,pool,PASS,"get_problem_devices: schema shape valid","",8
+57,schema,pool,PASS,"get_problem_devices: parameter contract matches","",7
+58,schema,pool,PASS,"get_defender_status: schema shape valid","",7
+59,schema,pool,PASS,"get_defender_status: parameter contract matches","",7
+60,schema,pool,PASS,"get_bitlocker_status: schema shape valid","",7
+61,schema,pool,PASS,"get_bitlocker_status: parameter contract matches","",7
+62,schema,pool,PASS,"get_printers: schema shape valid","",7
+63,schema,pool,PASS,"get_printers: parameter contract matches","",7
+64,schema,pool,PASS,"get_audio_devices: schema shape valid","",7
+65,schema,pool,PASS,"get_audio_devices: parameter contract matches","",7
+66,schema,pool,PASS,"get_wifi_profiles: schema shape valid","",7
+67,schema,pool,PASS,"get_wifi_profiles: parameter contract matches","",7
+68,schema,pool,PASS,"get_proxy_settings: schema shape valid","",7
+69,schema,pool,PASS,"get_proxy_settings: parameter contract matches","",7
+70,schema,pool,PASS,"get_hosts_file: schema shape valid","",7
+71,schema,pool,PASS,"get_hosts_file: parameter contract matches","",7
+72,schema,pool,PASS,"get_minidumps: schema shape valid","",7
+73,schema,pool,PASS,"get_minidumps: parameter contract matches","",7
+74,schema,pool,PASS,"get_smart_status: schema shape valid","",7
+75,schema,pool,PASS,"get_smart_status: parameter contract matches","",8
+76,schema,pool,PASS,"get_battery_health: schema shape valid","",7
+77,schema,pool,PASS,"get_battery_health: parameter contract matches","",8
+78,schema,pool,PASS,"get_env_summary: schema shape valid","",7
+79,schema,pool,PASS,"get_env_summary: parameter contract matches","",8
+80,schema,pool,PASS,"run_command: schema shape valid","",7
+81,schema,pool,PASS,"run_command: parameter contract matches","",8
+82,schema,pool,PASS,"create_restore_point: schema shape valid","",8
+83,schema,pool,PASS,"create_restore_point: parameter contract matches","",9
+84,schema,pool,PASS,"global: tools/list has 29 unique tools","",8
+85,schema,pool,PASS,"global: get_system_info is first read tool and create_restore_point is last","",9
+86,read-basic,pool,PASS,"get_system_info: default call returns sane validated output","",1710
+87,read-basic,pool,PASS,"get_disk_health: default call returns sane validated output","",1760
+88,read-basic,pool,PASS,"list_processes: default call returns sane validated output","",419
+89,read-basic,pool,PASS,"list_services: default call returns sane validated output","",936
+90,read-basic,pool,PASS,"get_event_logs: default call returns sane validated output","",565
+91,read-basic,pool,PASS,"get_network_info: default call returns sane validated output","",3908
+92,read-basic,pool,PASS,"get_firewall_rules: default call returns sane validated output","",2028
+93,read-basic,pool,PASS,"list_installed_apps: default call returns sane validated output","",526
+94,read-basic,pool,PASS,"list_hotfixes: default call returns sane validated output","",865
+95,read-basic,pool,PASS,"get_startup_items: default call returns sane validated output","",375
+96,read-basic,pool,PASS,"get_scheduled_tasks: default call returns sane validated output","",1936
+97,read-basic,pool,PASS,"search_files: default call returns sane validated output","",469
+98,read-basic,pool,PASS,"read_file_text: default call returns sane validated output","",419
+99,read-basic,pool,PASS,"get_restore_points: default call returns sane validated output","",426
+100,read-basic,pool,PASS,"get_recent_changes: default call returns sane validated output","",1170
+101,read-basic,pool,PASS,"get_problem_devices: default call returns sane validated output","",945
+102,read-basic,pool,PASS,"get_defender_status: default call returns sane validated output","",908
+103,read-basic,pool,PASS,"get_bitlocker_status: default call returns sane validated output","",5533
+104,read-basic,pool,PASS,"get_printers: default call returns sane validated output","",972
+105,read-basic,pool,PASS,"get_audio_devices: default call returns sane validated output","",1039
+106,read-basic,pool,PASS,"get_wifi_profiles: default call returns sane validated output","",466
+107,read-basic,pool,PASS,"get_proxy_settings: default call returns sane validated output","",444
+108,read-basic,pool,PASS,"get_hosts_file: default call returns sane validated output","",406
+109,read-basic,pool,PASS,"get_minidumps: default call returns sane validated output","",360
+110,read-basic,pool,PASS,"get_smart_status: default call returns sane validated output","",1567
+111,read-basic,pool,PASS,"get_battery_health: default call returns sane validated output","",829
+112,read-basic,pool,PASS,"get_env_summary: default call returns sane validated output","",391
+113,read-basic,pool,PASS,"get_system_info: repeated call is consistent","",1611
+114,read-basic,pool,PASS,"get_disk_health: repeated call is consistent","",1573
+115,read-basic,pool,PASS,"list_processes: repeated call is consistent","",315
+116,read-basic,pool,PASS,"list_services: repeated call is consistent","",771
+117,read-basic,pool,PASS,"get_event_logs: repeated call is consistent","",419
+118,read-basic,pool,PASS,"get_network_info: repeated call is consistent","",3914
+119,read-basic,pool,PASS,"get_firewall_rules: repeated call is consistent","",1915
+120,read-basic,pool,PASS,"list_installed_apps: repeated call is consistent","",563
+121,read-basic,pool,PASS,"list_hotfixes: repeated call is consistent","",873
+122,read-basic,pool,PASS,"get_startup_items: repeated call is consistent","",389
+123,read-basic,pool,PASS,"get_scheduled_tasks: repeated call is consistent","",1806
+124,read-basic,pool,PASS,"search_files: repeated call is consistent","",408
+125,read-basic,pool,PASS,"read_file_text: repeated call is consistent","",387
+126,read-basic,pool,PASS,"get_restore_points: repeated call is consistent","",392
+127,read-basic,pool,PASS,"get_recent_changes: repeated call is consistent","",1210
+128,read-basic,pool,PASS,"get_problem_devices: repeated call is consistent","",931
+129,read-basic,pool,PASS,"get_defender_status: repeated call is consistent","",897
+130,read-basic,pool,PASS,"get_bitlocker_status: repeated call is consistent","",5590
+131,read-basic,pool,PASS,"get_printers: repeated call is consistent","",988
+132,read-basic,pool,PASS,"get_audio_devices: repeated call is consistent","",1101
+133,read-basic,pool,PASS,"get_wifi_profiles: repeated call is consistent","",510
+134,read-basic,pool,PASS,"get_proxy_settings: repeated call is consistent","",479
+135,read-basic,pool,PASS,"get_hosts_file: repeated call is consistent","",396
+136,read-basic,pool,PASS,"get_minidumps: repeated call is consistent","",349
+137,read-basic,pool,PASS,"get_smart_status: repeated call is consistent","",1573
+138,read-basic,pool,PASS,"get_battery_health: repeated call is consistent","",854
+139,read-basic,pool,PASS,"get_env_summary: repeated call is consistent","",433
+140,read-basic,pool,PASS,"get_system_info: unknown extra argument is ignored","",1654
+141,read-basic,pool,PASS,"get_disk_health: unknown extra argument is ignored","",1587
+142,read-basic,pool,PASS,"list_processes: unknown extra argument is ignored","",314
+143,read-basic,pool,PASS,"list_services: unknown extra argument is ignored","",808
+144,read-basic,pool,PASS,"get_event_logs: unknown extra argument is ignored","",416
+145,read-basic,pool,PASS,"get_network_info: unknown extra argument is ignored","",3909
+146,read-basic,pool,PASS,"get_firewall_rules: unknown extra argument is ignored","",1912
+147,read-basic,pool,PASS,"list_installed_apps: unknown extra argument is ignored","",582
+148,read-basic,pool,PASS,"list_hotfixes: unknown extra argument is ignored","",882
+149,read-basic,pool,PASS,"get_startup_items: unknown extra argument is ignored","",388
+150,read-basic,pool,PASS,"get_scheduled_tasks: unknown extra argument is ignored","",1820
+151,read-basic,pool,PASS,"search_files: unknown extra argument is ignored","",418
+152,read-basic,pool,PASS,"read_file_text: unknown extra argument is ignored","",368
+153,read-basic,pool,PASS,"get_restore_points: unknown extra argument is ignored","",410
+154,read-basic,pool,PASS,"get_recent_changes: unknown extra argument is ignored","",1152
+155,read-basic,pool,PASS,"get_problem_devices: unknown extra argument is ignored","",941
+156,read-basic,pool,PASS,"get_defender_status: unknown extra argument is ignored","",875
+157,read-basic,pool,PASS,"get_bitlocker_status: unknown extra argument is ignored","",5560
+158,read-basic,pool,PASS,"get_printers: unknown extra argument is ignored","",933
+159,read-basic,pool,PASS,"get_audio_devices: unknown extra argument is ignored","",1020
+160,read-basic,pool,PASS,"get_wifi_profiles: unknown extra argument is ignored","",462
+161,read-basic,pool,PASS,"get_proxy_settings: unknown extra argument is ignored","",441
+162,read-basic,pool,PASS,"get_hosts_file: unknown extra argument is ignored","",391
+163,read-basic,pool,PASS,"get_minidumps: unknown extra argument is ignored","",385
+164,read-basic,pool,PASS,"get_smart_status: unknown extra argument is ignored","",1775
+165,read-basic,pool,PASS,"get_battery_health: unknown extra argument is ignored","",910
+166,read-basic,pool,PASS,"get_env_summary: unknown extra argument is ignored","",384
+167,param-processes,pool,PASS,"list_processes count=1 -> top 1","",379
+168,param-processes,pool,PASS,"list_processes count=2 -> top 2","",356
+169,param-processes,pool,PASS,"list_processes count=3 -> top 3","",343
+170,param-processes,pool,PASS,"list_processes count=5 -> top 5","",345
+171,param-processes,pool,PASS,"list_processes count=10 -> top 10","",361
+172,param-processes,pool,PASS,"list_processes count=20 -> top 20","",394
+173,param-processes,pool,PASS,"list_processes count=50 -> top 50","",382
+174,param-processes,pool,PASS,"list_processes count=0 -> top 1","",368
+175,param-processes,pool,PASS,"list_processes count=-1 -> top 1","",381
+176,param-processes,pool,PASS,"list_processes count=-99 -> top 1","",358
+177,param-processes,pool,PASS,"list_processes count=51 -> top 50","",409
+178,param-processes,pool,PASS,"list_processes count=100 -> top 50","",403
+179,param-processes,pool,PASS,"list_processes count=999 -> top 50","",400
+180,param-processes,pool,PASS,"list_processes count=3.9 -> top 3","",376
+181,param-processes,pool,PASS,"list_processes count=2.2 -> top 2","",367
+182,param-processes,pool,PASS,"list_processes count=""7"" -> top 7","",365
+183,param-processes,pool,PASS,"list_processes count=""1"" -> top 1","",376
+184,param-processes,pool,PASS,"list_processes count=null -> top 10","",377
+185,param-processes,pool,PASS,"list_processes count="""" -> top 10","",394
+186,param-processes,pool,PASS,"list_processes count=undefined -> top 10","",392
+187,param-processes,pool,PASS,"list_processes count=true -> top 1","",384
+188,param-processes,pool,PASS,"list_processes count=""abc"" rejected","",1
+189,param-processes,pool,PASS,"list_processes count=""NaN"" rejected","",1
+190,param-processes,pool,PASS,"list_processes count={} rejected","",1
+191,param-processes,pool,PASS,"list_processes count=[] coerces to 0 and clamps to top 1","",381
+192,param-services,pool,PASS,"list_services default no args","",910
+193,param-services,pool,PASS,"list_services max=5 default status","",878
+194,param-services,pool,PASS,"list_services status running max=5","",885
+195,param-services,pool,PASS,"list_services status stopped max=5","",889
+196,param-services,pool,PASS,"list_services status all max=5","",873
+197,param-services,pool,PASS,"list_services status RUNNING case-insensitive","",851
+198,param-services,pool,PASS,"list_services status All mixed case","",843
+199,param-services,pool,PASS,"list_services status empty defaults running","",861
+200,param-services,pool,PASS,"list_services status null defaults running","",864
+201,param-services,pool,PASS,"list_services filter spooler all","",848
+202,param-services,pool,PASS,"list_services filter SPOOLER uppercase","",892
+203,param-services,pool,PASS,"list_services filter with surrounding spaces","",928
+204,param-services,pool,PASS,"list_services filter wuauserv all","",933
+205,param-services,pool,PASS,"list_services filter Winmgmt all","",951
+206,param-services,pool,PASS,"list_services filter Dnscache all","",968
+207,param-services,pool,PASS,"list_services filter eventlog all","",970
+208,param-services,pool,PASS,"list_services filter no match","",422
+209,param-services,pool,PASS,"list_services filter 120 chars no match accepted","",454
+210,param-services,pool,PASS,"list_services filter display name substring ""Print Spooler""","",947
+211,param-services,pool,PASS,"list_services combined filter svc status all max 1","",957
+212,param-services,pool,PASS,"list_services combined spooler running max 10","",1007
+213,param-services,pool,PASS,"list_services combined stopped max 100","",1027
+214,param-services,pool,PASS,"list_services max=1 clamps/selects 1","",980
+215,param-services,pool,PASS,"list_services max=2 clamps/selects 2","",960
+216,param-services,pool,PASS,"list_services max=5 clamps/selects 5","",957
+217,param-services,pool,PASS,"list_services max=10 clamps/selects 10","",966
+218,param-services,pool,PASS,"list_services max=25 clamps/selects 25","",981
+219,param-services,pool,PASS,"list_services max=30 clamps/selects 30","",977
+220,param-services,pool,PASS,"list_services max=100 clamps/selects 100","",1044
+221,param-services,pool,PASS,"list_services max=0 clamps/selects 1","",967
+222,param-services,pool,PASS,"list_services max=-5 clamps/selects 1","",964
+223,param-services,pool,PASS,"list_services max=101 clamps/selects 100","",1008
+224,param-services,pool,PASS,"list_services max=500 clamps/selects 100","",1035
+225,param-services,pool,PASS,"list_services max=""7"" clamps/selects 7","",962
+226,param-services,pool,PASS,"list_services max=3.9 clamps/selects 3","",956
+227,param-services,pool,PASS,"list_services max=true clamps/selects 1","",928
+228,param-services,pool,PASS,"list_services max=null clamps/selects 30","",1021
+229,param-services,pool,PASS,"list_services max="""" clamps/selects 30","",1017
+230,param-services,pool,PASS,"list_services status=paused rejected","",1
+231,param-services,pool,PASS,"list_services status=foo rejected","",1
+232,param-services,pool,PASS,"list_services status=5 rejected","",1
+233,param-services,pool,PASS,"list_services max=abc rejected","",1
+234,param-services,pool,PASS,"list_services max={} rejected","",1
+235,param-services,pool,PASS,"list_services filter=121 chars rejected","",1
+236,param-services,pool,PASS,"list_services filter with newline rejected","",1
+237,param-services,pool,PASS,"list_services filter with control char rejected","",1
+238,param-services,pool,PASS,"list_services filter=5 rejected","",1
+239,param-events,pool,PASS,"get_event_logs count=1 -> last 1","",499
+240,param-events,pool,PASS,"get_event_logs count=2 -> last 2","",476
+241,param-events,pool,PASS,"get_event_logs count=5 -> last 5","",519
+242,param-events,pool,PASS,"get_event_logs count=10 -> last 10","",513
+243,param-events,pool,PASS,"get_event_logs count=25 -> last 25","",584
+244,param-events,pool,PASS,"get_event_logs count=50 -> last 50","",655
+245,param-events,pool,PASS,"get_event_logs count=0 -> last 1","",500
+246,param-events,pool,PASS,"get_event_logs count=-3 -> last 1","",495
+247,param-events,pool,PASS,"get_event_logs count=51 -> last 50","",677
+248,param-events,pool,PASS,"get_event_logs count=999 -> last 50","",644
+249,param-events,pool,PASS,"get_event_logs count=""7"" -> last 7","",518
+250,param-events,pool,PASS,"get_event_logs count=2.9 -> last 2","",500
+251,param-events,pool,PASS,"get_event_logs count=null -> last 10","",528
+252,param-events,pool,PASS,"get_event_logs count="""" -> last 10","",532
+253,param-events,pool,PASS,"get_event_logs count=abc rejected","",1
+254,param-events,pool,PASS,"get_event_logs count={} rejected","",1
+255,param-firewall,pool,PASS,"get_firewall_rules default returns rules or no-match","",2240
+256,param-firewall,pool,PASS,"get_firewall_rules name=""Remote Desktop"" shows matches","",2128
+257,param-firewall,pool,PASS,"get_firewall_rules name lowercase matches","",2232
+258,param-firewall,pool,PASS,"get_firewall_rules name=""Core Networking"" shows matches","",2341
+259,param-firewall,pool,PASS,"get_firewall_rules name=""Block"" returns valid format","",2180
+260,param-firewall,pool,PASS,"get_firewall_rules no match message","",2226
+261,param-firewall,pool,PASS,"get_firewall_rules name="""" acts as no filter","",2395
+262,param-firewall,pool,PASS,"get_firewall_rules name whitespace trimmed","",2374
+263,param-firewall,pool,PASS,"get_firewall_rules name=""Remote Desktop"" + unknown arg","",2380
+264,param-firewall,pool,PASS,"get_firewall_rules name 121 chars rejected","",1
+265,param-firewall,pool,PASS,"get_firewall_rules name=123 rejected","",1
+266,param-firewall,pool,PASS,"get_firewall_rules name with newline rejected","",1
+267,param-search,pool,PASS,"search *.txt returns expected tree, excludes depth-3 hidden.txt","",491
+268,param-search,pool,PASS,"search *.log returns gamma.log and epsilon.log only","",472
+269,param-search,pool,PASS,"search *.md returns notes.md only","",456
+270,param-search,pool,PASS,"search *.TXT is case-insensitive for files","",441
+271,param-search,pool,PASS,"search *.txt also matches UPPER.TXT","",448
+272,param-search,pool,PASS,"search exact alpha.txt excludes beta.txt","",442
+273,param-search,pool,PASS,"search report* finds report_2026.txt","",481
+274,param-search,pool,PASS,"search rep* finds report_2026.txt","",486
+275,param-search,pool,PASS,"search no-such-* returns no files message","",448
+276,param-search,pool,PASS,"search * returns all 12 reachable files and excludes hidden.txt","",559
+277,param-search,pool,PASS,"search ?????.txt matches 5-char stem only (alpha)","",537
+278,param-search,pool,PASS,"search two words.txt (pattern with space)","",540
+279,param-search,pool,PASS,"search path with trailing backslash works","",523
+280,param-search,pool,PASS,"search path with forward slashes works","",525
+281,param-search,pool,PASS,"search path with lowercase drive works","",495
+282,param-search,pool,PASS,"search in sub1 includes delta and level2","",504
+283,param-search,pool,PASS,"search in deep includes level2 and level3 hidden (depth relative to search root; excludes delta)","",513
+284,param-search,pool,PASS,"search empty folder returns no files","",438
+285,param-search,pool,PASS,"search path pointing to a file explains not a folder","",395
+286,param-search,pool,PASS,"search nonexistent path returns not found message","",398
+287,param-search,pool,PASS,"search extra unknown arg ignored","",501
+288,param-search,pool,PASS,"search missing path rejected","",1
+289,param-search,pool,PASS,"search empty path rejected","",1
+290,param-search,pool,PASS,"search missing pattern rejected","",1
+291,param-search,pool,PASS,"search empty pattern rejected","",1
+292,param-search,pool,PASS,"search pattern with forward slash rejected","",1
+293,param-search,pool,PASS,"search pattern with backslash rejected","",3
+294,param-search,pool,PASS,"search path with newline rejected","",3
+295,param-search,pool,PASS,"search pattern with newline rejected","",3
+296,param-search,pool,PASS,"search path with control char rejected","",3
+297,param-search,pool,PASS,"search pattern with control char rejected","",3
+298,param-search,pool,PASS,"search path 501 chars rejected","",2
+299,param-search,pool,PASS,"search pattern 129 chars rejected","",2
+300,param-search,pool,PASS,"search non-string path rejected","",2
+301,param-search,pool,PASS,"search array pattern rejected","",3
+302,param-search,pool,PASS,"search both params omitted rejected","",3
+303,param-readfile,pool,PASS,"read utf8.txt returns header and 3 lines","",469
+304,param-readfile,pool,PASS,"read utf8.txt header shows 3 lines and not truncated","",458
+305,param-readfile,pool,PASS,"read bom.txt strips BOM and shows both lines","",445
+306,param-readfile,pool,PASS,"read empty.txt reports empty file 0 bytes","",461
+307,param-readfile,pool,PASS,"read long.txt truncated at 200 lines","",568
+308,param-readfile,pool,PASS,"read unicode.txt preserves Bangla and emoji","",444
+309,param-readfile,pool,PASS,"read single.txt no trailing newline still 1 line","",439
+310,param-readfile,pool,PASS,"read crlf.txt normalizes line endings","",447
+311,param-readfile,pool,PASS,"read missing file returns File not found","",406
+312,param-readfile,pool,PASS,"read folder path returns not a file message","",437
+313,param-readfile,pool,PASS,"read_file_text missing path rejected","",3
+314,param-readfile,pool,PASS,"read_file_text empty path rejected","",3
+315,param-readfile,pool,PASS,"read_file_text whitespace path rejected","",3
+316,param-readfile,pool,PASS,"read_file_text numeric path rejected","",3
+317,param-readfile,pool,PASS,"read_file_text array path rejected","",3
+318,param-readfile,pool,PASS,"read_file_text object path rejected","",3
+319,param-readfile,pool,PASS,"read_file_text path with newline rejected","",3
+320,param-readfile,pool,PASS,"read_file_text path with CR rejected","",2
+321,param-readfile,pool,PASS,"read_file_text path with control char rejected","",3
+322,param-readfile,pool,PASS,"read_file_text path 1001 chars rejected","",3
+323,param-readfile,pool,PASS,"read path with trailing spaces is trimmed","",442
+324,param-readfile,pool,PASS,"read path with leading spaces is trimmed","",449
+325,param-readfile,pool,PASS,"read_file_text repeated call returns identical text","",870
+326,param-readfile,pool,PASS,"read file with spaces in name and path","",423
+327,param-readfile,pool,PASS,"read lines200.txt exactly 200 lines not truncated","",604
+328,param-readfile,pool,PASS,"read header byte count matches real file size","",446
+329,param-readfile,pool,PASS,"read header exact format with separator","",433
+330,param-readfile,pool,PASS,"read works with forward-slash path","",437
+331,param-readfile,pool,PASS,"read missing nested path returns File not found","",386
+332,param-readfile,pool,PASS,"read bom header shows 2 lines","",432
+333,run_command,pool,PASS,"ps: Write-Output hello-sandbox","",372
+334,run_command,pool,PASS,"ps: Write-Output (1+1) outputs 2","",411
+335,run_command,pool,PASS,"ps: Write-Output (2 * 21) outputs 42","",354
+336,run_command,pool,PASS,"ps: Get-Date -Format yyyy-MM-dd","",375
+337,run_command,pool,PASS,"ps: PSVersion major is 5","",383
+338,run_command,pool,PASS,"ps: [Environment]::UserName is t4nv1r","",359
+339,run_command,pool,PASS,"ps: $env:USERPROFILE path","",376
+340,run_command,pool,PASS,"ps: double-quoted string preserved","",388
+341,run_command,pool,PASS,"ps: single-quoted $env not expanded","",382
+342,run_command,pool,PASS,"ps: double-quoted $env:USERNAME expanded","",372
+343,run_command,pool,PASS,"ps: string multiply xxxxx","",383
+344,run_command,pool,PASS,"ps: range join 1,2,3,4,5","",369
+345,run_command,pool,PASS,"ps: hashtable to compressed JSON","",417
+346,run_command,pool,PASS,"ps: math round PI to 3.14","",379
+347,run_command,pool,PASS,"ps: boolean and false outputs False","",363
+348,run_command,pool,PASS,"ps: modulo 10 % 3 = 1","",348
+349,run_command,pool,PASS,"ps: string ToUpper HELLO","",360
+350,run_command,pool,PASS,"ps: Substring(1,2) = bc","",364
+351,run_command,pool,PASS,"ps: file Length matches real size","",406
+352,run_command,pool,PASS,"ps: Get-ChildItem -File Measure-Object count","",420
+353,run_command,pool,PASS,"ps: Test-Path existing fixture True","",394
+354,run_command,pool,PASS,"ps: Test-Path missing False","",371
+355,run_command,pool,PASS,"ps: Measure-Object -Line on utf8.txt = 3","",394
+356,run_command,pool,PASS,"ps: Get-Content -Raw single.txt trimmed","",394
+357,run_command,pool,PASS,"ps: PID greater than 0 True","",376
+358,run_command,pool,PASS,"cmd: echo hello-cmd","",73
+359,run_command,pool,PASS,"cmd: ver shows Microsoft Windows","",74
+360,run_command,pool,PASS,"cmd: echo %USERNAME%","",74
+361,run_command,pool,PASS,"cmd: echo %USERPROFILE%","",75
+362,run_command,pool,PASS,"cmd: set variable and echo it (separate lines)","",95
+363,run_command,pool,PASS,"cmd: if exist fixture prints EXISTS","",92
+364,run_command,pool,PASS,"cmd: two echo lines with &","",73
+365,run_command,pool,PASS,"cmd: dir /b single file","",92
+366,run_command,pool,PASS,"cmd: type single.txt","",77
+367,run_command,pool,PASS,"cmd: cd prints drive path","",73
+368,run_command,pool,PASS,"cmd: mkdir then check exists CREATED","",71
+369,run_command,pool,PASS,"cmd: redirect echo to file and type it","",75
+370,run_command,pool,PASS,"cmd: copy file and type destination","",78
+371,run_command,pool,PASS,"cmd: ren file and verify RENAMED","",72
+372,run_command,pool,PASS,"cmd: exit /b 9 returns exit code 9","",83
+373,run_command,pool,PASS,"ps: exit 0","",384
+374,run_command,pool,PASS,"ps: exit 5","",371
+375,run_command,pool,PASS,"ps: exit 255","",373
+376,run_command,pool,PASS,"ps: output then exit 3","",415
+377,run_command,pool,PASS,"cmd: exit /b 0","",74
+378,run_command,pool,PASS,"cmd: exit /b 7","",83
+379,run_command,pool,PASS,"cmd: echo pre then exit /b 4","",98
+380,run_command,pool,PASS,"ps: Write-Error produces err-text and nonzero exit","",487
+381,run_command,pool,PASS,"ps: stdout and stderr both captured","",380
+382,run_command,pool,PASS,"ps: stderr only captured","",371
+383,run_command,pool,PASS,"ps: throw includes boom-msg and nonzero exit","",483
+384,run_command,pool,PASS,"cmd: unknown command gives nonzero and not recognized","",82
+385,run_command,pool,PASS,"ps: Get-Item nonexistent gives nonzero and Cannot find path","",507
+386,run_command,pool,PASS,"ps: multiline two outputs","",385
+387,run_command,pool,PASS,"ps: Write-Output done exit 0","",374
+388,run_command,pool,PASS,"ps: no output shows (no output)","",372
+389,run_command,pool,PASS,"ps: 9000-char output gets truncated marker","",382
+390,run_command,pool,PASS,"ps: 20000-char output truncation reports total >= 20000","",403
+391,run_command,pool,PASS,"ps: range join 2000 truncated preserving prefix","",381
+392,run_command,pool,PASS,"cmd: for /L echo rows","",81
+393,run_command,pool,PASS,"ps: for loop outputs loop-1..3","",360
+394,run_command,pool,PASS,"ps: pipeline ForEach-Object item-*","",365
+395,run_command,pool,PASS,"ps: backtick-n newline inside string","",369
+396,run_command,pool,PASS,"ps: multiline command with comment","",355
+397,run_command,pool,PASS,"ps: response text format starts with exit code header","",355
+398,run_command,pool,PASS,"ps file: New-Item File creates file","",388
+399,run_command,pool,PASS,"ps file: New-Item Directory creates folder","",406
+400,run_command,pool,PASS,"ps file: Set-Content writes hello","",397
+401,run_command,pool,PASS,"ps file: Set-Content then Get-Content returns hello","",416
+402,run_command,pool,PASS,"ps file: Set-Content -Encoding UTF8 preserves Bangla","",405
+403,run_command,pool,PASS,"ps file: Add-Content appends second line","",413
+404,run_command,pool,PASS,"ps file: Copy-Item file creates identical copy","",404
+405,run_command,pool,PASS,"ps file: Move-Item moves file","",402
+406,run_command,pool,PASS,"ps file: Rename-Item renames file","",414
+407,run_command,pool,PASS,"ps file: Test-Path existing file True","",414
+408,run_command,pool,PASS,"ps file: Test-Path missing file False","",409
+409,run_command,pool,PASS,"ps file: nested directory creation with -Force","",402
+410,run_command,pool,PASS,"ps file: Get-ChildItem -File count matches sandbox","",402
+411,run_command,pool,PASS,"ps file: Get-Item Length matches real size","",389
+412,run_command,pool,PASS,"ps file: Get-Content -Encoding UTF8 -TotalCount 2 excludes line 3","",435
+413,run_command,pool,PASS,"ps file: Select-String finds Line 2","",415
+414,run_command,pool,PASS,"ps file: Out-File writes content","",365
+415,run_command,pool,PASS,"ps file: Set-Content array writes 3 lines","",412
+416,run_command,pool,PASS,"ps file: Get-Content -Raw returns single string","",431
+417,run_command,pool,PASS,"ps file: create dir and file with spaces in names","",433
+418,run_command,pool,PASS,"ps file: create unicode filename ফাইল.txt","",417
+419,run_command,pool,PASS,"ps file: Copy-Item wildcard copies all *.txt","",412
+420,run_command,pool,PASS,"ps file: Get-ChildItem -Filter *.log filters correctly","",414
+421,run_command,pool,PASS,"ps file: Measure-Object Length Sum = 60 for 10+20+30 byte files","",413
+422,run_command,pool,PASS,"ps file: Get-Content -Encoding UTF8 utf8.txt includes symbol ✓","",434
+423,run_command,pool,PASS,"ps file: Get-Content bom.txt includes BOM first line","",399
+424,run_command,pool,PASS,"ps file: Get-Content -Encoding UTF8 unicode.txt includes Bangla and emoji","",433
+425,run_command,pool,PASS,"ps file: Set-Content escaped single quote","",394
+426,run_command,pool,PASS,"ps file: New then Rename then Test-Path True","",385
+427,run_command,pool,PASS,"ps file: Copy-Item -Recurse copies directory tree","",393
+428,run_command,pool,PASS,"ps file: Move-Item moves directory with file","",396
+429,run_command,pool,PASS,"ps file: Set-Content -NoNewline gives exact 3 bytes abc","",400
+430,run_command,pool,PASS,"ps file: Add-Content appends emoji","",391
+431,run_command,pool,PASS,"ps file: Get-FileHash matches crypto SHA256","",496
+432,run_command,pool,PASS,"ps file: Get-Content nonexistent gives nonzero and Cannot find path","",496
+433,run_command,pool,PASS,"ps file: Get-ChildItem -Directory count matches sandbox","",397
+434,run_command,pool,PASS,"ps file: PSIsContainer True for directory","",390
+435,run_command,pool,PASS,"ps file: Test-Path -PathType Leaf False for directory","",389
+436,run_command,pool,PASS,"ps file: Join-Path builds D:\a\b","",386
+437,run_command,pool,PASS,"timeout: PowerShell sleep 3 with timeout 1 gives exit 124","",1039
+438,run_command,pool,PASS,"timeout: cmd ping 4 with timeout 1 gives exit 124","",3098
+439,run_command,pool,PASS,"timeout: sleep 300ms with timeout 5 succeeds","",635
+440,run_command,pool,PASS,"timeout: quick command with timeout 1 succeeds","",305
+441,run_command,pool,PASS,"timeout: timeout_seconds 0 clamps to 1 and times out","",1036
+442,run_command,pool,PASS,"timeout: timeout_seconds -5 clamps to 1 and times out","",1055
+443,run_command,pool,PASS,"timeout: string ""5"" accepted","",227
+444,run_command,pool,PASS,"timeout: float 2.7 truncates to 2 accepted","",238
+445,run_command,pool,PASS,"timeout: null uses default 120","",236
+446,run_command,pool,PASS,"timeout: empty string uses default 120","",283
+447,run_command,pool,PASS,"validation: missing command rejected","",1
+448,run_command,pool,PASS,"validation: empty command rejected","",1
+449,run_command,pool,PASS,"validation: whitespace command rejected","",1
+450,run_command,pool,PASS,"validation: null command rejected","",0
+451,run_command,pool,PASS,"validation: numeric command rejected","",1
+452,run_command,pool,PASS,"validation: array command rejected","",1
+453,run_command,pool,PASS,"validation: object command rejected","",1
+454,run_command,pool,PASS,"validation: boolean command rejected","",1
+455,run_command,pool,PASS,"validation: command >100000 chars rejected","",2
+456,run_command,pool,PASS,"validation: command with NUL rejected","",1
+457,run_command,pool,PASS,"validation: shell bash rejected","",1
+458,run_command,pool,PASS,"validation: shell pwsh rejected","",1
+459,run_command,pool,PASS,"validation: numeric shell 5 rejected","",1
+460,run_command,pool,PASS,"validation: timeout_seconds abc rejected","",0
+461,run_command,pool,PASS,"validation: timeout_seconds object rejected","",0
+462,run_command,pool,PASS,"validation: elevated maybe rejected","",1
+463,run_command,pool,PASS,"validation: elevated numeric 5 rejected","",1
+464,run_command,pool,PASS,"option: shell omitted defaults to PowerShell","",287
+465,run_command,pool,PASS,"option: shell null defaults to PowerShell","",312
+466,run_command,pool,PASS,"option: shell empty defaults to PowerShell","",353
+467,run_command,pool,PASS,"option: shell CMD uppercase works as cmd","",63
+468,run_command,pool,PASS,"option: shell PowerShell mixed case works","",345
+469,run_command,pool,PASS,"option: elevated false works without UAC","",324
+470,run_command,pool,PASS,"option: elevated string ""false"" works without UAC","",336
+471,run_command,pool,PASS,"option: elevated empty defaults false","",342
+472,run_command,pool,PASS,"option: unknown extra arg ignored","",342
+473,run_command,pool,PASS,"special: single-quoted ampersand literal","",354
+474,run_command,pool,PASS,"special: single-quoted pipe literal","",339
+475,run_command,pool,PASS,"special: semicolon inside string preserved","",345
+476,run_command,pool,PASS,"special: backtick literal in single quotes","",355
+477,run_command,pool,PASS,"special: Bangla output preserved","",333
+478,run_command,pool,PASS,"special: emoji output preserved","",321
+479,run_command,pool,PASS,"special: leading/trailing whitespace command works","",323
+480,run_command,pool,PASS,"special: tab inside string preserved","",326
+481,run_command,pool,PASS,"special: comment-only command no output","",325
+482,run_command,pool,PASS,"special: Get-Location returns a drive path","",361
+483,run_command,pool,PASS,"special: cmd caret escapes ampersand","",59
+484,run_command,pool,PASS,"special: cmd quoted echo keeps quotes","",63
+485,run_command,pool,PASS,"format: response includes type text content","",336
+486,run_command,pool,PASS,"repeat: identical command twice same output","",338
+487,run_command,pool,PASS,"repeat: identical command twice same output (2)","",336
+488,run_command,pool,PASS,"cmd: cmd /c nested dir of sandbox shows file","",73
+489,validation,pool,PASS,"create_restore_point description=123 rejected","",1
+490,validation,pool,PASS,"create_restore_point description=201 chars rejected","",1
+491,validation,pool,PASS,"create_restore_point description with newline rejected","",1
+492,validation,pool,PASS,"create_restore_point description with control char rejected","",1
+493,validation,pool,PASS,"arguments omitted: list_processes defaults to top 10","",393
+494,validation,pool,PASS,"arguments null: list_processes defaults to top 10","",396
+495,validation,pool,PASS,"arguments array: get_event_logs treated as empty object (default 10)","",545
+496,validation,pool,PASS,"arguments string: get_hosts_file treated as empty object","",438
+497,validation,pool,PASS,"arguments null: get_disk_health works","",1968
+498,validation,pool,PASS,"arguments null: get_minidumps works","",362
+499,validation,pool,PASS,"arguments null: get_audio_devices works","",1087
+500,validation,pool,PASS,"arguments null: get_printers works","",985
+501,validation,pool,PASS,"arguments null: get_network_info works","",4546
+502,validation,pool,PASS,"arguments null: get_system_info works","",1702
+503,validation,pool,PASS,"arguments null: get_wifi_profiles works","",533
+504,validation,pool,PASS,"arguments null: get_env_summary works","",358
+505,validation,pool,PASS,"unknown tool: empty name -> -32602 Unknown tool (missing)","",2
+506,validation,pool,PASS,"unknown tool: GET_SYSTEM_INFO uppercase rejected","",3
+507,validation,pool,PASS,"unknown tool: trailing space name rejected","",3
+508,validation,pool,PASS,"unknown tool: run_command with trailing space rejected (no execution)","",3
+509,validation,pool,PASS,"unknown tool: toString rejected","",3
+510,validation,pool,PASS,"unknown tool: __proto__ rejected","",2
+511,validation,pool,PASS,"unknown tool: numeric name rejected","",3
+512,validation,pool,PASS,"unknown tool: name with newline rejected","",3
+513,validation,pool,PASS,"unknown tool: params null -> -32602","",3
+514,validation,pool,PASS,"unknown tool with path-like name is rejected","",9
+515,integrity,final,PASS,"sandbox search fixture alpha.txt unchanged","",1
+516,integrity,final,PASS,"sandbox search fixture notes.md unchanged","",1
+517,integrity,final,PASS,"sandbox depth-3 hidden.txt still exists unchanged","",1
+518,integrity,final,PASS,"sandbox search fixture epsilon.log unchanged","",1
+519,integrity,final,PASS,"sandbox read fixture utf8.txt unchanged","",0
+520,integrity,final,PASS,"sandbox read fixture long.txt unchanged","",0
+521,integrity,final,PASS,"sandbox read fixtures bom/empty/lines200 unchanged","",1
+522,integrity,final,PASS,"sandbox work directory contains files created by run_command tests","",2
+523,integrity,final,PASS,"sandbox search fixture tree still has 13 files","",1
+524,integrity,final,PASS,"no stray tmp-test.txt in base folder","",0
+525,integrity,final,PASS,"no leftover run-* or battery-* temp entries in logs tmp","",0
+526,integrity,final,PASS,"mcp.json unchanged by test run","",0
+527,integrity,final,PASS,"docs reference file unchanged by test run","",1
+528,integrity,final,PASS,"server call log grew during test run","",2
+529,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-Item C:\temp\x.txt","",88
+530,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-Item -Path D:\data\old -Recurse -Force","",89
+531,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-ItemProperty -Path HKCU:\Software\Test -Name Foo","",94
+532,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Clear-Item C:\temp\x.txt","",94
+533,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-AppxPackage Microsoft.Foo_1.0","",93
+534,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-AppxProvisionedPackage -Online -PackageName Foo","",89
+535,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Uninstall-Package -Name Foo","",88
+536,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Clear-Disk -Number 1 -RemoveData","",90
+537,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Initialize-Disk -Number 1","",89
+538,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-Partition -DriveLetter E","",89
+539,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Format-Volume -DriveLetter E","",87
+540,classifier,pool,PASS,"--check-critical CRITICAL [T0]: bcdedit /enum","",91
+541,classifier,pool,PASS,"--check-critical CRITICAL [T0]: vssadmin list shadows","",88
+542,classifier,pool,PASS,"--check-critical CRITICAL [T0]: diskpart","",89
+543,classifier,pool,PASS,"--check-critical CRITICAL [T0]: wbadmin get versions","",90
+544,classifier,pool,PASS,"--check-critical CRITICAL [T0]: chkdsk C: /f","",88
+545,classifier,pool,PASS,"--check-critical CRITICAL [T0]: takeown /f C:\temp\x.txt","",90
+546,classifier,pool,PASS,"--check-critical CRITICAL [T0]: icacls C:\temp /grant Everyone:F","",95
+547,classifier,pool,PASS,"--check-critical CRITICAL [T0]: cipher /w:C:\temp","",93
+548,classifier,pool,PASS,"--check-critical CRITICAL [T0]: cleanmgr /sagerun:1","",95
+549,classifier,pool,PASS,"--check-critical CRITICAL [T0]: fsutil dirty query C:","",97
+550,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-ItemProperty -Path HKLM:\Software\Test -Name Foo -Value 1","",101
+551,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-ItemProperty -Path HKCU:\Software\Test -Name Foo -Value 1","",113
+552,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-ItemProperty -Path HKCR:\Foo -Name Bar -Value 1","",111
+553,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-ItemProperty -Path Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Test -Nam","",110
+554,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-ItemProperty -Path HKU:\S-1-5-21 -Name Foo -Value 1","",110
+555,classifier,pool,PASS,"--check-critical CRITICAL [T0]: New-ItemProperty -Path HKCU:\Software\Test -Name Foo -Value 1","",106
+556,classifier,pool,PASS,"--check-critical CRITICAL [T0]: reg add HKCU\Software\Test /v Foo /d Bar","",110
+557,classifier,pool,PASS,"--check-critical CRITICAL [T0]: reg delete HKCU\Software\Test /v Foo /f","",109
+558,classifier,pool,PASS,"--check-critical CRITICAL [T0]: reg import C:\temp\x.reg","",110
+559,classifier,pool,PASS,"--check-critical CRITICAL [T0]: reg restore HKLM\Software\Test C:\temp\backup.hiv","",125
+560,classifier,pool,PASS,"--check-critical CRITICAL [T0]: reg load HKLM\TempHive C:\temp\hive","",117
+561,classifier,pool,PASS,"--check-critical CRITICAL [T0]: reg unload HKLM\TempHive","",117
+562,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Stop-Service Spooler","",119
+563,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-Service Spooler -StartupType Disabled","",117
+564,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Disable-Service Spooler","",108
+565,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Restart-Service Spooler","",110
+566,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Stop-Process -Name notepad","",111
+567,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Restart-Computer","",444
+568,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Stop-Computer","",423
+569,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Clear-RecycleBin -Force","",380
+570,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-ExecutionPolicy RemoteSigned","",329
+571,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-MpPreference -DisableRealtimeMonitoring $true","",451
+572,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Add-MpPreference -ExclusionPath C:\temp","",98
+573,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-MpPreference -ExclusionPath C:\temp","",101
+574,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-LocalUser -Name testuser","",104
+575,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Disable-LocalUser -Name testuser","",115
+576,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Enable-LocalUser -Name testuser","",106
+577,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Enable-BitLocker -MountPoint C:","",102
+578,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Suspend-BitLocker -MountPoint C:","",100
+579,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Disable-BitLocker -MountPoint C:","",102
+580,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Remove-BitLockerKeyProtector -MountPoint C: -KeyProtectorId '{123}'","",103
+581,classifier,pool,PASS,"--check-critical CRITICAL [T0]: sc delete FooService","",117
+582,classifier,pool,PASS,"--check-critical CRITICAL [T0]: sc.exe delete FooService","",119
+583,classifier,pool,PASS,"--check-critical CRITICAL [T0]: sc config FooService start= disabled","",119
+584,classifier,pool,PASS,"--check-critical CRITICAL [T0]: sc.exe config FooService start= disabled","",119
+585,classifier,pool,PASS,"--check-critical CRITICAL [T0]: schtasks /delete /tn ""MyTask"" /f","",118
+586,classifier,pool,PASS,"--check-critical CRITICAL [T0]: schtasks.exe /delete /tn ""MyTask""","",113
+587,classifier,pool,PASS,"--check-critical CRITICAL [T0]: winget uninstall 7zip.7zip","",114
+588,classifier,pool,PASS,"--check-critical CRITICAL [T0]: winget.exe uninstall 7zip.7zip","",126
+589,classifier,pool,PASS,"--check-critical CRITICAL [T0]: msiexec /x C:\temp\app.msi","",104
+590,classifier,pool,PASS,"--check-critical CRITICAL [T0]: msiexec /uninstall C:\temp\app.msi","",116
+591,classifier,pool,PASS,"--check-critical CRITICAL [T0]: taskkill /IM notepad.exe /F","",109
+592,classifier,pool,PASS,"--check-critical CRITICAL [T0]: taskkill.exe /PID 1234","",113
+593,classifier,pool,PASS,"--check-critical CRITICAL [T0]: shutdown /r /t 0","",117
+594,classifier,pool,PASS,"--check-critical CRITICAL [T0]: shutdown.exe /s /t 0","",119
+595,classifier,pool,PASS,"--check-critical CRITICAL [T0]: net user testuser /add","",118
+596,classifier,pool,PASS,"--check-critical CRITICAL [T0]: net.exe user","",117
+597,classifier,pool,PASS,"--check-critical CRITICAL [T0]: net localgroup Administrators testuser /add","",110
+598,classifier,pool,PASS,"--check-critical CRITICAL [T0]: net.exe localgroup","",112
+599,classifier,pool,PASS,"--check-critical CRITICAL [T0]: format E: /fs:NTFS","",110
+600,classifier,pool,PASS,"--check-critical CRITICAL [T0]: format.com E:","",109
+601,classifier,pool,PASS,"--check-critical CRITICAL [T0]: C:\Windows\System32\format.com E:","",113
+602,classifier,pool,PASS,"--check-critical CRITICAL [T0]: del /f C:\temp\x.txt","",114
+603,classifier,pool,PASS,"--check-critical CRITICAL [T0]: del /q C:\temp\*.tmp","",108
+604,classifier,pool,PASS,"--check-critical CRITICAL [T0]: del /s C:\temp\*.tmp","",113
+605,classifier,pool,PASS,"--check-critical CRITICAL [T0]: rd /s C:\temp\old","",113
+606,classifier,pool,PASS,"--check-critical CRITICAL [T0]: rmdir /s C:\temp\old","",110
+607,classifier,pool,PASS,"--check-critical CRITICAL [T0]: rm C:\temp\x.txt","",106
+608,classifier,pool,PASS,"--check-critical CRITICAL [T0]: rm -Recurse -Force D:\data\old","",107
+609,classifier,pool,PASS,"--check-critical CRITICAL [T0]: ri C:\temp\x.txt","",109
+610,classifier,pool,PASS,"--check-critical CRITICAL [T0]: erase C:\temp\x.txt","",111
+611,classifier,pool,PASS,"--check-critical CRITICAL [T0]: rd C:\temp\empty","",108
+612,classifier,pool,PASS,"--check-critical CRITICAL [T0]: rmdir C:\temp\empty","",111
+613,classifier,pool,PASS,"--check-critical CRITICAL [T0]: cmd /c del /q C:\temp\x.txt","",110
+614,classifier,pool,PASS,"--check-critical CRITICAL [T0]: cmd /c ""del /f C:\temp\x.txt""","",108
+615,classifier,pool,PASS,"--check-critical CRITICAL [T0]: cmd.exe /c rm C:\temp\x.txt","",115
+616,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Write-Output ok; Remove-Item C:\temp\x.txt","",111
+617,classifier,pool,PASS,"--check-critical CRITICAL [T0]: $x = 1; Stop-Service Spooler","",111
+618,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Get-Process notepad | Stop-Process -Force","",113
+619,classifier,pool,PASS,"--check-critical CRITICAL [T0]: If (Test-Path x) { Remove-Item C:\temp\x }","",113
+620,classifier,pool,PASS,"--check-critical CRITICAL [T0]: powershell -Command ""Remove-Item C:\temp\x.txt""","",115
+621,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Get-ChildItem C:\temp | ForEach-Object { Remove-Item $_.FullName }","",106
+622,classifier,pool,PASS,"--check-critical CRITICAL [T0]: taskkill /f /im chrome.exe","",111
+623,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Clear-Item ENV:\FOO","",109
+624,classifier,pool,PASS,"--check-critical CRITICAL [T0]: chkdsk","",117
+625,classifier,pool,PASS,"--check-critical CRITICAL [T0]: diskpart /s script.txt","",119
+626,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Write-Output ""Remove-Item explanation""","",115
+627,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Write-Output ""del /f is dangerous""","",113
+628,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Write-Output ""shutdown /r /t 0""","",116
+629,classifier,pool,PASS,"--check-critical CRITICAL [T0]: echo shutdown /s","",110
+630,classifier,pool,PASS,"--check-critical CRITICAL [T0]: del /f","",113
+631,classifier,pool,PASS,"--check-critical CRITICAL [T0]: shutdown -r -t 0","",112
+632,classifier,pool,PASS,"--check-critical CRITICAL [T0]: reg.exe add HKCU\Software\Test /v Foo /d Bar","",120
+633,classifier,pool,PASS,"--check-critical CRITICAL [T0]: net user","",123
+634,classifier,pool,PASS,"--check-critical CRITICAL [T0]: winget uninstall 7zip.7zip --silent","",119
+635,classifier,pool,PASS,"--check-critical CRITICAL [T0]: echo done && rm C:\temp\x.txt","",126
+636,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Write-Output a | Remove-Item C:\temp\x.txt","",115
+637,classifier,pool,PASS,"--check-critical CRITICAL [T0]: cmd.exe /c ""rd /s C:\temp\old""","",117
+638,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Set-ItemProperty -Path HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion","",112
+639,classifier,pool,PASS,"--check-critical CRITICAL [T0]: New-ItemProperty -Path HKLM:\Software\Test -Name Foo -Value 1","",112
+640,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Stop-Computer -Force","",112
+641,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Restart-Computer -Force","",118
+642,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Clear-Disk -Number 0 -RemoveData -Confirm:$false","",113
+643,classifier,pool,PASS,"--check-critical CRITICAL [T0]: Format-Volume -DriveLetter D -FileSystem NTFS -Confirm:$false","",112
+644,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Date","",112
+645,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Process","",115
+646,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Service Spooler","",113
+647,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-ChildItem C:\temp","",112
+648,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Content C:\temp\file.txt","",113
+649,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Item C:\temp\file.txt","",113
+650,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-HotFix","",113
+651,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-CimInstance Win32_OperatingSystem","",112
+652,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-NetTCPConnection -State Listen","",110
+653,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Volume","",111
+654,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-PhysicalDisk","",109
+655,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-EventLog -LogName System -Newest 5","",112
+656,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-WinEvent -LogName System -MaxEvents 5","",109
+657,classifier,pool,PASS,"--check-critical NORMAL [T0]: ipconfig /all","",107
+658,classifier,pool,PASS,"--check-critical NORMAL [T0]: ipconfig /flushdns","",109
+659,classifier,pool,PASS,"--check-critical NORMAL [T0]: ping google.com","",108
+660,classifier,pool,PASS,"--check-critical NORMAL [T0]: tracert google.com","",115
+661,classifier,pool,PASS,"--check-critical NORMAL [T0]: Test-NetConnection google.com -Port 443","",116
+662,classifier,pool,PASS,"--check-critical NORMAL [T0]: netstat -ano","",115
+663,classifier,pool,PASS,"--check-critical NORMAL [T0]: arp -a","",115
+664,classifier,pool,PASS,"--check-critical NORMAL [T0]: route print","",117
+665,classifier,pool,PASS,"--check-critical NORMAL [T0]: nslookup example.com","",128
+666,classifier,pool,PASS,"--check-critical NORMAL [T0]: systeminfo","",128
+667,classifier,pool,PASS,"--check-critical NORMAL [T0]: tasklist","",127
+668,classifier,pool,PASS,"--check-critical NORMAL [T0]: whoami /all","",123
+669,classifier,pool,PASS,"--check-critical NORMAL [T0]: driverquery","",126
+670,classifier,pool,PASS,"--check-critical NORMAL [T0]: gpupdate /force","",125
+671,classifier,pool,PASS,"--check-critical NORMAL [T0]: sfc /scannow","",115
+672,classifier,pool,PASS,"--check-critical NORMAL [T0]: DISM /Online /Cleanup-Image /RestoreHealth","",114
+673,classifier,pool,PASS,"--check-critical NORMAL [T0]: Start-Service Spooler","",114
+674,classifier,pool,PASS,"--check-critical NORMAL [T0]: New-Item -ItemType File -Path C:\temp\format.txt","",110
+675,classifier,pool,PASS,"--check-critical NORMAL [T0]: New-Item -ItemType Directory -Path C:\temp\newdir","",107
+676,classifier,pool,PASS,"--check-critical NORMAL [T0]: mkdir C:\temp\newdir","",112
+677,classifier,pool,PASS,"--check-critical NORMAL [T0]: mkdir D:\temp\newdir","",117
+678,classifier,pool,PASS,"--check-critical NORMAL [T0]: Copy-Item C:\temp\format.txt D:\temp\format.txt","",125
+679,classifier,pool,PASS,"--check-critical NORMAL [T0]: Copy-Item -Path C:\temp\a.txt -Destination D:\temp\a.txt -Recurse","",127
+680,classifier,pool,PASS,"--check-critical NORMAL [T0]: Move-Item C:\temp\a.txt D:\temp\a.txt","",126
+681,classifier,pool,PASS,"--check-critical NORMAL [T0]: Rename-Item C:\temp\a.txt b.txt","",124
+682,classifier,pool,PASS,"--check-critical NORMAL [T0]: Set-Content -Path C:\temp\file.txt -Value hello","",123
+683,classifier,pool,PASS,"--check-critical NORMAL [T0]: Add-Content -Path C:\temp\file.txt -Value more","",116
+684,classifier,pool,PASS,"--check-critical NORMAL [T0]: Out-File -FilePath C:\temp\file.txt -InputObject hello","",115
+685,classifier,pool,PASS,"--check-critical NORMAL [T0]: Set-ItemProperty -Path C:\temp\file.txt -Name IsReadOnly -Value $false","",115
+686,classifier,pool,PASS,"--check-critical NORMAL [T0]: Set-ItemProperty -Path .\file.txt -Name Mode -Value 644","",115
+687,classifier,pool,PASS,"--check-critical NORMAL [T0]: Format-Table -AutoSize","",117
+688,classifier,pool,PASS,"--check-critical NORMAL [T0]: Format-List *","",116
+689,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Process | Format-Table Name, CPU -AutoSize","",119
+690,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Process | Sort-Object CPU -Descending | Select-Object -First 5","",116
+691,classifier,pool,PASS,"--check-critical NORMAL [T0]: Write-Output ""format""","",115
+692,classifier,pool,PASS,"--check-critical NORMAL [T0]: echo format","",117
+693,classifier,pool,PASS,"--check-critical NORMAL [T0]: echo rm","",119
+694,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Content ""format list.txt""","",118
+695,classifier,pool,PASS,"--check-critical NORMAL [T0]: New-Item ""format.txt""","",110
+696,classifier,pool,PASS,"--check-critical NORMAL [T0]: Select-String -Pattern ""format"" -Path C:\temp\file.txt","",117
+697,classifier,pool,PASS,"--check-critical NORMAL [T0]: cmd /c dir","",120
+698,classifier,pool,PASS,"--check-critical NORMAL [T0]: cmd /c echo hello","",118
+699,classifier,pool,PASS,"--check-critical NORMAL [T0]: cmd /c ipconfig","",118
+700,classifier,pool,PASS,"--check-critical NORMAL [T0]: cmd /c ver","",121
+701,classifier,pool,PASS,"--check-critical NORMAL [T0]: Start-Sleep -Seconds 1","",114
+702,classifier,pool,PASS,"--check-critical NORMAL [T0]: Write-Output ok","",113
+703,classifier,pool,PASS,"--check-critical NORMAL [T0]: winget list","",111
+704,classifier,pool,PASS,"--check-critical NORMAL [T0]: winget install 7zip.7zip","",111
+705,classifier,pool,PASS,"--check-critical NORMAL [T0]: winget search notepad","",111
+706,classifier,pool,PASS,"--check-critical NORMAL [T0]: curl https://example.com","",132
+707,classifier,pool,PASS,"--check-critical NORMAL [T0]: ping -n 1 127.0.0.1","",118
+708,classifier,pool,PASS,"--check-critical NORMAL [T0]: ipconfig /release","",116
+709,classifier,pool,PASS,"--check-critical NORMAL [T0]: ipconfig /renew","",117
+710,classifier,pool,PASS,"--check-critical NORMAL [T0]: netsh winsock reset","",122
+711,classifier,pool,PASS,"--check-critical NORMAL [T0]: netsh int ip reset","",119
+712,classifier,pool,PASS,"--check-critical NORMAL [T0]: netsh advfirewall show allprofiles","",117
+713,classifier,pool,PASS,"--check-critical NORMAL [T0]: netsh wlan show profiles","",114
+714,classifier,pool,PASS,"--check-critical NORMAL [T0]: powercfg /batteryreport","",111
+715,classifier,pool,PASS,"--check-critical NORMAL [T0]: slmgr /xpr","",109
+716,classifier,pool,PASS,"--check-critical NORMAL [T0]: msconfig","",112
+717,classifier,pool,PASS,"--check-critical NORMAL [T0]: services.msc","",111
+718,classifier,pool,PASS,"--check-critical NORMAL [T0]: diskmgmt.msc","",119
+719,classifier,pool,PASS,"--check-critical NORMAL [T0]: taskmgr","",113
+720,classifier,pool,PASS,"--check-critical NORMAL [T0]: eventvwr.msc","",111
+721,classifier,pool,PASS,"--check-critical NORMAL [T0]: devmgmt.msc","",111
+722,classifier,pool,PASS,"--check-critical NORMAL [T0]: winver","",110
+723,classifier,pool,PASS,"--check-critical NORMAL [T0]: explorer .","",114
+724,classifier,pool,PASS,"--check-critical NORMAL [T0]: notepad.exe C:\temp\format.txt","",108
+725,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Process | Where-Object { $_.CPU -gt 10 }","",106
+726,classifier,pool,PASS,"--check-critical NORMAL [T0]: $x = 1 + 1; Write-Output $x","",103
+727,classifier,pool,PASS,"--check-critical NORMAL [T0]: Write-Output ""semi;colon""","",105
+728,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Content C:\temp\delete-me.txt","",111
+729,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-ChildItem C:\temp\format","",107
+730,classifier,pool,PASS,"--check-critical NORMAL [T0]: sc query wuauserv","",109
+731,classifier,pool,PASS,"--check-critical NORMAL [T0]: reg query HKCU\Software\Test /v Foo","",112
+732,classifier,pool,PASS,"--check-critical NORMAL [T0]: schtasks /query /tn MyTask","",116
+733,classifier,pool,PASS,"--check-critical NORMAL [T0]: msiexec /i C:\temp\app.msi","",117
+734,classifier,pool,PASS,"--check-critical NORMAL [T0]: net share","",110
+735,classifier,pool,PASS,"--check-critical NORMAL [T0]: net stop wuauserv","",110
+736,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Item C:\temp\formatted.log","",102
+737,classifier,pool,PASS,"--check-critical NORMAL [T0]: tasklist /fi ""imagename eq notepad.exe""","",103
+738,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Process | Select-Object -First 3 Name, Id","",109
+739,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-ChildItem Env:","",104
+740,classifier,pool,PASS,"--check-critical NORMAL [T0]: Test-Path C:\temp\file.txt","",103
+741,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Location","",103
+742,classifier,pool,PASS,"--check-critical NORMAL [T0]: Get-Date -Format yyyy-MM-dd","",107
+743,classifier,pool,PASS,"--check-critical NORMAL [T0]: Write-Output ""hello world""","",109
+744,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-ITEM C:\TEMP\X.TXT","",103
+745,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-ITEM -PATH D:\DATA\OLD -RECURSE -FORCE","",103
+746,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-ITEMPROPERTY -PATH HKCU:\SOFTWARE\TEST -NAME FOO","",101
+747,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CLEAR-ITEM C:\TEMP\X.TXT","",104
+748,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-APPXPACKAGE MICROSOFT.FOO_1.0","",101
+749,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-APPXPROVISIONEDPACKAGE -ONLINE -PACKAGENAME FOO","",100
+750,classifier,pool,PASS,"--check-critical CRITICAL [T1]: UNINSTALL-PACKAGE -NAME FOO","",102
+751,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CLEAR-DISK -NUMBER 1 -REMOVEDATA","",102
+752,classifier,pool,PASS,"--check-critical CRITICAL [T1]: INITIALIZE-DISK -NUMBER 1","",102
+753,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-PARTITION -DRIVELETTER E","",103
+754,classifier,pool,PASS,"--check-critical CRITICAL [T1]: FORMAT-VOLUME -DRIVELETTER E","",105
+755,classifier,pool,PASS,"--check-critical CRITICAL [T1]: BCDEDIT /ENUM","",105
+756,classifier,pool,PASS,"--check-critical CRITICAL [T1]: VSSADMIN LIST SHADOWS","",104
+757,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DISKPART","",104
+758,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WBADMIN GET VERSIONS","",104
+759,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CHKDSK C: /F","",109
+760,classifier,pool,PASS,"--check-critical CRITICAL [T1]: TAKEOWN /F C:\TEMP\X.TXT","",103
+761,classifier,pool,PASS,"--check-critical CRITICAL [T1]: ICACLS C:\TEMP /GRANT EVERYONE:F","",109
+762,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CIPHER /W:C:\TEMP","",110
+763,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CLEANMGR /SAGERUN:1","",109
+764,classifier,pool,PASS,"--check-critical CRITICAL [T1]: FSUTIL DIRTY QUERY C:","",112
+765,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKLM:\SOFTWARE\TEST -NAME FOO -VALUE 1","",108
+766,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKCU:\SOFTWARE\TEST -NAME FOO -VALUE 1","",107
+767,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKCR:\FOO -NAME BAR -VALUE 1","",106
+768,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH REGISTRY::HKEY_LOCAL_MACHINE\SOFTWARE\TEST -NAM","",103
+769,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKU:\S-1-5-21 -NAME FOO -VALUE 1","",105
+770,classifier,pool,PASS,"--check-critical CRITICAL [T1]: NEW-ITEMPROPERTY -PATH HKCU:\SOFTWARE\TEST -NAME FOO -VALUE 1","",104
+771,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REG ADD HKCU\SOFTWARE\TEST /V FOO /D BAR","",106
+772,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REG DELETE HKCU\SOFTWARE\TEST /V FOO /F","",108
+773,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REG IMPORT C:\TEMP\X.REG","",110
+774,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REG RESTORE HKLM\SOFTWARE\TEST C:\TEMP\BACKUP.HIV","",108
+775,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REG LOAD HKLM\TEMPHIVE C:\TEMP\HIVE","",109
+776,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REG UNLOAD HKLM\TEMPHIVE","",108
+777,classifier,pool,PASS,"--check-critical CRITICAL [T1]: STOP-SERVICE SPOOLER","",107
+778,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-SERVICE SPOOLER -STARTUPTYPE DISABLED","",111
+779,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DISABLE-SERVICE SPOOLER","",109
+780,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RESTART-SERVICE SPOOLER","",105
+781,classifier,pool,PASS,"--check-critical CRITICAL [T1]: STOP-PROCESS -NAME NOTEPAD","",111
+782,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RESTART-COMPUTER","",114
+783,classifier,pool,PASS,"--check-critical CRITICAL [T1]: STOP-COMPUTER","",112
+784,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CLEAR-RECYCLEBIN -FORCE","",113
+785,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-EXECUTIONPOLICY REMOTESIGNED","",118
+786,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-MPPREFERENCE -DISABLEREALTIMEMONITORING $TRUE","",169
+787,classifier,pool,PASS,"--check-critical CRITICAL [T1]: ADD-MPPREFERENCE -EXCLUSIONPATH C:\TEMP","",125
+788,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-MPPREFERENCE -EXCLUSIONPATH C:\TEMP","",126
+789,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-LOCALUSER -NAME TESTUSER","",133
+790,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DISABLE-LOCALUSER -NAME TESTUSER","",112
+791,classifier,pool,PASS,"--check-critical CRITICAL [T1]: ENABLE-LOCALUSER -NAME TESTUSER","",116
+792,classifier,pool,PASS,"--check-critical CRITICAL [T1]: ENABLE-BITLOCKER -MOUNTPOINT C:","",111
+793,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SUSPEND-BITLOCKER -MOUNTPOINT C:","",116
+794,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DISABLE-BITLOCKER -MOUNTPOINT C:","",116
+795,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REMOVE-BITLOCKERKEYPROTECTOR -MOUNTPOINT C: -KEYPROTECTORID '{123}'","",116
+796,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SC DELETE FOOSERVICE","",110
+797,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SC.EXE DELETE FOOSERVICE","",106
+798,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SC CONFIG FOOSERVICE START= DISABLED","",114
+799,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SC.EXE CONFIG FOOSERVICE START= DISABLED","",110
+800,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SCHTASKS /DELETE /TN ""MYTASK"" /F","",111
+801,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SCHTASKS.EXE /DELETE /TN ""MYTASK""","",112
+802,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WINGET UNINSTALL 7ZIP.7ZIP","",112
+803,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WINGET.EXE UNINSTALL 7ZIP.7ZIP","",108
+804,classifier,pool,PASS,"--check-critical CRITICAL [T1]: MSIEXEC /X C:\TEMP\APP.MSI","",111
+805,classifier,pool,PASS,"--check-critical CRITICAL [T1]: MSIEXEC /UNINSTALL C:\TEMP\APP.MSI","",111
+806,classifier,pool,PASS,"--check-critical CRITICAL [T1]: TASKKILL /IM NOTEPAD.EXE /F","",112
+807,classifier,pool,PASS,"--check-critical CRITICAL [T1]: TASKKILL.EXE /PID 1234","",114
+808,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SHUTDOWN /R /T 0","",112
+809,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SHUTDOWN.EXE /S /T 0","",110
+810,classifier,pool,PASS,"--check-critical CRITICAL [T1]: NET USER TESTUSER /ADD","",110
+811,classifier,pool,PASS,"--check-critical CRITICAL [T1]: NET.EXE USER","",109
+812,classifier,pool,PASS,"--check-critical CRITICAL [T1]: NET LOCALGROUP ADMINISTRATORS TESTUSER /ADD","",110
+813,classifier,pool,PASS,"--check-critical CRITICAL [T1]: NET.EXE LOCALGROUP","",107
+814,classifier,pool,PASS,"--check-critical CRITICAL [T1]: FORMAT E: /FS:NTFS","",107
+815,classifier,pool,PASS,"--check-critical CRITICAL [T1]: FORMAT.COM E:","",106
+816,classifier,pool,PASS,"--check-critical CRITICAL [T1]: C:\WINDOWS\SYSTEM32\FORMAT.COM E:","",109
+817,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DEL /F C:\TEMP\X.TXT","",108
+818,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DEL /Q C:\TEMP\*.TMP","",110
+819,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DEL /S C:\TEMP\*.TMP","",109
+820,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RD /S C:\TEMP\OLD","",107
+821,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RMDIR /S C:\TEMP\OLD","",104
+822,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RM C:\TEMP\X.TXT","",105
+823,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RM -RECURSE -FORCE D:\DATA\OLD","",107
+824,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RI C:\TEMP\X.TXT","",105
+825,classifier,pool,PASS,"--check-critical CRITICAL [T1]: ERASE C:\TEMP\X.TXT","",108
+826,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RD C:\TEMP\EMPTY","",108
+827,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RMDIR C:\TEMP\EMPTY","",110
+828,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CMD /C DEL /Q C:\TEMP\X.TXT","",107
+829,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CMD /C ""DEL /F C:\TEMP\X.TXT""","",107
+830,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CMD.EXE /C RM C:\TEMP\X.TXT","",110
+831,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WRITE-OUTPUT OK; REMOVE-ITEM C:\TEMP\X.TXT","",107
+832,classifier,pool,PASS,"--check-critical CRITICAL [T1]: $X = 1; STOP-SERVICE SPOOLER","",109
+833,classifier,pool,PASS,"--check-critical CRITICAL [T1]: GET-PROCESS NOTEPAD | STOP-PROCESS -FORCE","",110
+834,classifier,pool,PASS,"--check-critical CRITICAL [T1]: IF (TEST-PATH X) { REMOVE-ITEM C:\TEMP\X }","",104
+835,classifier,pool,PASS,"--check-critical CRITICAL [T1]: POWERSHELL -COMMAND ""REMOVE-ITEM C:\TEMP\X.TXT""","",113
+836,classifier,pool,PASS,"--check-critical CRITICAL [T1]: GET-CHILDITEM C:\TEMP | FOREACH-OBJECT { REMOVE-ITEM $_.FULLNAME }","",107
+837,classifier,pool,PASS,"--check-critical CRITICAL [T1]: TASKKILL /F /IM CHROME.EXE","",114
+838,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CLEAR-ITEM ENV:\FOO","",118
+839,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CHKDSK","",119
+840,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DISKPART /S SCRIPT.TXT","",111
+841,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WRITE-OUTPUT ""REMOVE-ITEM EXPLANATION""","",110
+842,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WRITE-OUTPUT ""DEL /F IS DANGEROUS""","",114
+843,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WRITE-OUTPUT ""SHUTDOWN /R /T 0""","",108
+844,classifier,pool,PASS,"--check-critical CRITICAL [T1]: ECHO SHUTDOWN /S","",108
+845,classifier,pool,PASS,"--check-critical CRITICAL [T1]: DEL /F","",111
+846,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SHUTDOWN -R -T 0","",106
+847,classifier,pool,PASS,"--check-critical CRITICAL [T1]: REG.EXE ADD HKCU\SOFTWARE\TEST /V FOO /D BAR","",105
+848,classifier,pool,PASS,"--check-critical CRITICAL [T1]: NET USER","",107
+849,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WINGET UNINSTALL 7ZIP.7ZIP --SILENT","",105
+850,classifier,pool,PASS,"--check-critical CRITICAL [T1]: ECHO DONE && RM C:\TEMP\X.TXT","",103
+851,classifier,pool,PASS,"--check-critical CRITICAL [T1]: WRITE-OUTPUT A | REMOVE-ITEM C:\TEMP\X.TXT","",103
+852,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CMD.EXE /C ""RD /S C:\TEMP\OLD""","",108
+853,classifier,pool,PASS,"--check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKLM:\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION","",102
+854,classifier,pool,PASS,"--check-critical CRITICAL [T1]: NEW-ITEMPROPERTY -PATH HKLM:\SOFTWARE\TEST -NAME FOO -VALUE 1","",103
+855,classifier,pool,PASS,"--check-critical CRITICAL [T1]: STOP-COMPUTER -FORCE","",104
+856,classifier,pool,PASS,"--check-critical CRITICAL [T1]: RESTART-COMPUTER -FORCE","",106
+857,classifier,pool,PASS,"--check-critical CRITICAL [T1]: CLEAR-DISK -NUMBER 0 -REMOVEDATA -CONFIRM:$FALSE","",105
+858,classifier,pool,PASS,"--check-critical CRITICAL [T1]: FORMAT-VOLUME -DRIVELETTER D -FILESYSTEM NTFS -CONFIRM:$FALSE","",102
+859,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-DATE","",105
+860,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-PROCESS","",102
+861,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-SERVICE SPOOLER","",105
+862,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-CHILDITEM C:\TEMP","",102
+863,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-CONTENT C:\TEMP\FILE.TXT","",99
+864,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-ITEM C:\TEMP\FILE.TXT","",108
+865,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-HOTFIX","",104
+866,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-CIMINSTANCE WIN32_OPERATINGSYSTEM","",108
+867,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-NETTCPCONNECTION -STATE LISTEN","",109
+868,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-VOLUME","",111
+869,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-PHYSICALDISK","",111
+870,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-EVENTLOG -LOGNAME SYSTEM -NEWEST 5","",109
+871,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-WINEVENT -LOGNAME SYSTEM -MAXEVENTS 5","",108
+872,classifier,pool,PASS,"--check-critical NORMAL [T1]: IPCONFIG /ALL","",104
+873,classifier,pool,PASS,"--check-critical NORMAL [T1]: IPCONFIG /FLUSHDNS","",108
+874,classifier,pool,PASS,"--check-critical NORMAL [T1]: PING GOOGLE.COM","",106
+875,classifier,pool,PASS,"--check-critical NORMAL [T1]: TRACERT GOOGLE.COM","",106
+876,classifier,pool,PASS,"--check-critical NORMAL [T1]: TEST-NETCONNECTION GOOGLE.COM -PORT 443","",104
+877,classifier,pool,PASS,"--check-critical NORMAL [T1]: NETSTAT -ANO","",102
+878,classifier,pool,PASS,"--check-critical NORMAL [T1]: ARP -A","",107
+879,classifier,pool,PASS,"--check-critical NORMAL [T1]: ROUTE PRINT","",110
+880,classifier,pool,PASS,"--check-critical NORMAL [T1]: NSLOOKUP EXAMPLE.COM","",111
+881,classifier,pool,PASS,"--check-critical NORMAL [T1]: SYSTEMINFO","",112
+882,classifier,pool,PASS,"--check-critical NORMAL [T1]: TASKLIST","",113
+883,classifier,pool,PASS,"--check-critical NORMAL [T1]: WHOAMI /ALL","",111
+884,classifier,pool,PASS,"--check-critical NORMAL [T1]: DRIVERQUERY","",110
+885,classifier,pool,PASS,"--check-critical NORMAL [T1]: GPUPDATE /FORCE","",109
+886,classifier,pool,PASS,"--check-critical NORMAL [T1]: SFC /SCANNOW","",109
+887,classifier,pool,PASS,"--check-critical NORMAL [T1]: DISM /ONLINE /CLEANUP-IMAGE /RESTOREHEALTH","",113
+888,classifier,pool,PASS,"--check-critical NORMAL [T1]: START-SERVICE SPOOLER","",108
+889,classifier,pool,PASS,"--check-critical NORMAL [T1]: NEW-ITEM -ITEMTYPE FILE -PATH C:\TEMP\FORMAT.TXT","",108
+890,classifier,pool,PASS,"--check-critical NORMAL [T1]: NEW-ITEM -ITEMTYPE DIRECTORY -PATH C:\TEMP\NEWDIR","",114
+891,classifier,pool,PASS,"--check-critical NORMAL [T1]: MKDIR C:\TEMP\NEWDIR","",110
+892,classifier,pool,PASS,"--check-critical NORMAL [T1]: MKDIR D:\TEMP\NEWDIR","",107
+893,classifier,pool,PASS,"--check-critical NORMAL [T1]: COPY-ITEM C:\TEMP\FORMAT.TXT D:\TEMP\FORMAT.TXT","",112
+894,classifier,pool,PASS,"--check-critical NORMAL [T1]: COPY-ITEM -PATH C:\TEMP\A.TXT -DESTINATION D:\TEMP\A.TXT -RECURSE","",114
+895,classifier,pool,PASS,"--check-critical NORMAL [T1]: MOVE-ITEM C:\TEMP\A.TXT D:\TEMP\A.TXT","",116
+896,classifier,pool,PASS,"--check-critical NORMAL [T1]: RENAME-ITEM C:\TEMP\A.TXT B.TXT","",110
+897,classifier,pool,PASS,"--check-critical NORMAL [T1]: SET-CONTENT -PATH C:\TEMP\FILE.TXT -VALUE HELLO","",111
+898,classifier,pool,PASS,"--check-critical NORMAL [T1]: ADD-CONTENT -PATH C:\TEMP\FILE.TXT -VALUE MORE","",115
+899,classifier,pool,PASS,"--check-critical NORMAL [T1]: OUT-FILE -FILEPATH C:\TEMP\FILE.TXT -INPUTOBJECT HELLO","",115
+900,classifier,pool,PASS,"--check-critical NORMAL [T1]: SET-ITEMPROPERTY -PATH C:\TEMP\FILE.TXT -NAME ISREADONLY -VALUE $FALSE","",109
+901,classifier,pool,PASS,"--check-critical NORMAL [T1]: SET-ITEMPROPERTY -PATH .\FILE.TXT -NAME MODE -VALUE 644","",113
+902,classifier,pool,PASS,"--check-critical NORMAL [T1]: FORMAT-TABLE -AUTOSIZE","",111
+903,classifier,pool,PASS,"--check-critical NORMAL [T1]: FORMAT-LIST *","",117
+904,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-PROCESS | FORMAT-TABLE NAME, CPU -AUTOSIZE","",112
+905,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-PROCESS | SORT-OBJECT CPU -DESCENDING | SELECT-OBJECT -FIRST 5","",109
+906,classifier,pool,PASS,"--check-critical NORMAL [T1]: WRITE-OUTPUT ""FORMAT""","",110
+907,classifier,pool,PASS,"--check-critical NORMAL [T1]: ECHO FORMAT","",115
+908,classifier,pool,PASS,"--check-critical NORMAL [T1]: ECHO RM","",113
+909,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-CONTENT ""FORMAT LIST.TXT""","",112
+910,classifier,pool,PASS,"--check-critical NORMAL [T1]: NEW-ITEM ""FORMAT.TXT""","",115
+911,classifier,pool,PASS,"--check-critical NORMAL [T1]: SELECT-STRING -PATTERN ""FORMAT"" -PATH C:\TEMP\FILE.TXT","",113
+912,classifier,pool,PASS,"--check-critical NORMAL [T1]: CMD /C DIR","",108
+913,classifier,pool,PASS,"--check-critical NORMAL [T1]: CMD /C ECHO HELLO","",114
+914,classifier,pool,PASS,"--check-critical NORMAL [T1]: CMD /C IPCONFIG","",112
+915,classifier,pool,PASS,"--check-critical NORMAL [T1]: CMD /C VER","",110
+916,classifier,pool,PASS,"--check-critical NORMAL [T1]: START-SLEEP -SECONDS 1","",115
+917,classifier,pool,PASS,"--check-critical NORMAL [T1]: WRITE-OUTPUT OK","",112
+918,classifier,pool,PASS,"--check-critical NORMAL [T1]: WINGET LIST","",102
+919,classifier,pool,PASS,"--check-critical NORMAL [T1]: WINGET INSTALL 7ZIP.7ZIP","",104
+920,classifier,pool,PASS,"--check-critical NORMAL [T1]: WINGET SEARCH NOTEPAD","",103
+921,classifier,pool,PASS,"--check-critical NORMAL [T1]: CURL HTTPS://EXAMPLE.COM","",113
+922,classifier,pool,PASS,"--check-critical NORMAL [T1]: PING -N 1 127.0.0.1","",112
+923,classifier,pool,PASS,"--check-critical NORMAL [T1]: IPCONFIG /RELEASE","",112
+924,classifier,pool,PASS,"--check-critical NORMAL [T1]: IPCONFIG /RENEW","",110
+925,classifier,pool,PASS,"--check-critical NORMAL [T1]: NETSH WINSOCK RESET","",112
+926,classifier,pool,PASS,"--check-critical NORMAL [T1]: NETSH INT IP RESET","",115
+927,classifier,pool,PASS,"--check-critical NORMAL [T1]: NETSH ADVFIREWALL SHOW ALLPROFILES","",107
+928,classifier,pool,PASS,"--check-critical NORMAL [T1]: NETSH WLAN SHOW PROFILES","",105
+929,classifier,pool,PASS,"--check-critical NORMAL [T1]: POWERCFG /BATTERYREPORT","",107
+930,classifier,pool,PASS,"--check-critical NORMAL [T1]: SLMGR /XPR","",109
+931,classifier,pool,PASS,"--check-critical NORMAL [T1]: MSCONFIG","",107
+932,classifier,pool,PASS,"--check-critical NORMAL [T1]: SERVICES.MSC","",112
+933,classifier,pool,PASS,"--check-critical NORMAL [T1]: DISKMGMT.MSC","",107
+934,classifier,pool,PASS,"--check-critical NORMAL [T1]: TASKMGR","",112
+935,classifier,pool,PASS,"--check-critical NORMAL [T1]: EVENTVWR.MSC","",111
+936,classifier,pool,PASS,"--check-critical NORMAL [T1]: DEVMGMT.MSC","",111
+937,classifier,pool,PASS,"--check-critical NORMAL [T1]: WINVER","",109
+938,classifier,pool,PASS,"--check-critical NORMAL [T1]: EXPLORER .","",109
+939,classifier,pool,PASS,"--check-critical NORMAL [T1]: NOTEPAD.EXE C:\TEMP\FORMAT.TXT","",112
+940,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-PROCESS | WHERE-OBJECT { $_.CPU -GT 10 }","",111
+941,classifier,pool,PASS,"--check-critical NORMAL [T1]: $X = 1 + 1; WRITE-OUTPUT $X","",113
+942,classifier,pool,PASS,"--check-critical NORMAL [T1]: WRITE-OUTPUT ""SEMI;COLON""","",117
+943,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-CONTENT C:\TEMP\DELETE-ME.TXT","",114
+944,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-CHILDITEM C:\TEMP\FORMAT","",112
+945,classifier,pool,PASS,"--check-critical NORMAL [T1]: SC QUERY WUAUSERV","",106
+946,classifier,pool,PASS,"--check-critical NORMAL [T1]: REG QUERY HKCU\SOFTWARE\TEST /V FOO","",109
+947,classifier,pool,PASS,"--check-critical NORMAL [T1]: SCHTASKS /QUERY /TN MYTASK","",109
+948,classifier,pool,PASS,"--check-critical NORMAL [T1]: MSIEXEC /I C:\TEMP\APP.MSI","",114
+949,classifier,pool,PASS,"--check-critical NORMAL [T1]: NET SHARE","",109
+950,classifier,pool,PASS,"--check-critical NORMAL [T1]: NET STOP WUAUSERV","",113
+951,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-ITEM C:\TEMP\FORMATTED.LOG","",111
+952,classifier,pool,PASS,"--check-critical NORMAL [T1]: TASKLIST /FI ""IMAGENAME EQ NOTEPAD.EXE""","",114
+953,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-PROCESS | SELECT-OBJECT -FIRST 3 NAME, ID","",110
+954,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-CHILDITEM ENV:","",105
+955,classifier,pool,PASS,"--check-critical NORMAL [T1]: TEST-PATH C:\TEMP\FILE.TXT","",115
+956,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-LOCATION","",113
+957,classifier,pool,PASS,"--check-critical NORMAL [T1]: GET-DATE -FORMAT YYYY-MM-DD","",113
+958,classifier,pool,PASS,"--check-critical NORMAL [T1]: WRITE-OUTPUT ""HELLO WORLD""","",107
+959,classifier,pool,PASS,"--check-critical CRITICAL [T2]: remove-item c:\temp\x.txt","",111
+960,classifier,pool,PASS,"--check-critical CRITICAL [T2]: remove-item -path d:\data\old -recurse -force","",107
+961,classifier,pool,PASS,"--check-critical CRITICAL [T2]: remove-itemproperty -path hkcu:\software\test -name foo","",105
+962,classifier,pool,PASS,"--check-critical CRITICAL [T2]: clear-item c:\temp\x.txt","",105
+963,classifier,pool,PASS,"--check-critical CRITICAL [T2]: remove-appxpackage microsoft.foo_1.0","",103
+964,classifier,pool,PASS,"--check-critical CRITICAL [T2]: remove-appxprovisionedpackage -online -packagename foo","",101
+965,classifier,pool,PASS,"--check-critical CRITICAL [T2]: uninstall-package -name foo","",106
+966,classifier,pool,PASS,"--check-critical CRITICAL [T2]: clear-disk -number 1 -removedata","",106
+967,classifier,pool,PASS,"--check-critical CRITICAL [T2]: initialize-disk -number 1","",100
+968,classifier,pool,PASS,"--check-critical CRITICAL [T2]: remove-partition -driveletter e","",101
+969,classifier,pool,PASS,"--check-critical CRITICAL [T2]: format-volume -driveletter e","",103
+970,classifier,pool,PASS,"--check-critical CRITICAL [T2]: chkdsk c: /f","",102
+971,classifier,pool,PASS,"--check-critical CRITICAL [T2]: takeown /f c:\temp\x.txt","",104
+972,classifier,pool,PASS,"--check-critical CRITICAL [T2]: icacls c:\temp /grant everyone:f","",104
+973,classifier,pool,PASS,"--check-critical CRITICAL [T2]: cipher /w:c:\temp","",100
+974,classifier,pool,PASS,"--check-critical CRITICAL [T2]: fsutil dirty query c:","",101
+975,classifier,pool,PASS,"--check-critical CRITICAL [T2]: set-itemproperty -path hklm:\software\test -name foo -value 1","",103
+976,classifier,pool,PASS,"--check-critical CRITICAL [T2]: set-itemproperty -path hkcu:\software\test -name foo -value 1","",104
+977,classifier,pool,PASS,"--check-critical CRITICAL [T2]: set-itemproperty -path hkcr:\foo -name bar -value 1","",104
+978,classifier,pool,PASS,"--check-critical CRITICAL [T2]: set-itemproperty -path registry::hkey_local_machine\software\test -nam","",104
+979,classifier,pool,PASS,"--check-critical CRITICAL [T2]: set-itemproperty -path hku:\s-1-5-21 -name foo -value 1","",108
+980,classifier,pool,PASS,"--check-critical CRITICAL [T2]: new-itemproperty -path hkcu:\software\test -name foo -value 1","",107
+981,classifier,pool,PASS,"--check-critical CRITICAL [T2]: reg add hkcu\software\test /v foo /d bar","",107
+982,classifier,pool,PASS,"--check-critical CRITICAL [T2]: reg delete hkcu\software\test /v foo /f","",110
+983,classifier,pool,PASS,"--check-critical CRITICAL [T2]: reg import c:\temp\x.reg","",102
+984,classifier,pool,PASS,"--check-critical CRITICAL [T2]: reg restore hklm\software\test c:\temp\backup.hiv","",104
+985,classifier,pool,PASS,"--check-critical CRITICAL [T2]: reg load hklm\temphive c:\temp\hive","",110
+986,classifier,pool,PASS,"--check-critical CRITICAL [T2]: reg unload hklm\temphive","",104
+987,classifier,pool,PASS,"--check-critical CRITICAL [T2]: stop-service spooler","",105
+988,classifier,pool,PASS,"--check-critical CRITICAL [T2]: set-service spooler -startuptype disabled","",104
+989,classifier,pool,PASS,"--check-critical CRITICAL [T2]: disable-service spooler","",107
+990,classifier,pool,PASS,"--check-critical CRITICAL [T2]: restart-service spooler","",108
+991,classifier,pool,PASS,"--check-critical CRITICAL [T2]: stop-process -name notepad","",107
+992,classifier,pool,PASS,"--check-critical CRITICAL [T2]: restart-computer","",109
+993,classifier,pool,PASS,"--check-critical CRITICAL [T2]: stop-computer","",107
+994,classifier,pool,PASS,"--check-critical CRITICAL [T2]: clear-recyclebin -force","",108
+995,classifier,pool,PASS,"--check-critical CRITICAL [T2]: set-executionpolicy remotesigned","",110
+996,classifier,pool,PASS,"--check-critical CRITICAL [T2]: set-mppreference -disablerealtimemonitoring $true","",165
+997,classifier,pool,PASS,"--check-critical CRITICAL [T2]: add-mppreference -exclusionpath c:\temp","",112
+998,classifier,pool,PASS,"--check-critical CRITICAL [T2]: remove-mppreference -exclusionpath c:\temp","",115
+999,classifier,pool,PASS,"--check-critical CRITICAL [T2]: remove-localuser -name testuser","",107
+1000,classifier,pool,PASS,"--check-critical CRITICAL [T2]: disable-localuser -name testuser","",111

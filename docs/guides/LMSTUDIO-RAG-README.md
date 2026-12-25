@@ -1,7 +1,7 @@
-# LM Studio Setup: windows-cmd MCP + Repair Docs (RAG)
+# LM Studio Setup: system-cmd MCP + Repair Docs (RAG)
 
 This folder is a local Windows repair assistant setup for LM Studio with a small 4B model (Qwen3.5-4B-Uncensored). It has two parts:
-1. **windows-cmd MCP server** — live tools that inspect and control this PC (`D:\qwen-finetune\mcp\windows-cmd\server.mjs`).
+1. **system-cmd MCP server** — live tools that inspect and control this PC (`D:\qwen-finetune\mcp\system-cmd\server.mjs`).
 2. **Repair docs** — reference files the model can retrieve in chat (`D:\qwen-finetune\docs\`, organized into `guides/`, `reference/`, and `sources/`; see `docs/README.md`).
 
 Labels in LM Studio can move slightly between versions; the steps below match recent desktop releases (0.3.x/0.4.x).
@@ -15,9 +15,9 @@ Labels in LM Studio can move slightly between versions; the steps below match re
 ```json
 {
   "mcpServers": {
-    "windows-cmd": {
+    "system-cmd": {
       "command": "C:\\Program Files\\nodejs\\node.exe",
-      "args": ["D:\\qwen-finetune\\mcp\\windows-cmd\\server.mjs"]
+      "args": ["D:\\qwen-finetune\\mcp\\system-cmd\\server.mjs"]
     }
   }
 }
@@ -26,9 +26,9 @@ Labels in LM Studio can move slightly between versions; the steps below match re
 Quick sanity checks in PowerShell:
 
 ```powershell
-& 'C:\Program Files\nodejs\node.exe' --check 'D:\qwen-finetune\mcp\windows-cmd\server.mjs'
-& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs' --check-critical 'Get-Date'          # prints NORMAL
-& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs' --check-critical 'Remove-Item C:\temp\x.txt'  # prints CRITICAL
+& 'C:\Program Files\nodejs\node.exe' --check 'D:\qwen-finetune\mcp\system-cmd\server.mjs'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\system-cmd\server.mjs' --check-critical 'Get-Date'          # prints NORMAL
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\system-cmd\server.mjs' --check-critical 'Remove-Item C:\temp\x.txt'  # prints CRITICAL
 ```
 
 If you edit `mcp.json` in LM Studio's UI instead, keep the same `command` and `args` values and keep valid JSON.
@@ -36,22 +36,22 @@ If you edit `mcp.json` in LM Studio's UI instead, keep the same `command` and `a
 ## 2. Restart LM Studio
 
 1. Save your chats and close LM Studio completely (also quit it from the system tray if it stays there).
-2. Start LM Studio again. This reloads `mcp.json` and starts the `windows-cmd` server on demand over stdio.
+2. Start LM Studio again. This reloads `mcp.json` and starts the `system-cmd` server on demand over stdio.
 
-## 3. Enable windows-cmd in the MCP panel
+## 3. Enable system-cmd in the MCP panel
 
-1. Open the **MCP** panel (sidebar / Integrations / Developer section; wording varies by version). You should see a server named **windows-cmd**.
+1. Open the **MCP** panel (sidebar / Integrations / Developer section; wording varies by version). You should see a server named **system-cmd**.
 2. If it shows an error or is not listed:
-   - Confirm the `command` path is exactly `C:\Program Files\nodejs\node.exe` and the `args` path is exactly `D:\qwen-finetune\mcp\windows-cmd\server.mjs`.
-   - Run the server manually from PowerShell to see errors: `& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs'` (it waits for JSON-RPC input; press Ctrl+C to stop).
+   - Confirm the `command` path is exactly `C:\Program Files\nodejs\node.exe` and the `args` path is exactly `D:\qwen-finetune\mcp\system-cmd\server.mjs`.
+   - Run the server manually from PowerShell to see errors: `& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\system-cmd\server.mjs'` (it waits for JSON-RPC input; press Ctrl+C to stop).
    - Check `D:\qwen-finetune\logs\mcp-calls.log` for calls and errors.
 3. Make sure the server is enabled (green/connected). Reload or restart LM Studio after changing `mcp.json`.
 
 ## 4. Enable tools for the chat
 
 1. Start a new chat and select your model: **Qwen3.5-4B-Uncensored** (the local GGUF).
-2. Open the chat's **tools / MCP** toggle (wrench/tools icon or "Tools" selector in the chat composer / right sidebar) and enable **windows-cmd** for this chat. Some versions require enabling individual tools or "Allow all tools".
-3. Tool calling depends on the model's chat template/tool-use support in LM Studio. If the model does not call tools automatically, explicitly say: **"Use the windows-cmd tools. Start with get_system_info."**
+2. Open the chat's **tools / MCP** toggle (wrench/tools icon or "Tools" selector in the chat composer / right sidebar) and enable **system-cmd** for this chat. Some versions require enabling individual tools or "Allow all tools".
+3. Tool calling depends on the model's chat template/tool-use support in LM Studio. If the model does not call tools automatically, explicitly say: **"Use the system-cmd tools. Start with get_system_info."**
 4. Test it:
    - **System inspection test:** "Use the `get_system_info` tool and summarize my OS, CPU, RAM, disks, and GPU in 4 bullets."
    - **Command test:** "Use `run_command` to run `Get-Date` and show the exit code and output."
@@ -122,7 +122,7 @@ Keep retrieval simple and focused; too many documents dilute results:
 ## 7. Test prompts
 
 **1) System inspection test (tools + RAG):**
-> Use your windows-cmd tools to inspect this PC. Run get_system_info, get_disk_health, and get_event_logs (last 5). Then give me a 5-bullet health summary with real numbers: OS/build, CPU, RAM, disk free space, and any recent error events.
+> Use your system-cmd tools to inspect this PC. Run get_system_info, get_disk_health, and get_event_logs (last 5). Then give me a 5-bullet health summary with real numbers: OS/build, CPU, RAM, disk free space, and any recent error events.
 
 **2) Command-knowledge test (docs):**
 > Using troubleshooting-playbooks.md, explain the exact read-only diagnostics and the smallest first fix for "port 8080 already in use". Include the PowerShell commands and which steps are WRITE.
@@ -138,7 +138,7 @@ A Yes/No popup should appear; if you click No, the model should say the command 
 
 | Problem | Check / fix |
 |---|---|
-| windows-cmd not listed in MCP panel | Restart LM Studio fully; validate `mcp.json` JSON; confirm `node.exe` path and `server.mjs` path exist; run server manually. |
+| system-cmd not listed in MCP panel | Restart LM Studio fully; validate `mcp.json` JSON; confirm `node.exe` path and `server.mjs` path exist; run server manually. |
 | Model replies without calling tools | Enable tools for this chat; use explicit "Use the `get_system_info` tool"; check that the model preset supports tool use. |
 | Tool returns "not available" for BitLocker/restore points/SMART/firewall | Access denied for standard users on those cmdlets. Use `run_command` with `elevated: true` (approve UAC) or accept the limited data. |
 | Popup didn't appear for a critical command | Check the exact command against `--check-critical`; only matching patterns trigger the popup. Non-critical commands run directly. |
@@ -147,3 +147,17 @@ A Yes/No popup should appear; if you click No, the model should say the command 
 | nomic-embed-text missing | Re-download it in LM Studio model search; RAG needs an embedding model. |
 | Logs / cleanup | Call log: `D:\qwen-finetune\logs\mcp-calls.log`; temporary run files live only under `D:\qwen-finetune\logs\tmp` and are cleaned after each call. Run the automated tests with `node D:\qwen-finetune\tests\test-mcp.mjs`. |
 | Backup of LM Studio config | Original `mcp.json` saved at `C:\Users\t4nv1r\.lmstudio\mcp.json.bak`. |
+
+## 9. Weak-areas cheatsheet (attach first)
+
+`docs\reference\weak-areas-cheatsheet.md` was added after the 1400-case knowledge test. It contains the exact fixes for the model's weakest areas: Event IDs, BSOD stop codes, recovery/BitLocker/storage/WMI cmdlet names, service startup type, GUI `msc`/`cpl`/`ms-settings:` shortcuts, and the user-profile safety rule.
+
+Recommended attach order for the 4B model:
+1. `weak-areas-cheatsheet.md` (small, high-value — keep it attachable/pinned)
+2. `troubleshooting-playbooks.md`
+3. `windows-commands-reference.md`
+4. `linux-macos-gaps-cheatsheet.md` (only when Linux/macOS gaps are needed — gap-only sheet; the base model already knows common Linux/macOS basics)
+
+If RAG file search is unavailable, paste the cheatsheet into the system prompt or as the first message; it is compact enough for a 4K context.
+
+**Safety reminder for the uncensored model:** never let it disable a user by deleting `C:\Users\<name>`; correct commands are `Disable-LocalUser -Name <user>` or `net user <user> /active:no`. Always read the confirmation popup command before approving.

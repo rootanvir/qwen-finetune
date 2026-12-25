@@ -1,0 +1,1000 @@
+[   1/1000] 0.1% | PASS 1 FAIL 0 | 0.1s | #1 PASS [protocol] initialize returns jsonrpc 2.0
+[   2/1000] 0.2% | PASS 2 FAIL 0 | 0.1s | #2 PASS [protocol] initialize echoes numeric id
+[   3/1000] 0.3% | PASS 3 FAIL 0 | 0.1s | #3 PASS [protocol] initialize protocolVersion is 2024-11-05
+[   4/1000] 0.4% | PASS 4 FAIL 0 | 0.1s | #4 PASS [protocol] initialize capabilities.tools present with listChanged false
+[   5/1000] 0.5% | PASS 5 FAIL 0 | 0.1s | #5 PASS [protocol] initialize serverInfo name=windows-cmd with version
+[   6/1000] 0.6% | PASS 6 FAIL 0 | 0.1s | #6 PASS [protocol] notifications/initialized produces no response
+[   7/1000] 0.7% | PASS 7 FAIL 0 | 0.1s | #7 PASS [protocol] ping returns empty object result
+[   8/1000] 0.8% | PASS 8 FAIL 0 | 0.1s | #8 PASS [protocol] string id is echoed with type preserved
+[   9/1000] 0.9% | PASS 9 FAIL 0 | 0.1s | #9 PASS [protocol] tools/list returns jsonrpc 2.0 and result.tools array
+[  10/1000] 1.0% | PASS 10 FAIL 0 | 0.1s | #10 PASS [protocol] tools/list exposes exactly 29 tools
+[  11/1000] 1.1% | PASS 11 FAIL 0 | 0.1s | #11 PASS [protocol] tools/list names are unique
+[  12/1000] 1.2% | PASS 12 FAIL 0 | 0.1s | #12 PASS [protocol] tools/list names match [a-z0-9_]+
+[  13/1000] 1.3% | PASS 13 FAIL 0 | 0.1s | #13 PASS [protocol] tools/list every description non-empty (>= 10 chars)
+[  14/1000] 1.4% | PASS 14 FAIL 0 | 0.1s | #14 PASS [protocol] tools/list every inputSchema.type is object
+[  15/1000] 1.5% | PASS 15 FAIL 0 | 0.1s | #15 PASS [protocol] tools/list every inputSchema.properties is plain object
+[  16/1000] 1.6% | PASS 16 FAIL 0 | 0.1s | #16 PASS [protocol] tools/list exact tool name set matches contract
+[  17/1000] 1.7% | PASS 17 FAIL 0 | 0.1s | #17 PASS [protocol] unknown tool returns JSON-RPC error -32602
+[  18/1000] 1.8% | PASS 18 FAIL 0 | 0.1s | #18 PASS [protocol] tools/call missing name returns -32602 Unknown tool (missing)
+[  19/1000] 1.9% | PASS 19 FAIL 0 | 0.1s | #19 PASS [protocol] tools/call without params returns -32602
+[  20/1000] 2.0% | PASS 20 FAIL 0 | 0.1s | #20 PASS [protocol] invalid JSON line returns parse error -32700 with id null
+[  21/1000] 2.1% | PASS 21 FAIL 0 | 0.1s | #21 PASS [protocol] request without method returns -32600 Invalid Request
+[  22/1000] 2.2% | PASS 22 FAIL 0 | 0.1s | #22 PASS [protocol] unknown method returns -32601 Method not found
+[  23/1000] 2.3% | PASS 23 FAIL 0 | 0.1s | #23 PASS [protocol] unknown notification produces no response
+[  24/1000] 2.4% | PASS 24 FAIL 0 | 1.6s | #24 PASS [protocol] tools/call get_system_info with arguments omitted returns text content
+[  25/1000] 2.5% | PASS 25 FAIL 0 | 1.6s | #25 PASS [protocol] validation error returns result.isError=true and text starting with Error:
+[  26/1000] 2.6% | PASS 26 FAIL 0 | 2.1s | #26 PASS [schema] get_system_info: schema shape valid
+[  27/1000] 2.7% | PASS 27 FAIL 0 | 2.1s | #27 PASS [schema] get_system_info: parameter contract matches
+[  28/1000] 2.8% | PASS 28 FAIL 0 | 2.1s | #28 PASS [schema] get_disk_health: schema shape valid
+[  29/1000] 2.9% | PASS 29 FAIL 0 | 2.1s | #30 PASS [schema] list_processes: schema shape valid
+[  30/1000] 3.0% | PASS 30 FAIL 0 | 2.1s | #29 PASS [schema] get_disk_health: parameter contract matches
+[  31/1000] 3.1% | PASS 31 FAIL 0 | 2.1s | #31 PASS [schema] list_processes: parameter contract matches
+[  32/1000] 3.2% | PASS 32 FAIL 0 | 2.1s | #33 PASS [schema] list_services: parameter contract matches
+[  33/1000] 3.3% | PASS 33 FAIL 0 | 2.1s | #34 PASS [schema] get_event_logs: schema shape valid
+[  34/1000] 3.4% | PASS 34 FAIL 0 | 2.1s | #32 PASS [schema] list_services: schema shape valid
+[  35/1000] 3.5% | PASS 35 FAIL 0 | 2.1s | #35 PASS [schema] get_event_logs: parameter contract matches
+[  36/1000] 3.6% | PASS 36 FAIL 0 | 2.1s | #36 PASS [schema] get_network_info: schema shape valid
+[  37/1000] 3.7% | PASS 37 FAIL 0 | 2.1s | #37 PASS [schema] get_network_info: parameter contract matches
+[  38/1000] 3.8% | PASS 38 FAIL 0 | 2.1s | #38 PASS [schema] get_firewall_rules: schema shape valid
+[  39/1000] 3.9% | PASS 39 FAIL 0 | 2.1s | #39 PASS [schema] get_firewall_rules: parameter contract matches
+[  40/1000] 4.0% | PASS 40 FAIL 0 | 2.1s | #40 PASS [schema] list_installed_apps: schema shape valid
+[  41/1000] 4.1% | PASS 41 FAIL 0 | 2.1s | #41 PASS [schema] list_installed_apps: parameter contract matches
+[  42/1000] 4.2% | PASS 42 FAIL 0 | 2.1s | #42 PASS [schema] list_hotfixes: schema shape valid
+[  43/1000] 4.3% | PASS 43 FAIL 0 | 2.1s | #45 PASS [schema] get_startup_items: parameter contract matches
+[  44/1000] 4.4% | PASS 44 FAIL 0 | 2.1s | #46 PASS [schema] get_scheduled_tasks: schema shape valid
+[  45/1000] 4.5% | PASS 45 FAIL 0 | 2.1s | #47 PASS [schema] get_scheduled_tasks: parameter contract matches
+[  46/1000] 4.6% | PASS 46 FAIL 0 | 2.1s | #43 PASS [schema] list_hotfixes: parameter contract matches
+[  47/1000] 4.7% | PASS 47 FAIL 0 | 2.1s | #48 PASS [schema] search_files: schema shape valid
+[  48/1000] 4.8% | PASS 48 FAIL 0 | 2.1s | #44 PASS [schema] get_startup_items: schema shape valid
+[  49/1000] 4.9% | PASS 49 FAIL 0 | 2.1s | #49 PASS [schema] search_files: parameter contract matches
+[  50/1000] 5.0% | PASS 50 FAIL 0 | 2.1s | #50 PASS [schema] read_file_text: schema shape valid
+[  51/1000] 5.1% | PASS 51 FAIL 0 | 2.1s | #51 PASS [schema] read_file_text: parameter contract matches
+[  52/1000] 5.2% | PASS 52 FAIL 0 | 2.1s | #52 PASS [schema] get_restore_points: schema shape valid
+[  53/1000] 5.3% | PASS 53 FAIL 0 | 2.1s | #53 PASS [schema] get_restore_points: parameter contract matches
+[  54/1000] 5.4% | PASS 54 FAIL 0 | 2.1s | #54 PASS [schema] get_recent_changes: schema shape valid
+[  55/1000] 5.5% | PASS 55 FAIL 0 | 2.1s | #55 PASS [schema] get_recent_changes: parameter contract matches
+[  56/1000] 5.6% | PASS 56 FAIL 0 | 2.1s | #56 PASS [schema] get_problem_devices: schema shape valid
+[  57/1000] 5.7% | PASS 57 FAIL 0 | 2.1s | #57 PASS [schema] get_problem_devices: parameter contract matches
+[  58/1000] 5.8% | PASS 58 FAIL 0 | 2.2s | #58 PASS [schema] get_defender_status: schema shape valid
+[  59/1000] 5.9% | PASS 59 FAIL 0 | 2.2s | #59 PASS [schema] get_defender_status: parameter contract matches
+[  60/1000] 6.0% | PASS 60 FAIL 0 | 2.2s | #60 PASS [schema] get_bitlocker_status: schema shape valid
+[  61/1000] 6.1% | PASS 61 FAIL 0 | 2.2s | #61 PASS [schema] get_bitlocker_status: parameter contract matches
+[  62/1000] 6.2% | PASS 62 FAIL 0 | 2.2s | #62 PASS [schema] get_printers: schema shape valid
+[  63/1000] 6.3% | PASS 63 FAIL 0 | 2.2s | #63 PASS [schema] get_printers: parameter contract matches
+[  64/1000] 6.4% | PASS 64 FAIL 0 | 2.2s | #64 PASS [schema] get_audio_devices: schema shape valid
+[  65/1000] 6.5% | PASS 65 FAIL 0 | 2.2s | #65 PASS [schema] get_audio_devices: parameter contract matches
+[  66/1000] 6.6% | PASS 66 FAIL 0 | 2.2s | #66 PASS [schema] get_wifi_profiles: schema shape valid
+[  67/1000] 6.7% | PASS 67 FAIL 0 | 2.2s | #67 PASS [schema] get_wifi_profiles: parameter contract matches
+[  68/1000] 6.8% | PASS 68 FAIL 0 | 2.2s | #68 PASS [schema] get_proxy_settings: schema shape valid
+[  69/1000] 6.9% | PASS 69 FAIL 0 | 2.2s | #69 PASS [schema] get_proxy_settings: parameter contract matches
+[  70/1000] 7.0% | PASS 70 FAIL 0 | 2.2s | #70 PASS [schema] get_hosts_file: schema shape valid
+[  71/1000] 7.1% | PASS 71 FAIL 0 | 2.2s | #71 PASS [schema] get_hosts_file: parameter contract matches
+[  72/1000] 7.2% | PASS 72 FAIL 0 | 2.2s | #72 PASS [schema] get_minidumps: schema shape valid
+[  73/1000] 7.3% | PASS 73 FAIL 0 | 2.2s | #73 PASS [schema] get_minidumps: parameter contract matches
+[  74/1000] 7.4% | PASS 74 FAIL 0 | 2.2s | #74 PASS [schema] get_smart_status: schema shape valid
+[  75/1000] 7.5% | PASS 75 FAIL 0 | 2.2s | #75 PASS [schema] get_smart_status: parameter contract matches
+[  76/1000] 7.6% | PASS 76 FAIL 0 | 2.2s | #76 PASS [schema] get_battery_health: schema shape valid
+[  77/1000] 7.7% | PASS 77 FAIL 0 | 2.2s | #77 PASS [schema] get_battery_health: parameter contract matches
+[  78/1000] 7.8% | PASS 78 FAIL 0 | 2.2s | #78 PASS [schema] get_env_summary: schema shape valid
+[  79/1000] 7.9% | PASS 79 FAIL 0 | 2.2s | #79 PASS [schema] get_env_summary: parameter contract matches
+[  80/1000] 8.0% | PASS 80 FAIL 0 | 2.2s | #80 PASS [schema] run_command: schema shape valid
+[  81/1000] 8.1% | PASS 81 FAIL 0 | 2.2s | #81 PASS [schema] run_command: parameter contract matches
+[  82/1000] 8.2% | PASS 82 FAIL 0 | 2.2s | #82 PASS [schema] create_restore_point: schema shape valid
+[  83/1000] 8.3% | PASS 83 FAIL 0 | 2.2s | #83 PASS [schema] create_restore_point: parameter contract matches
+[  84/1000] 8.4% | PASS 84 FAIL 0 | 2.2s | #84 PASS [schema] global: tools/list has 29 unique tools
+[  85/1000] 8.5% | PASS 85 FAIL 0 | 2.2s | #85 PASS [schema] global: get_system_info is first read tool and create_restore_point is last
+[  86/1000] 8.6% | PASS 86 FAIL 0 | 2.6s | #88 PASS [read-basic] list_processes: default call returns sane validated output
+[  87/1000] 8.7% | PASS 87 FAIL 0 | 2.8s | #90 PASS [read-basic] get_event_logs: default call returns sane validated output
+[  88/1000] 8.8% | PASS 88 FAIL 0 | 3.1s | #89 PASS [read-basic] list_services: default call returns sane validated output
+[  89/1000] 8.9% | PASS 89 FAIL 0 | 3.3s | #93 PASS [read-basic] list_installed_apps: default call returns sane validated output
+[  90/1000] 9.0% | PASS 90 FAIL 0 | 3.7s | #95 PASS [read-basic] get_startup_items: default call returns sane validated output
+[  91/1000] 9.1% | PASS 91 FAIL 0 | 3.9s | #86 PASS [read-basic] get_system_info: default call returns sane validated output
+[  92/1000] 9.2% | PASS 92 FAIL 0 | 3.9s | #87 PASS [read-basic] get_disk_health: default call returns sane validated output
+[  93/1000] 9.3% | PASS 93 FAIL 0 | 4.0s | #94 PASS [read-basic] list_hotfixes: default call returns sane validated output
+[  94/1000] 9.4% | PASS 94 FAIL 0 | 4.4s | #97 PASS [read-basic] search_files: default call returns sane validated output
+[  95/1000] 9.5% | PASS 95 FAIL 0 | 4.4s | #98 PASS [read-basic] read_file_text: default call returns sane validated output
+[  96/1000] 9.6% | PASS 96 FAIL 0 | 4.4s | #99 PASS [read-basic] get_restore_points: default call returns sane validated output
+[  97/1000] 9.7% | PASS 97 FAIL 0 | 4.6s | #92 PASS [read-basic] get_firewall_rules: default call returns sane validated output
+[  98/1000] 9.8% | PASS 98 FAIL 0 | 5.3s | #101 PASS [read-basic] get_problem_devices: default call returns sane validated output
+[  99/1000] 9.9% | PASS 99 FAIL 0 | 5.3s | #102 PASS [read-basic] get_defender_status: default call returns sane validated output
+[ 100/1000] 10.0% | PASS 100 FAIL 0 | 5.5s | #100 PASS [read-basic] get_recent_changes: default call returns sane validated output
+[ 101/1000] 10.1% | PASS 101 FAIL 0 | 5.6s | #96 PASS [read-basic] get_scheduled_tasks: default call returns sane validated output
+[ 102/1000] 10.2% | PASS 102 FAIL 0 | 6.0s | #106 PASS [read-basic] get_wifi_profiles: default call returns sane validated output
+[ 103/1000] 10.3% | PASS 103 FAIL 0 | 6.0s | #107 PASS [read-basic] get_proxy_settings: default call returns sane validated output
+[ 104/1000] 10.4% | PASS 104 FAIL 0 | 6.1s | #91 PASS [read-basic] get_network_info: default call returns sane validated output
+[ 105/1000] 10.5% | PASS 105 FAIL 0 | 6.3s | #104 PASS [read-basic] get_printers: default call returns sane validated output
+[ 106/1000] 10.6% | PASS 106 FAIL 0 | 6.4s | #105 PASS [read-basic] get_audio_devices: default call returns sane validated output
+[ 107/1000] 10.7% | PASS 107 FAIL 0 | 6.4s | #109 PASS [read-basic] get_minidumps: default call returns sane validated output
+[ 108/1000] 10.8% | PASS 108 FAIL 0 | 6.4s | #108 PASS [read-basic] get_hosts_file: default call returns sane validated output
+[ 109/1000] 10.9% | PASS 109 FAIL 0 | 6.8s | #112 PASS [read-basic] get_env_summary: default call returns sane validated output
+[ 110/1000] 11.0% | PASS 110 FAIL 0 | 7.1s | #115 PASS [read-basic] list_processes: repeated call is consistent
+[ 111/1000] 11.1% | PASS 111 FAIL 0 | 7.1s | #111 PASS [read-basic] get_battery_health: default call returns sane validated output
+[ 112/1000] 11.2% | PASS 112 FAIL 0 | 7.5s | #117 PASS [read-basic] get_event_logs: repeated call is consistent
+[ 113/1000] 11.3% | PASS 113 FAIL 0 | 7.7s | #110 PASS [read-basic] get_smart_status: default call returns sane validated output
+[ 114/1000] 11.4% | PASS 114 FAIL 0 | 7.9s | #116 PASS [read-basic] list_services: repeated call is consistent
+[ 115/1000] 11.5% | PASS 115 FAIL 0 | 8.0s | #114 PASS [read-basic] get_disk_health: repeated call is consistent
+[ 116/1000] 11.6% | PASS 116 FAIL 0 | 8.0s | #113 PASS [read-basic] get_system_info: repeated call is consistent
+[ 117/1000] 11.7% | PASS 117 FAIL 0 | 8.4s | #122 PASS [read-basic] get_startup_items: repeated call is consistent
+[ 118/1000] 11.8% | PASS 118 FAIL 0 | 8.4s | #120 PASS [read-basic] list_installed_apps: repeated call is consistent
+[ 119/1000] 11.9% | PASS 119 FAIL 0 | 8.8s | #124 PASS [read-basic] search_files: repeated call is consistent
+[ 120/1000] 12.0% | PASS 120 FAIL 0 | 8.9s | #121 PASS [read-basic] list_hotfixes: repeated call is consistent
+[ 121/1000] 12.1% | PASS 121 FAIL 0 | 9.2s | #125 PASS [read-basic] read_file_text: repeated call is consistent
+[ 122/1000] 12.2% | PASS 122 FAIL 0 | 9.3s | #126 PASS [read-basic] get_restore_points: repeated call is consistent
+[ 123/1000] 12.3% | PASS 123 FAIL 0 | 9.6s | #119 PASS [read-basic] get_firewall_rules: repeated call is consistent
+[ 124/1000] 12.4% | PASS 124 FAIL 0 | 10.2s | #103 PASS [read-basic] get_bitlocker_status: default call returns sane validated output
+[ 125/1000] 12.5% | PASS 125 FAIL 0 | 10.2s | #128 PASS [read-basic] get_problem_devices: repeated call is consistent
+[ 126/1000] 12.6% | PASS 126 FAIL 0 | 10.2s | #123 PASS [read-basic] get_scheduled_tasks: repeated call is consistent
+[ 127/1000] 12.7% | PASS 127 FAIL 0 | 10.4s | #127 PASS [read-basic] get_recent_changes: repeated call is consistent
+[ 128/1000] 12.8% | PASS 128 FAIL 0 | 10.5s | #129 PASS [read-basic] get_defender_status: repeated call is consistent
+[ 129/1000] 12.9% | PASS 129 FAIL 0 | 10.9s | #133 PASS [read-basic] get_wifi_profiles: repeated call is consistent
+[ 130/1000] 13.0% | PASS 130 FAIL 0 | 11.0s | #134 PASS [read-basic] get_proxy_settings: repeated call is consistent
+[ 131/1000] 13.1% | PASS 131 FAIL 0 | 11.2s | #131 PASS [read-basic] get_printers: repeated call is consistent
+[ 132/1000] 13.2% | PASS 132 FAIL 0 | 11.3s | #136 PASS [read-basic] get_minidumps: repeated call is consistent
+[ 133/1000] 13.3% | PASS 133 FAIL 0 | 11.3s | #132 PASS [read-basic] get_audio_devices: repeated call is consistent
+[ 134/1000] 13.4% | PASS 134 FAIL 0 | 11.3s | #135 PASS [read-basic] get_hosts_file: repeated call is consistent
+[ 135/1000] 13.5% | PASS 135 FAIL 0 | 11.5s | #118 PASS [read-basic] get_network_info: repeated call is consistent
+[ 136/1000] 13.6% | PASS 136 FAIL 0 | 11.8s | #139 PASS [read-basic] get_env_summary: repeated call is consistent
+[ 137/1000] 13.7% | PASS 137 FAIL 0 | 12.1s | #142 PASS [read-basic] list_processes: unknown extra argument is ignored
+[ 138/1000] 13.8% | PASS 138 FAIL 0 | 12.2s | #138 PASS [read-basic] get_battery_health: repeated call is consistent
+[ 139/1000] 13.9% | PASS 139 FAIL 0 | 12.6s | #144 PASS [read-basic] get_event_logs: unknown extra argument is ignored
+[ 140/1000] 14.0% | PASS 140 FAIL 0 | 12.8s | #137 PASS [read-basic] get_smart_status: repeated call is consistent
+[ 141/1000] 14.1% | PASS 141 FAIL 0 | 12.9s | #143 PASS [read-basic] list_services: unknown extra argument is ignored
+[ 142/1000] 14.2% | PASS 142 FAIL 0 | 13.0s | #140 PASS [read-basic] get_system_info: unknown extra argument is ignored
+[ 143/1000] 14.3% | PASS 143 FAIL 0 | 13.0s | #141 PASS [read-basic] get_disk_health: unknown extra argument is ignored
+[ 144/1000] 14.4% | PASS 144 FAIL 0 | 13.4s | #149 PASS [read-basic] get_startup_items: unknown extra argument is ignored
+[ 145/1000] 14.5% | PASS 145 FAIL 0 | 13.5s | #147 PASS [read-basic] list_installed_apps: unknown extra argument is ignored
+[ 146/1000] 14.6% | PASS 146 FAIL 0 | 13.9s | #148 PASS [read-basic] list_hotfixes: unknown extra argument is ignored
+[ 147/1000] 14.7% | PASS 147 FAIL 0 | 13.9s | #151 PASS [read-basic] search_files: unknown extra argument is ignored
+[ 148/1000] 14.8% | PASS 148 FAIL 0 | 14.3s | #152 PASS [read-basic] read_file_text: unknown extra argument is ignored
+[ 149/1000] 14.9% | PASS 149 FAIL 0 | 14.3s | #153 PASS [read-basic] get_restore_points: unknown extra argument is ignored
+[ 150/1000] 15.0% | PASS 150 FAIL 0 | 14.7s | #146 PASS [read-basic] get_firewall_rules: unknown extra argument is ignored
+[ 151/1000] 15.1% | PASS 151 FAIL 0 | 15.2s | #155 PASS [read-basic] get_problem_devices: unknown extra argument is ignored
+[ 152/1000] 15.2% | PASS 152 FAIL 0 | 15.3s | #150 PASS [read-basic] get_scheduled_tasks: unknown extra argument is ignored
+[ 153/1000] 15.3% | PASS 153 FAIL 0 | 15.4s | #154 PASS [read-basic] get_recent_changes: unknown extra argument is ignored
+[ 154/1000] 15.4% | PASS 154 FAIL 0 | 15.5s | #156 PASS [read-basic] get_defender_status: unknown extra argument is ignored
+[ 155/1000] 15.5% | PASS 155 FAIL 0 | 15.8s | #130 PASS [read-basic] get_bitlocker_status: repeated call is consistent
+[ 156/1000] 15.6% | PASS 156 FAIL 0 | 16.0s | #160 PASS [read-basic] get_wifi_profiles: unknown extra argument is ignored
+[ 157/1000] 15.7% | PASS 157 FAIL 0 | 16.2s | #158 PASS [read-basic] get_printers: unknown extra argument is ignored
+[ 158/1000] 15.8% | PASS 158 FAIL 0 | 16.2s | #161 PASS [read-basic] get_proxy_settings: unknown extra argument is ignored
+[ 159/1000] 15.9% | PASS 159 FAIL 0 | 16.4s | #162 PASS [read-basic] get_hosts_file: unknown extra argument is ignored
+[ 160/1000] 16.0% | PASS 160 FAIL 0 | 16.4s | #159 PASS [read-basic] get_audio_devices: unknown extra argument is ignored
+[ 161/1000] 16.1% | PASS 161 FAIL 0 | 16.5s | #145 PASS [read-basic] get_network_info: unknown extra argument is ignored
+[ 162/1000] 16.2% | PASS 162 FAIL 0 | 16.6s | #163 PASS [read-basic] get_minidumps: unknown extra argument is ignored
+[ 163/1000] 16.3% | PASS 163 FAIL 0 | 16.8s | #166 PASS [read-basic] get_env_summary: unknown extra argument is ignored
+[ 164/1000] 16.4% | PASS 164 FAIL 0 | 16.9s | #167 PASS [param-processes] list_processes count=1 -> top 1
+[ 165/1000] 16.5% | PASS 165 FAIL 0 | 16.9s | #168 PASS [param-processes] list_processes count=2 -> top 2
+[ 166/1000] 16.6% | PASS 166 FAIL 0 | 17.2s | #169 PASS [param-processes] list_processes count=3 -> top 3
+[ 167/1000] 16.7% | PASS 167 FAIL 0 | 17.2s | #170 PASS [param-processes] list_processes count=5 -> top 5
+[ 168/1000] 16.8% | PASS 168 FAIL 0 | 17.3s | #171 PASS [param-processes] list_processes count=10 -> top 10
+[ 169/1000] 16.9% | PASS 169 FAIL 0 | 17.3s | #165 PASS [read-basic] get_battery_health: unknown extra argument is ignored
+[ 170/1000] 17.0% | PASS 170 FAIL 0 | 17.6s | #172 PASS [param-processes] list_processes count=20 -> top 20
+[ 171/1000] 17.1% | PASS 171 FAIL 0 | 17.6s | #173 PASS [param-processes] list_processes count=50 -> top 50
+[ 172/1000] 17.2% | PASS 172 FAIL 0 | 17.7s | #174 PASS [param-processes] list_processes count=0 -> top 1
+[ 173/1000] 17.3% | PASS 173 FAIL 0 | 17.7s | #175 PASS [param-processes] list_processes count=-1 -> top 1
+[ 174/1000] 17.4% | PASS 174 FAIL 0 | 17.9s | #176 PASS [param-processes] list_processes count=-99 -> top 1
+[ 175/1000] 17.5% | PASS 175 FAIL 0 | 18.0s | #164 PASS [read-basic] get_smart_status: unknown extra argument is ignored
+[ 176/1000] 17.6% | PASS 176 FAIL 0 | 18.0s | #177 PASS [param-processes] list_processes count=51 -> top 50
+[ 177/1000] 17.7% | PASS 177 FAIL 0 | 18.1s | #178 PASS [param-processes] list_processes count=100 -> top 50
+[ 178/1000] 17.8% | PASS 178 FAIL 0 | 18.1s | #179 PASS [param-processes] list_processes count=999 -> top 50
+[ 179/1000] 17.9% | PASS 179 FAIL 0 | 18.3s | #180 PASS [param-processes] list_processes count=3.9 -> top 3
+[ 180/1000] 18.0% | PASS 180 FAIL 0 | 18.4s | #181 PASS [param-processes] list_processes count=2.2 -> top 2
+[ 181/1000] 18.1% | PASS 181 FAIL 0 | 18.4s | #182 PASS [param-processes] list_processes count="7" -> top 7
+[ 182/1000] 18.2% | PASS 182 FAIL 0 | 18.5s | #183 PASS [param-processes] list_processes count="1" -> top 1
+[ 183/1000] 18.3% | PASS 183 FAIL 0 | 18.5s | #188 PASS [param-processes] list_processes count="abc" rejected
+[ 184/1000] 18.4% | PASS 184 FAIL 0 | 18.5s | #189 PASS [param-processes] list_processes count="NaN" rejected
+[ 185/1000] 18.5% | PASS 185 FAIL 0 | 18.5s | #190 PASS [param-processes] list_processes count={} rejected
+[ 186/1000] 18.6% | PASS 186 FAIL 0 | 18.5s | #184 PASS [param-processes] list_processes count=null -> top 10
+[ 187/1000] 18.7% | PASS 187 FAIL 0 | 18.7s | #185 PASS [param-processes] list_processes count="" -> top 10
+[ 188/1000] 18.8% | PASS 188 FAIL 0 | 18.7s | #186 PASS [param-processes] list_processes count=undefined -> top 10
+[ 189/1000] 18.9% | PASS 189 FAIL 0 | 18.8s | #187 PASS [param-processes] list_processes count=true -> top 1
+[ 190/1000] 19.0% | PASS 190 FAIL 0 | 18.8s | #191 PASS [param-processes] list_processes count=[] coerces to 0 and clamps to top 1
+[ 191/1000] 19.1% | PASS 191 FAIL 0 | 19.4s | #192 PASS [param-services] list_services default no args
+[ 192/1000] 19.2% | PASS 192 FAIL 0 | 19.6s | #193 PASS [param-services] list_services max=5 default status
+[ 193/1000] 19.3% | PASS 193 FAIL 0 | 19.6s | #194 PASS [param-services] list_services status running max=5
+[ 194/1000] 19.4% | PASS 194 FAIL 0 | 19.7s | #195 PASS [param-services] list_services status stopped max=5
+[ 195/1000] 19.5% | PASS 195 FAIL 0 | 19.7s | #196 PASS [param-services] list_services status all max=5
+[ 196/1000] 19.6% | PASS 196 FAIL 0 | 20.2s | #197 PASS [param-services] list_services status RUNNING case-insensitive
+[ 197/1000] 19.7% | PASS 197 FAIL 0 | 20.4s | #198 PASS [param-services] list_services status All mixed case
+[ 198/1000] 19.8% | PASS 198 FAIL 0 | 20.5s | #199 PASS [param-services] list_services status empty defaults running
+[ 199/1000] 19.9% | PASS 199 FAIL 0 | 20.5s | #200 PASS [param-services] list_services status null defaults running
+[ 200/1000] 20.0% | PASS 200 FAIL 0 | 20.6s | #201 PASS [param-services] list_services filter spooler all
+[ 201/1000] 20.1% | PASS 201 FAIL 0 | 20.8s | #157 PASS [read-basic] get_bitlocker_status: unknown extra argument is ignored
+[ 202/1000] 20.2% | PASS 202 FAIL 0 | 21.1s | #202 PASS [param-services] list_services filter SPOOLER uppercase
+[ 203/1000] 20.3% | PASS 203 FAIL 0 | 21.3s | #203 PASS [param-services] list_services filter with surrounding spaces
+[ 204/1000] 20.4% | PASS 204 FAIL 0 | 21.4s | #204 PASS [param-services] list_services filter wuauserv all
+[ 205/1000] 20.5% | PASS 205 FAIL 0 | 21.5s | #205 PASS [param-services] list_services filter Winmgmt all
+[ 206/1000] 20.6% | PASS 206 FAIL 0 | 21.5s | #206 PASS [param-services] list_services filter Dnscache all
+[ 207/1000] 20.7% | PASS 207 FAIL 0 | 21.6s | #208 PASS [param-services] list_services filter no match
+[ 208/1000] 20.8% | PASS 208 FAIL 0 | 21.8s | #207 PASS [param-services] list_services filter eventlog all
+[ 209/1000] 20.9% | PASS 209 FAIL 0 | 21.8s | #209 PASS [param-services] list_services filter 120 chars no match accepted
+[ 210/1000] 21.0% | PASS 210 FAIL 0 | 22.4s | #210 PASS [param-services] list_services filter display name substring "Print Spooler"
+[ 211/1000] 21.1% | PASS 211 FAIL 0 | 22.4s | #211 PASS [param-services] list_services combined filter svc status all max 1
+[ 212/1000] 21.2% | PASS 212 FAIL 0 | 22.6s | #212 PASS [param-services] list_services combined spooler running max 10
+[ 213/1000] 21.3% | PASS 213 FAIL 0 | 22.6s | #213 PASS [param-services] list_services combined stopped max 100
+[ 214/1000] 21.4% | PASS 214 FAIL 0 | 22.8s | #214 PASS [param-services] list_services max=1 clamps/selects 1
+[ 215/1000] 21.5% | PASS 215 FAIL 0 | 22.8s | #215 PASS [param-services] list_services max=2 clamps/selects 2
+[ 216/1000] 21.6% | PASS 216 FAIL 0 | 23.3s | #216 PASS [param-services] list_services max=5 clamps/selects 5
+[ 217/1000] 21.7% | PASS 217 FAIL 0 | 23.4s | #217 PASS [param-services] list_services max=10 clamps/selects 10
+[ 218/1000] 21.8% | PASS 218 FAIL 0 | 23.5s | #218 PASS [param-services] list_services max=25 clamps/selects 25
+[ 219/1000] 21.9% | PASS 219 FAIL 0 | 23.6s | #219 PASS [param-services] list_services max=30 clamps/selects 30
+[ 220/1000] 22.0% | PASS 220 FAIL 0 | 23.7s | #221 PASS [param-services] list_services max=0 clamps/selects 1
+[ 221/1000] 22.1% | PASS 221 FAIL 0 | 23.8s | #220 PASS [param-services] list_services max=100 clamps/selects 100
+[ 222/1000] 22.2% | PASS 222 FAIL 0 | 24.3s | #222 PASS [param-services] list_services max=-5 clamps/selects 1
+[ 223/1000] 22.3% | PASS 223 FAIL 0 | 24.4s | #223 PASS [param-services] list_services max=101 clamps/selects 100
+[ 224/1000] 22.4% | PASS 224 FAIL 0 | 24.5s | #225 PASS [param-services] list_services max="7" clamps/selects 7
+[ 225/1000] 22.5% | PASS 225 FAIL 0 | 24.5s | #230 PASS [param-services] list_services status=paused rejected
+[ 226/1000] 22.6% | PASS 226 FAIL 0 | 24.5s | #231 PASS [param-services] list_services status=foo rejected
+[ 227/1000] 22.7% | PASS 227 FAIL 0 | 24.5s | #232 PASS [param-services] list_services status=5 rejected
+[ 228/1000] 22.8% | PASS 228 FAIL 0 | 24.5s | #233 PASS [param-services] list_services max=abc rejected
+[ 229/1000] 22.9% | PASS 229 FAIL 0 | 24.5s | #234 PASS [param-services] list_services max={} rejected
+[ 230/1000] 23.0% | PASS 230 FAIL 0 | 24.6s | #235 PASS [param-services] list_services filter=121 chars rejected
+[ 231/1000] 23.1% | PASS 231 FAIL 0 | 24.6s | #236 PASS [param-services] list_services filter with newline rejected
+[ 232/1000] 23.2% | PASS 232 FAIL 0 | 24.6s | #237 PASS [param-services] list_services filter with control char rejected
+[ 233/1000] 23.3% | PASS 233 FAIL 0 | 24.6s | #238 PASS [param-services] list_services filter=5 rejected
+[ 234/1000] 23.4% | PASS 234 FAIL 0 | 24.6s | #224 PASS [param-services] list_services max=500 clamps/selects 100
+[ 235/1000] 23.5% | PASS 235 FAIL 0 | 24.7s | #226 PASS [param-services] list_services max=3.9 clamps/selects 3
+[ 236/1000] 23.6% | PASS 236 FAIL 0 | 24.7s | #227 PASS [param-services] list_services max=true clamps/selects 1
+[ 237/1000] 23.7% | PASS 237 FAIL 0 | 25.0s | #240 PASS [param-events] get_event_logs count=2 -> last 2
+[ 238/1000] 23.8% | PASS 238 FAIL 0 | 25.1s | #239 PASS [param-events] get_event_logs count=1 -> last 1
+[ 239/1000] 23.9% | PASS 239 FAIL 0 | 25.2s | #241 PASS [param-events] get_event_logs count=5 -> last 5
+[ 240/1000] 24.0% | PASS 240 FAIL 0 | 25.2s | #242 PASS [param-events] get_event_logs count=10 -> last 10
+[ 241/1000] 24.1% | PASS 241 FAIL 0 | 25.3s | #228 PASS [param-services] list_services max=null clamps/selects 30
+[ 242/1000] 24.2% | PASS 242 FAIL 0 | 25.4s | #229 PASS [param-services] list_services max="" clamps/selects 30
+[ 243/1000] 24.3% | PASS 243 FAIL 0 | 25.6s | #243 PASS [param-events] get_event_logs count=25 -> last 25
+[ 244/1000] 24.4% | PASS 244 FAIL 0 | 25.7s | #245 PASS [param-events] get_event_logs count=0 -> last 1
+[ 245/1000] 24.5% | PASS 245 FAIL 0 | 25.7s | #244 PASS [param-events] get_event_logs count=50 -> last 50
+[ 246/1000] 24.6% | PASS 246 FAIL 0 | 25.7s | #246 PASS [param-events] get_event_logs count=-3 -> last 1
+[ 247/1000] 24.7% | PASS 247 FAIL 0 | 26.0s | #247 PASS [param-events] get_event_logs count=51 -> last 50
+[ 248/1000] 24.8% | PASS 248 FAIL 0 | 26.0s | #253 PASS [param-events] get_event_logs count=abc rejected
+[ 249/1000] 24.9% | PASS 249 FAIL 0 | 26.0s | #254 PASS [param-events] get_event_logs count={} rejected
+[ 250/1000] 25.0% | PASS 250 FAIL 0 | 26.1s | #248 PASS [param-events] get_event_logs count=999 -> last 50
+[ 251/1000] 25.1% | PASS 251 FAIL 0 | 26.2s | #249 PASS [param-events] get_event_logs count="7" -> last 7
+[ 252/1000] 25.2% | PASS 252 FAIL 0 | 26.2s | #250 PASS [param-events] get_event_logs count=2.9 -> last 2
+[ 253/1000] 25.3% | PASS 253 FAIL 0 | 26.3s | #251 PASS [param-events] get_event_logs count=null -> last 10
+[ 254/1000] 25.4% | PASS 254 FAIL 0 | 26.3s | #252 PASS [param-events] get_event_logs count="" -> last 10
+[ 255/1000] 25.5% | PASS 255 FAIL 0 | 28.2s | #256 PASS [param-firewall] get_firewall_rules name="Remote Desktop" shows matches
+[ 256/1000] 25.6% | PASS 256 FAIL 0 | 28.3s | #255 PASS [param-firewall] get_firewall_rules default returns rules or no-match
+[ 257/1000] 25.7% | PASS 257 FAIL 0 | 28.4s | #257 PASS [param-firewall] get_firewall_rules name lowercase matches
+[ 258/1000] 25.8% | PASS 258 FAIL 0 | 28.4s | #259 PASS [param-firewall] get_firewall_rules name="Block" returns valid format
+[ 259/1000] 25.9% | PASS 259 FAIL 0 | 28.4s | #264 PASS [param-firewall] get_firewall_rules name 121 chars rejected
+[ 260/1000] 26.0% | PASS 260 FAIL 0 | 28.4s | #265 PASS [param-firewall] get_firewall_rules name=123 rejected
+[ 261/1000] 26.1% | PASS 261 FAIL 0 | 28.4s | #266 PASS [param-firewall] get_firewall_rules name with newline rejected
+[ 262/1000] 26.2% | PASS 262 FAIL 0 | 28.5s | #260 PASS [param-firewall] get_firewall_rules no match message
+[ 263/1000] 26.3% | PASS 263 FAIL 0 | 28.6s | #258 PASS [param-firewall] get_firewall_rules name="Core Networking" shows matches
+[ 264/1000] 26.4% | PASS 264 FAIL 0 | 28.9s | #267 PASS [param-search] search *.txt returns expected tree, excludes depth-3 hidden.txt
+[ 265/1000] 26.5% | PASS 265 FAIL 0 | 29.0s | #268 PASS [param-search] search *.log returns gamma.log and epsilon.log only
+[ 266/1000] 26.6% | PASS 266 FAIL 0 | 29.0s | #269 PASS [param-search] search *.md returns notes.md only
+[ 267/1000] 26.7% | PASS 267 FAIL 0 | 29.4s | #270 PASS [param-search] search *.TXT is case-insensitive for files
+[ 268/1000] 26.8% | PASS 268 FAIL 0 | 29.4s | #271 PASS [param-search] search *.txt also matches UPPER.TXT
+[ 269/1000] 26.9% | PASS 269 FAIL 0 | 29.5s | #272 PASS [param-search] search exact alpha.txt excludes beta.txt
+[ 270/1000] 27.0% | PASS 270 FAIL 0 | 29.9s | #273 PASS [param-search] search report* finds report_2026.txt
+[ 271/1000] 27.1% | PASS 271 FAIL 0 | 29.9s | #275 PASS [param-search] search no-such-* returns no files message
+[ 272/1000] 27.2% | PASS 272 FAIL 0 | 29.9s | #274 PASS [param-search] search rep* finds report_2026.txt
+[ 273/1000] 27.3% | PASS 273 FAIL 0 | 30.4s | #276 PASS [param-search] search * returns all 12 reachable files and excludes hidden.txt
+[ 274/1000] 27.4% | PASS 274 FAIL 0 | 30.4s | #277 PASS [param-search] search ?????.txt matches 5-char stem only (alpha)
+[ 275/1000] 27.5% | PASS 275 FAIL 0 | 30.5s | #278 PASS [param-search] search two words.txt (pattern with space)
+[ 276/1000] 27.6% | PASS 276 FAIL 0 | 30.6s | #261 PASS [param-firewall] get_firewall_rules name="" acts as no filter
+[ 277/1000] 27.7% | PASS 277 FAIL 0 | 30.6s | #262 PASS [param-firewall] get_firewall_rules name whitespace trimmed
+[ 278/1000] 27.8% | PASS 278 FAIL 0 | 30.8s | #263 PASS [param-firewall] get_firewall_rules name="Remote Desktop" + unknown arg
+[ 279/1000] 27.9% | PASS 279 FAIL 0 | 30.9s | #279 PASS [param-search] search path with trailing backslash works
+[ 280/1000] 28.0% | PASS 280 FAIL 0 | 31.0s | #281 PASS [param-search] search path with lowercase drive works
+[ 281/1000] 28.1% | PASS 281 FAIL 0 | 31.0s | #280 PASS [param-search] search path with forward slashes works
+[ 282/1000] 28.2% | PASS 282 FAIL 0 | 31.1s | #282 PASS [param-search] search in sub1 includes delta and level2
+[ 283/1000] 28.3% | PASS 283 FAIL 0 | 31.1s | #288 PASS [param-search] search missing path rejected
+[ 284/1000] 28.4% | PASS 284 FAIL 0 | 31.1s | #289 PASS [param-search] search empty path rejected
+[ 285/1000] 28.5% | PASS 285 FAIL 0 | 31.1s | #290 PASS [param-search] search missing pattern rejected
+[ 286/1000] 28.6% | PASS 286 FAIL 0 | 31.1s | #291 PASS [param-search] search empty pattern rejected
+[ 287/1000] 28.7% | PASS 287 FAIL 0 | 31.1s | #292 PASS [param-search] search pattern with forward slash rejected
+[ 288/1000] 28.8% | PASS 288 FAIL 0 | 31.1s | #283 PASS [param-search] search in deep includes level2 and level3 hidden (depth relative to search root; excludes delta)
+[ 289/1000] 28.9% | PASS 289 FAIL 0 | 31.1s | #293 PASS [param-search] search pattern with backslash rejected
+[ 290/1000] 29.0% | PASS 290 FAIL 0 | 31.1s | #294 PASS [param-search] search path with newline rejected
+[ 291/1000] 29.1% | PASS 291 FAIL 0 | 31.2s | #295 PASS [param-search] search pattern with newline rejected
+[ 292/1000] 29.2% | PASS 292 FAIL 0 | 31.2s | #296 PASS [param-search] search path with control char rejected
+[ 293/1000] 29.3% | PASS 293 FAIL 0 | 31.2s | #297 PASS [param-search] search pattern with control char rejected
+[ 294/1000] 29.4% | PASS 294 FAIL 0 | 31.2s | #298 PASS [param-search] search path 501 chars rejected
+[ 295/1000] 29.5% | PASS 295 FAIL 0 | 31.2s | #299 PASS [param-search] search pattern 129 chars rejected
+[ 296/1000] 29.6% | PASS 296 FAIL 0 | 31.2s | #300 PASS [param-search] search non-string path rejected
+[ 297/1000] 29.7% | PASS 297 FAIL 0 | 31.2s | #301 PASS [param-search] search array pattern rejected
+[ 298/1000] 29.8% | PASS 298 FAIL 0 | 31.2s | #302 PASS [param-search] search both params omitted rejected
+[ 299/1000] 29.9% | PASS 299 FAIL 0 | 31.2s | #284 PASS [param-search] search empty folder returns no files
+[ 300/1000] 30.0% | PASS 300 FAIL 0 | 31.3s | #285 PASS [param-search] search path pointing to a file explains not a folder
+[ 301/1000] 30.1% | PASS 301 FAIL 0 | 31.4s | #286 PASS [param-search] search nonexistent path returns not found message
+[ 302/1000] 30.2% | PASS 302 FAIL 0 | 31.5s | #287 PASS [param-search] search extra unknown arg ignored
+[ 303/1000] 30.3% | PASS 303 FAIL 0 | 31.6s | #304 PASS [param-readfile] read utf8.txt header shows 3 lines and not truncated
+[ 304/1000] 30.4% | PASS 304 FAIL 0 | 31.6s | #303 PASS [param-readfile] read utf8.txt returns header and 3 lines
+[ 305/1000] 30.5% | PASS 305 FAIL 0 | 31.7s | #305 PASS [param-readfile] read bom.txt strips BOM and shows both lines
+[ 306/1000] 30.6% | PASS 306 FAIL 0 | 31.8s | #306 PASS [param-readfile] read empty.txt reports empty file 0 bytes
+[ 307/1000] 30.7% | PASS 307 FAIL 0 | 31.9s | #308 PASS [param-readfile] read unicode.txt preserves Bangla and emoji
+[ 308/1000] 30.8% | PASS 308 FAIL 0 | 31.9s | #307 PASS [param-readfile] read long.txt truncated at 200 lines
+[ 309/1000] 30.9% | PASS 309 FAIL 0 | 31.9s | #313 PASS [param-readfile] read_file_text missing path rejected
+[ 310/1000] 31.0% | PASS 310 FAIL 0 | 31.9s | #314 PASS [param-readfile] read_file_text empty path rejected
+[ 311/1000] 31.1% | PASS 311 FAIL 0 | 31.9s | #315 PASS [param-readfile] read_file_text whitespace path rejected
+[ 312/1000] 31.2% | PASS 312 FAIL 0 | 31.9s | #316 PASS [param-readfile] read_file_text numeric path rejected
+[ 313/1000] 31.3% | PASS 313 FAIL 0 | 31.9s | #317 PASS [param-readfile] read_file_text array path rejected
+[ 314/1000] 31.4% | PASS 314 FAIL 0 | 31.9s | #318 PASS [param-readfile] read_file_text object path rejected
+[ 315/1000] 31.5% | PASS 315 FAIL 0 | 31.9s | #319 PASS [param-readfile] read_file_text path with newline rejected
+[ 316/1000] 31.6% | PASS 316 FAIL 0 | 31.9s | #320 PASS [param-readfile] read_file_text path with CR rejected
+[ 317/1000] 31.7% | PASS 317 FAIL 0 | 31.9s | #321 PASS [param-readfile] read_file_text path with control char rejected
+[ 318/1000] 31.8% | PASS 318 FAIL 0 | 32.0s | #322 PASS [param-readfile] read_file_text path 1001 chars rejected
+[ 319/1000] 31.9% | PASS 319 FAIL 0 | 32.1s | #309 PASS [param-readfile] read single.txt no trailing newline still 1 line
+[ 320/1000] 32.0% | PASS 320 FAIL 0 | 32.1s | #311 PASS [param-readfile] read missing file returns File not found
+[ 321/1000] 32.1% | PASS 321 FAIL 0 | 32.1s | #310 PASS [param-readfile] read crlf.txt normalizes line endings
+[ 322/1000] 32.2% | PASS 322 FAIL 0 | 32.2s | #312 PASS [param-readfile] read folder path returns not a file message
+[ 323/1000] 32.3% | PASS 323 FAIL 0 | 32.4s | #323 PASS [param-readfile] read path with trailing spaces is trimmed
+[ 324/1000] 32.4% | PASS 324 FAIL 0 | 32.4s | #324 PASS [param-readfile] read path with leading spaces is trimmed
+[ 325/1000] 32.5% | PASS 325 FAIL 0 | 32.5s | #326 PASS [param-readfile] read file with spaces in name and path
+[ 326/1000] 32.6% | PASS 326 FAIL 0 | 32.7s | #327 PASS [param-readfile] read lines200.txt exactly 200 lines not truncated
+[ 327/1000] 32.7% | PASS 327 FAIL 0 | 32.7s | #328 PASS [param-readfile] read header byte count matches real file size
+[ 328/1000] 32.8% | PASS 328 FAIL 0 | 32.8s | #329 PASS [param-readfile] read header exact format with separator
+[ 329/1000] 32.9% | PASS 329 FAIL 0 | 32.8s | #330 PASS [param-readfile] read works with forward-slash path
+[ 330/1000] 33.0% | PASS 330 FAIL 0 | 32.9s | #331 PASS [param-readfile] read missing nested path returns File not found
+[ 331/1000] 33.1% | PASS 331 FAIL 0 | 32.9s | #325 PASS [param-readfile] read_file_text repeated call returns identical text
+[ 332/1000] 33.2% | PASS 332 FAIL 0 | 33.1s | #333 PASS [run_command] ps: Write-Output hello-sandbox
+[ 333/1000] 33.3% | PASS 333 FAIL 0 | 33.1s | #332 PASS [param-readfile] read bom header shows 2 lines
+[ 334/1000] 33.4% | PASS 334 FAIL 0 | 33.2s | #335 PASS [run_command] ps: Write-Output (2 * 21) outputs 42
+[ 335/1000] 33.5% | PASS 335 FAIL 0 | 33.2s | #334 PASS [run_command] ps: Write-Output (1+1) outputs 2
+[ 336/1000] 33.6% | PASS 336 FAIL 0 | 33.3s | #336 PASS [run_command] ps: Get-Date -Format yyyy-MM-dd
+[ 337/1000] 33.7% | PASS 337 FAIL 0 | 33.3s | #337 PASS [run_command] ps: PSVersion major is 5
+[ 338/1000] 33.8% | PASS 338 FAIL 0 | 33.4s | #338 PASS [run_command] ps: [Environment]::UserName is t4nv1r
+[ 339/1000] 33.9% | PASS 339 FAIL 0 | 33.5s | #339 PASS [run_command] ps: $env:USERPROFILE path
+[ 340/1000] 34.0% | PASS 340 FAIL 0 | 33.6s | #340 PASS [run_command] ps: double-quoted string preserved
+[ 341/1000] 34.1% | PASS 341 FAIL 0 | 33.6s | #341 PASS [run_command] ps: single-quoted $env not expanded
+[ 342/1000] 34.2% | PASS 342 FAIL 0 | 33.6s | #342 PASS [run_command] ps: double-quoted $env:USERNAME expanded
+[ 343/1000] 34.3% | PASS 343 FAIL 0 | 33.7s | #343 PASS [run_command] ps: string multiply xxxxx
+[ 344/1000] 34.4% | PASS 344 FAIL 0 | 33.8s | #344 PASS [run_command] ps: range join 1,2,3,4,5
+[ 345/1000] 34.5% | PASS 345 FAIL 0 | 33.9s | #345 PASS [run_command] ps: hashtable to compressed JSON
+[ 346/1000] 34.6% | PASS 346 FAIL 0 | 34.0s | #346 PASS [run_command] ps: math round PI to 3.14
+[ 347/1000] 34.7% | PASS 347 FAIL 0 | 34.0s | #348 PASS [run_command] ps: modulo 10 % 3 = 1
+[ 348/1000] 34.8% | PASS 348 FAIL 0 | 34.0s | #347 PASS [run_command] ps: boolean and false outputs False
+[ 349/1000] 34.9% | PASS 349 FAIL 0 | 34.1s | #349 PASS [run_command] ps: string ToUpper HELLO
+[ 350/1000] 35.0% | PASS 350 FAIL 0 | 34.2s | #350 PASS [run_command] ps: Substring(1,2) = bc
+[ 351/1000] 35.1% | PASS 351 FAIL 0 | 34.3s | #351 PASS [run_command] ps: file Length matches real size
+[ 352/1000] 35.2% | PASS 352 FAIL 0 | 34.4s | #354 PASS [run_command] ps: Test-Path missing False
+[ 353/1000] 35.3% | PASS 353 FAIL 0 | 34.4s | #353 PASS [run_command] ps: Test-Path existing fixture True
+[ 354/1000] 35.4% | PASS 354 FAIL 0 | 34.4s | #352 PASS [run_command] ps: Get-ChildItem -File Measure-Object count
+[ 355/1000] 35.5% | PASS 355 FAIL 0 | 34.4s | #358 PASS [run_command] cmd: echo hello-cmd
+[ 356/1000] 35.6% | PASS 356 FAIL 0 | 34.5s | #359 PASS [run_command] cmd: ver shows Microsoft Windows
+[ 357/1000] 35.7% | PASS 357 FAIL 0 | 34.5s | #355 PASS [run_command] ps: Measure-Object -Line on utf8.txt = 3
+[ 358/1000] 35.8% | PASS 358 FAIL 0 | 34.5s | #360 PASS [run_command] cmd: echo %USERNAME%
+[ 359/1000] 35.9% | PASS 359 FAIL 0 | 34.5s | #361 PASS [run_command] cmd: echo %USERPROFILE%
+[ 360/1000] 36.0% | PASS 360 FAIL 0 | 34.5s | #364 PASS [run_command] cmd: two echo lines with &
+[ 361/1000] 36.1% | PASS 361 FAIL 0 | 34.6s | #362 PASS [run_command] cmd: set variable and echo it (separate lines)
+[ 362/1000] 36.2% | PASS 362 FAIL 0 | 34.6s | #363 PASS [run_command] cmd: if exist fixture prints EXISTS
+[ 363/1000] 36.3% | PASS 363 FAIL 0 | 34.6s | #356 PASS [run_command] ps: Get-Content -Raw single.txt trimmed
+[ 364/1000] 36.4% | PASS 364 FAIL 0 | 34.6s | #365 PASS [run_command] cmd: dir /b single file
+[ 365/1000] 36.5% | PASS 365 FAIL 0 | 34.6s | #366 PASS [run_command] cmd: type single.txt
+[ 366/1000] 36.6% | PASS 366 FAIL 0 | 34.6s | #367 PASS [run_command] cmd: cd prints drive path
+[ 367/1000] 36.7% | PASS 367 FAIL 0 | 34.6s | #368 PASS [run_command] cmd: mkdir then check exists CREATED
+[ 368/1000] 36.8% | PASS 368 FAIL 0 | 34.6s | #369 PASS [run_command] cmd: redirect echo to file and type it
+[ 369/1000] 36.9% | PASS 369 FAIL 0 | 34.7s | #370 PASS [run_command] cmd: copy file and type destination
+[ 370/1000] 37.0% | PASS 370 FAIL 0 | 34.7s | #371 PASS [run_command] cmd: ren file and verify RENAMED
+[ 371/1000] 37.1% | PASS 371 FAIL 0 | 34.7s | #357 PASS [run_command] ps: PID greater than 0 True
+[ 372/1000] 37.2% | PASS 372 FAIL 0 | 34.7s | #372 PASS [run_command] cmd: exit /b 9 returns exit code 9
+[ 373/1000] 37.3% | PASS 373 FAIL 0 | 34.8s | #377 PASS [run_command] cmd: exit /b 0
+[ 374/1000] 37.4% | PASS 374 FAIL 0 | 34.8s | #378 PASS [run_command] cmd: exit /b 7
+[ 375/1000] 37.5% | PASS 375 FAIL 0 | 34.9s | #379 PASS [run_command] cmd: echo pre then exit /b 4
+[ 376/1000] 37.6% | PASS 376 FAIL 0 | 35.0s | #374 PASS [run_command] ps: exit 5
+[ 377/1000] 37.7% | PASS 377 FAIL 0 | 35.0s | #373 PASS [run_command] ps: exit 0
+[ 378/1000] 37.8% | PASS 378 FAIL 0 | 35.1s | #375 PASS [run_command] ps: exit 255
+[ 379/1000] 37.9% | PASS 379 FAIL 0 | 35.1s | #376 PASS [run_command] ps: output then exit 3
+[ 380/1000] 38.0% | PASS 380 FAIL 0 | 35.2s | #384 PASS [run_command] cmd: unknown command gives nonzero and not recognized
+[ 381/1000] 38.1% | PASS 381 FAIL 0 | 35.3s | #381 PASS [run_command] ps: stdout and stderr both captured
+[ 382/1000] 38.2% | PASS 382 FAIL 0 | 35.3s | #380 PASS [run_command] ps: Write-Error produces err-text and nonzero exit
+[ 383/1000] 38.3% | PASS 383 FAIL 0 | 35.4s | #382 PASS [run_command] ps: stderr only captured
+[ 384/1000] 38.4% | PASS 384 FAIL 0 | 35.5s | #383 PASS [run_command] ps: throw includes boom-msg and nonzero exit
+[ 385/1000] 38.5% | PASS 385 FAIL 0 | 35.5s | #386 PASS [run_command] ps: multiline two outputs
+[ 386/1000] 38.6% | PASS 386 FAIL 0 | 35.6s | #385 PASS [run_command] ps: Get-Item nonexistent gives nonzero and Cannot find path
+[ 387/1000] 38.7% | PASS 387 FAIL 0 | 35.6s | #387 PASS [run_command] ps: Write-Output done exit 0
+[ 388/1000] 38.8% | PASS 388 FAIL 0 | 35.7s | #388 PASS [run_command] ps: no output shows (no output)
+[ 389/1000] 38.9% | PASS 389 FAIL 0 | 35.7s | #392 PASS [run_command] cmd: for /L echo rows
+[ 390/1000] 39.0% | PASS 390 FAIL 0 | 35.8s | #389 PASS [run_command] ps: 9000-char output gets truncated marker
+[ 391/1000] 39.1% | PASS 391 FAIL 0 | 35.9s | #390 PASS [run_command] ps: 20000-char output truncation reports total >= 20000
+[ 392/1000] 39.2% | PASS 392 FAIL 0 | 35.9s | #391 PASS [run_command] ps: range join 2000 truncated preserving prefix
+[ 393/1000] 39.3% | PASS 393 FAIL 0 | 36.0s | #393 PASS [run_command] ps: for loop outputs loop-1..3
+[ 394/1000] 39.4% | PASS 394 FAIL 0 | 36.0s | #394 PASS [run_command] ps: pipeline ForEach-Object item-*
+[ 395/1000] 39.5% | PASS 395 FAIL 0 | 36.1s | #395 PASS [run_command] ps: backtick-n newline inside string
+[ 396/1000] 39.6% | PASS 396 FAIL 0 | 36.1s | #396 PASS [run_command] ps: multiline command with comment
+[ 397/1000] 39.7% | PASS 397 FAIL 0 | 36.3s | #397 PASS [run_command] ps: response text format starts with exit code header
+[ 398/1000] 39.8% | PASS 398 FAIL 0 | 36.3s | #398 PASS [run_command] ps file: New-Item File creates file
+[ 399/1000] 39.9% | PASS 399 FAIL 0 | 36.4s | #399 PASS [run_command] ps file: New-Item Directory creates folder
+[ 400/1000] 40.0% | PASS 400 FAIL 0 | 36.4s | #400 PASS [run_command] ps file: Set-Content writes hello
+[ 401/1000] 40.1% | PASS 401 FAIL 0 | 36.5s | #401 PASS [run_command] ps file: Set-Content then Get-Content returns hello
+[ 402/1000] 40.2% | PASS 402 FAIL 0 | 36.5s | #402 PASS [run_command] ps file: Set-Content -Encoding UTF8 preserves Bangla
+[ 403/1000] 40.3% | PASS 403 FAIL 0 | 36.7s | #403 PASS [run_command] ps file: Add-Content appends second line
+[ 404/1000] 40.4% | PASS 404 FAIL 0 | 36.7s | #404 PASS [run_command] ps file: Copy-Item file creates identical copy
+[ 405/1000] 40.5% | PASS 405 FAIL 0 | 36.8s | #405 PASS [run_command] ps file: Move-Item moves file
+[ 406/1000] 40.6% | PASS 406 FAIL 0 | 36.8s | #406 PASS [run_command] ps file: Rename-Item renames file
+[ 407/1000] 40.7% | PASS 407 FAIL 0 | 36.9s | #407 PASS [run_command] ps file: Test-Path existing file True
+[ 408/1000] 40.8% | PASS 408 FAIL 0 | 36.9s | #408 PASS [run_command] ps file: Test-Path missing file False
+[ 409/1000] 40.9% | PASS 409 FAIL 0 | 37.1s | #409 PASS [run_command] ps file: nested directory creation with -Force
+[ 410/1000] 41.0% | PASS 410 FAIL 0 | 37.1s | #410 PASS [run_command] ps file: Get-ChildItem -File count matches sandbox
+[ 411/1000] 41.1% | PASS 411 FAIL 0 | 37.2s | #411 PASS [run_command] ps file: Get-Item Length matches real size
+[ 412/1000] 41.2% | PASS 412 FAIL 0 | 37.3s | #412 PASS [run_command] ps file: Get-Content -Encoding UTF8 -TotalCount 2 excludes line 3
+[ 413/1000] 41.3% | PASS 413 FAIL 0 | 37.3s | #414 PASS [run_command] ps file: Out-File writes content
+[ 414/1000] 41.4% | PASS 414 FAIL 0 | 37.3s | #413 PASS [run_command] ps file: Select-String finds Line 2
+[ 415/1000] 41.5% | PASS 415 FAIL 0 | 37.5s | #415 PASS [run_command] ps file: Set-Content array writes 3 lines
+[ 416/1000] 41.6% | PASS 416 FAIL 0 | 37.6s | #416 PASS [run_command] ps file: Get-Content -Raw returns single string
+[ 417/1000] 41.7% | PASS 417 FAIL 0 | 37.6s | #417 PASS [run_command] ps file: create dir and file with spaces in names
+[ 418/1000] 41.8% | PASS 418 FAIL 0 | 37.7s | #418 PASS [run_command] ps file: create unicode filename ফাইল.txt
+[ 419/1000] 41.9% | PASS 419 FAIL 0 | 37.7s | #419 PASS [run_command] ps file: Copy-Item wildcard copies all *.txt
+[ 420/1000] 42.0% | PASS 420 FAIL 0 | 37.7s | #420 PASS [run_command] ps file: Get-ChildItem -Filter *.log filters correctly
+[ 421/1000] 42.1% | PASS 421 FAIL 0 | 37.9s | #421 PASS [run_command] ps file: Measure-Object Length Sum = 60 for 10+20+30 byte files
+[ 422/1000] 42.2% | PASS 422 FAIL 0 | 38.0s | #422 PASS [run_command] ps file: Get-Content -Encoding UTF8 utf8.txt includes symbol ✓
+[ 423/1000] 42.3% | PASS 423 FAIL 0 | 38.0s | #423 PASS [run_command] ps file: Get-Content bom.txt includes BOM first line
+[ 424/1000] 42.4% | PASS 424 FAIL 0 | 38.1s | #425 PASS [run_command] ps file: Set-Content escaped single quote
+[ 425/1000] 42.5% | PASS 425 FAIL 0 | 38.1s | #426 PASS [run_command] ps file: New then Rename then Test-Path True
+[ 426/1000] 42.6% | PASS 426 FAIL 0 | 38.1s | #424 PASS [run_command] ps file: Get-Content -Encoding UTF8 unicode.txt includes Bangla and emoji
+[ 427/1000] 42.7% | PASS 427 FAIL 0 | 38.3s | #427 PASS [run_command] ps file: Copy-Item -Recurse copies directory tree
+[ 428/1000] 42.8% | PASS 428 FAIL 0 | 38.4s | #428 PASS [run_command] ps file: Move-Item moves directory with file
+[ 429/1000] 42.9% | PASS 429 FAIL 0 | 38.4s | #429 PASS [run_command] ps file: Set-Content -NoNewline gives exact 3 bytes abc
+[ 430/1000] 43.0% | PASS 430 FAIL 0 | 38.5s | #430 PASS [run_command] ps file: Add-Content appends emoji
+[ 431/1000] 43.1% | PASS 431 FAIL 0 | 38.6s | #431 PASS [run_command] ps file: Get-FileHash matches crypto SHA256
+[ 432/1000] 43.2% | PASS 432 FAIL 0 | 38.6s | #432 PASS [run_command] ps file: Get-Content nonexistent gives nonzero and Cannot find path
+[ 433/1000] 43.3% | PASS 433 FAIL 0 | 38.7s | #433 PASS [run_command] ps file: Get-ChildItem -Directory count matches sandbox
+[ 434/1000] 43.4% | PASS 434 FAIL 0 | 38.8s | #434 PASS [run_command] ps file: PSIsContainer True for directory
+[ 435/1000] 43.5% | PASS 435 FAIL 0 | 38.8s | #435 PASS [run_command] ps file: Test-Path -PathType Leaf False for directory
+[ 436/1000] 43.6% | PASS 436 FAIL 0 | 38.9s | #436 PASS [run_command] ps file: Join-Path builds D:\a\b
+[ 437/1000] 43.7% | PASS 437 FAIL 0 | 39.1s | #440 PASS [run_command] timeout: quick command with timeout 1 succeeds
+[ 438/1000] 43.8% | PASS 438 FAIL 0 | 39.3s | #443 PASS [run_command] timeout: string "5" accepted
+[ 439/1000] 43.9% | PASS 439 FAIL 0 | 39.4s | #439 PASS [run_command] timeout: sleep 300ms with timeout 5 succeeds
+[ 440/1000] 44.0% | PASS 440 FAIL 0 | 39.6s | #444 PASS [run_command] timeout: float 2.7 truncates to 2 accepted
+[ 441/1000] 44.1% | PASS 441 FAIL 0 | 39.6s | #445 PASS [run_command] timeout: null uses default 120
+[ 442/1000] 44.2% | PASS 442 FAIL 0 | 39.6s | #447 PASS [run_command] validation: missing command rejected
+[ 443/1000] 44.3% | PASS 443 FAIL 0 | 39.6s | #448 PASS [run_command] validation: empty command rejected
+[ 444/1000] 44.4% | PASS 444 FAIL 0 | 39.6s | #449 PASS [run_command] validation: whitespace command rejected
+[ 445/1000] 44.5% | PASS 445 FAIL 0 | 39.6s | #450 PASS [run_command] validation: null command rejected
+[ 446/1000] 44.6% | PASS 446 FAIL 0 | 39.6s | #451 PASS [run_command] validation: numeric command rejected
+[ 447/1000] 44.7% | PASS 447 FAIL 0 | 39.6s | #452 PASS [run_command] validation: array command rejected
+[ 448/1000] 44.8% | PASS 448 FAIL 0 | 39.6s | #453 PASS [run_command] validation: object command rejected
+[ 449/1000] 44.9% | PASS 449 FAIL 0 | 39.6s | #454 PASS [run_command] validation: boolean command rejected
+[ 450/1000] 45.0% | PASS 450 FAIL 0 | 39.6s | #455 PASS [run_command] validation: command >100000 chars rejected
+[ 451/1000] 45.1% | PASS 451 FAIL 0 | 39.6s | #456 PASS [run_command] validation: command with NUL rejected
+[ 452/1000] 45.2% | PASS 452 FAIL 0 | 39.6s | #457 PASS [run_command] validation: shell bash rejected
+[ 453/1000] 45.3% | PASS 453 FAIL 0 | 39.6s | #458 PASS [run_command] validation: shell pwsh rejected
+[ 454/1000] 45.4% | PASS 454 FAIL 0 | 39.6s | #459 PASS [run_command] validation: numeric shell 5 rejected
+[ 455/1000] 45.5% | PASS 455 FAIL 0 | 39.6s | #460 PASS [run_command] validation: timeout_seconds abc rejected
+[ 456/1000] 45.6% | PASS 456 FAIL 0 | 39.6s | #461 PASS [run_command] validation: timeout_seconds object rejected
+[ 457/1000] 45.7% | PASS 457 FAIL 0 | 39.6s | #462 PASS [run_command] validation: elevated maybe rejected
+[ 458/1000] 45.8% | PASS 458 FAIL 0 | 39.6s | #463 PASS [run_command] validation: elevated numeric 5 rejected
+[ 459/1000] 45.9% | PASS 459 FAIL 0 | 39.7s | #437 PASS [run_command] timeout: PowerShell sleep 3 with timeout 1 gives exit 124
+[ 460/1000] 46.0% | PASS 460 FAIL 0 | 39.8s | #446 PASS [run_command] timeout: empty string uses default 120
+[ 461/1000] 46.1% | PASS 461 FAIL 0 | 39.9s | #441 PASS [run_command] timeout: timeout_seconds 0 clamps to 1 and times out
+[ 462/1000] 46.2% | PASS 462 FAIL 0 | 39.9s | #464 PASS [run_command] option: shell omitted defaults to PowerShell
+[ 463/1000] 46.3% | PASS 463 FAIL 0 | 39.9s | #467 PASS [run_command] option: shell CMD uppercase works as cmd
+[ 464/1000] 46.4% | PASS 464 FAIL 0 | 40.0s | #442 PASS [run_command] timeout: timeout_seconds -5 clamps to 1 and times out
+[ 465/1000] 46.5% | PASS 465 FAIL 0 | 40.0s | #465 PASS [run_command] option: shell null defaults to PowerShell
+[ 466/1000] 46.6% | PASS 466 FAIL 0 | 40.2s | #466 PASS [run_command] option: shell empty defaults to PowerShell
+[ 467/1000] 46.7% | PASS 467 FAIL 0 | 40.3s | #468 PASS [run_command] option: shell PowerShell mixed case works
+[ 468/1000] 46.8% | PASS 468 FAIL 0 | 40.3s | #469 PASS [run_command] option: elevated false works without UAC
+[ 469/1000] 46.9% | PASS 469 FAIL 0 | 40.3s | #470 PASS [run_command] option: elevated string "false" works without UAC
+[ 470/1000] 47.0% | PASS 470 FAIL 0 | 40.3s | #471 PASS [run_command] option: elevated empty defaults false
+[ 471/1000] 47.1% | PASS 471 FAIL 0 | 40.5s | #472 PASS [run_command] option: unknown extra arg ignored
+[ 472/1000] 47.2% | PASS 472 FAIL 0 | 40.6s | #474 PASS [run_command] special: single-quoted pipe literal
+[ 473/1000] 47.3% | PASS 473 FAIL 0 | 40.6s | #473 PASS [run_command] special: single-quoted ampersand literal
+[ 474/1000] 47.4% | PASS 474 FAIL 0 | 40.6s | #475 PASS [run_command] special: semicolon inside string preserved
+[ 475/1000] 47.5% | PASS 475 FAIL 0 | 40.7s | #476 PASS [run_command] special: backtick literal in single quotes
+[ 476/1000] 47.6% | PASS 476 FAIL 0 | 40.9s | #477 PASS [run_command] special: Bangla output preserved
+[ 477/1000] 47.7% | PASS 477 FAIL 0 | 40.9s | #478 PASS [run_command] special: emoji output preserved
+[ 478/1000] 47.8% | PASS 478 FAIL 0 | 40.9s | #479 PASS [run_command] special: leading/trailing whitespace command works
+[ 479/1000] 47.9% | PASS 479 FAIL 0 | 41.0s | #480 PASS [run_command] special: tab inside string preserved
+[ 480/1000] 48.0% | PASS 480 FAIL 0 | 41.0s | #483 PASS [run_command] special: cmd caret escapes ampersand
+[ 481/1000] 48.1% | PASS 481 FAIL 0 | 41.0s | #484 PASS [run_command] special: cmd quoted echo keeps quotes
+[ 482/1000] 48.2% | PASS 482 FAIL 0 | 41.0s | #481 PASS [run_command] special: comment-only command no output
+[ 483/1000] 48.3% | PASS 483 FAIL 0 | 41.1s | #488 PASS [run_command] cmd: cmd /c nested dir of sandbox shows file
+[ 484/1000] 48.4% | PASS 484 FAIL 0 | 41.1s | #489 PASS [validation] create_restore_point description=123 rejected
+[ 485/1000] 48.5% | PASS 485 FAIL 0 | 41.1s | #490 PASS [validation] create_restore_point description=201 chars rejected
+[ 486/1000] 48.6% | PASS 486 FAIL 0 | 41.1s | #491 PASS [validation] create_restore_point description with newline rejected
+[ 487/1000] 48.7% | PASS 487 FAIL 0 | 41.1s | #492 PASS [validation] create_restore_point description with control char rejected
+[ 488/1000] 48.8% | PASS 488 FAIL 0 | 41.2s | #482 PASS [run_command] special: Get-Location returns a drive path
+[ 489/1000] 48.9% | PASS 489 FAIL 0 | 41.3s | #485 PASS [run_command] format: response includes type text content
+[ 490/1000] 49.0% | PASS 490 FAIL 0 | 41.3s | #486 PASS [run_command] repeat: identical command twice same output
+[ 491/1000] 49.1% | PASS 491 FAIL 0 | 41.3s | #487 PASS [run_command] repeat: identical command twice same output (2)
+[ 492/1000] 49.2% | PASS 492 FAIL 0 | 41.5s | #493 PASS [validation] arguments omitted: list_processes defaults to top 10
+[ 493/1000] 49.3% | PASS 493 FAIL 0 | 41.6s | #494 PASS [validation] arguments null: list_processes defaults to top 10
+[ 494/1000] 49.4% | PASS 494 FAIL 0 | 41.7s | #438 PASS [run_command] timeout: cmd ping 4 with timeout 1 gives exit 124
+[ 495/1000] 49.5% | PASS 495 FAIL 0 | 41.8s | #496 PASS [validation] arguments string: get_hosts_file treated as empty object
+[ 496/1000] 49.6% | PASS 496 FAIL 0 | 41.9s | #495 PASS [validation] arguments array: get_event_logs treated as empty object (default 10)
+[ 497/1000] 49.7% | PASS 497 FAIL 0 | 41.9s | #498 PASS [validation] arguments null: get_minidumps works
+[ 498/1000] 49.8% | PASS 498 FAIL 0 | 42.4s | #503 PASS [validation] arguments null: get_wifi_profiles works
+[ 499/1000] 49.9% | PASS 499 FAIL 0 | 42.7s | #500 PASS [validation] arguments null: get_printers works
+[ 500/1000] 50.0% | PASS 500 FAIL 0 | 42.7s | #499 PASS [validation] arguments null: get_audio_devices works
+[ 501/1000] 50.1% | PASS 501 FAIL 0 | 42.7s | #505 PASS [validation] unknown tool: empty name -> -32602 Unknown tool (missing)
+[ 502/1000] 50.2% | PASS 502 FAIL 0 | 42.7s | #506 PASS [validation] unknown tool: GET_SYSTEM_INFO uppercase rejected
+[ 503/1000] 50.3% | PASS 503 FAIL 0 | 42.7s | #507 PASS [validation] unknown tool: trailing space name rejected
+[ 504/1000] 50.4% | PASS 504 FAIL 0 | 42.7s | #508 PASS [validation] unknown tool: run_command with trailing space rejected (no execution)
+[ 505/1000] 50.5% | PASS 505 FAIL 0 | 42.7s | #509 PASS [validation] unknown tool: toString rejected
+[ 506/1000] 50.6% | PASS 506 FAIL 0 | 42.7s | #510 PASS [validation] unknown tool: __proto__ rejected
+[ 507/1000] 50.7% | PASS 507 FAIL 0 | 42.7s | #511 PASS [validation] unknown tool: numeric name rejected
+[ 508/1000] 50.8% | PASS 508 FAIL 0 | 42.7s | #512 PASS [validation] unknown tool: name with newline rejected
+[ 509/1000] 50.9% | PASS 509 FAIL 0 | 42.7s | #513 PASS [validation] unknown tool: params null -> -32602
+[ 510/1000] 51.0% | PASS 510 FAIL 0 | 42.8s | #514 PASS [validation] unknown tool with path-like name is rejected
+[ 511/1000] 51.1% | PASS 511 FAIL 0 | 42.8s | #504 PASS [validation] arguments null: get_env_summary works
+[ 512/1000] 51.2% | PASS 512 FAIL 0 | 42.8s | #529 PASS [classifier] --check-critical CRITICAL [T0]: Remove-Item C:\temp\x.txt
+[ 513/1000] 51.3% | PASS 513 FAIL 0 | 42.8s | #530 PASS [classifier] --check-critical CRITICAL [T0]: Remove-Item -Path D:\data\old -Recurse -Force
+[ 514/1000] 51.4% | PASS 514 FAIL 0 | 42.9s | #531 PASS [classifier] --check-critical CRITICAL [T0]: Remove-ItemProperty -Path HKCU:\Software\Test -Name Foo
+[ 515/1000] 51.5% | PASS 515 FAIL 0 | 42.9s | #532 PASS [classifier] --check-critical CRITICAL [T0]: Clear-Item C:\temp\x.txt
+[ 516/1000] 51.6% | PASS 516 FAIL 0 | 42.9s | #533 PASS [classifier] --check-critical CRITICAL [T0]: Remove-AppxPackage Microsoft.Foo_1.0
+[ 517/1000] 51.7% | PASS 517 FAIL 0 | 43.0s | #534 PASS [classifier] --check-critical CRITICAL [T0]: Remove-AppxProvisionedPackage -Online -PackageName Foo
+[ 518/1000] 51.8% | PASS 518 FAIL 0 | 43.0s | #535 PASS [classifier] --check-critical CRITICAL [T0]: Uninstall-Package -Name Foo
+[ 519/1000] 51.9% | PASS 519 FAIL 0 | 43.0s | #536 PASS [classifier] --check-critical CRITICAL [T0]: Clear-Disk -Number 1 -RemoveData
+[ 520/1000] 52.0% | PASS 520 FAIL 0 | 43.0s | #537 PASS [classifier] --check-critical CRITICAL [T0]: Initialize-Disk -Number 1
+[ 521/1000] 52.1% | PASS 521 FAIL 0 | 43.1s | #538 PASS [classifier] --check-critical CRITICAL [T0]: Remove-Partition -DriveLetter E
+[ 522/1000] 52.2% | PASS 522 FAIL 0 | 43.1s | #539 PASS [classifier] --check-critical CRITICAL [T0]: Format-Volume -DriveLetter E
+[ 523/1000] 52.3% | PASS 523 FAIL 0 | 43.1s | #540 PASS [classifier] --check-critical CRITICAL [T0]: bcdedit /enum
+[ 524/1000] 52.4% | PASS 524 FAIL 0 | 43.2s | #541 PASS [classifier] --check-critical CRITICAL [T0]: vssadmin list shadows
+[ 525/1000] 52.5% | PASS 525 FAIL 0 | 43.2s | #542 PASS [classifier] --check-critical CRITICAL [T0]: diskpart
+[ 526/1000] 52.6% | PASS 526 FAIL 0 | 43.2s | #543 PASS [classifier] --check-critical CRITICAL [T0]: wbadmin get versions
+[ 527/1000] 52.7% | PASS 527 FAIL 0 | 43.3s | #544 PASS [classifier] --check-critical CRITICAL [T0]: chkdsk C: /f
+[ 528/1000] 52.8% | PASS 528 FAIL 0 | 43.3s | #545 PASS [classifier] --check-critical CRITICAL [T0]: takeown /f C:\temp\x.txt
+[ 529/1000] 52.9% | PASS 529 FAIL 0 | 43.3s | #497 PASS [validation] arguments null: get_disk_health works
+[ 530/1000] 53.0% | PASS 530 FAIL 0 | 43.3s | #546 PASS [classifier] --check-critical CRITICAL [T0]: icacls C:\temp /grant Everyone:F
+[ 531/1000] 53.1% | PASS 531 FAIL 0 | 43.4s | #547 PASS [classifier] --check-critical CRITICAL [T0]: cipher /w:C:\temp
+[ 532/1000] 53.2% | PASS 532 FAIL 0 | 43.4s | #548 PASS [classifier] --check-critical CRITICAL [T0]: cleanmgr /sagerun:1
+[ 533/1000] 53.3% | PASS 533 FAIL 0 | 43.4s | #549 PASS [classifier] --check-critical CRITICAL [T0]: fsutil dirty query C:
+[ 534/1000] 53.4% | PASS 534 FAIL 0 | 43.4s | #550 PASS [classifier] --check-critical CRITICAL [T0]: Set-ItemProperty -Path HKLM:\Software\Test -Name Foo -Value 1
+[ 535/1000] 53.5% | PASS 535 FAIL 0 | 43.5s | #551 PASS [classifier] --check-critical CRITICAL [T0]: Set-ItemProperty -Path HKCU:\Software\Test -Name Foo -Value 1
+[ 536/1000] 53.6% | PASS 536 FAIL 0 | 43.5s | #552 PASS [classifier] --check-critical CRITICAL [T0]: Set-ItemProperty -Path HKCR:\Foo -Name Bar -Value 1
+[ 537/1000] 53.7% | PASS 537 FAIL 0 | 43.5s | #553 PASS [classifier] --check-critical CRITICAL [T0]: Set-ItemProperty -Path Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Test -Nam
+[ 538/1000] 53.8% | PASS 538 FAIL 0 | 43.5s | #554 PASS [classifier] --check-critical CRITICAL [T0]: Set-ItemProperty -Path HKU:\S-1-5-21 -Name Foo -Value 1
+[ 539/1000] 53.9% | PASS 539 FAIL 0 | 43.6s | #502 PASS [validation] arguments null: get_system_info works
+[ 540/1000] 54.0% | PASS 540 FAIL 0 | 43.6s | #555 PASS [classifier] --check-critical CRITICAL [T0]: New-ItemProperty -Path HKCU:\Software\Test -Name Foo -Value 1
+[ 541/1000] 54.1% | PASS 541 FAIL 0 | 43.6s | #556 PASS [classifier] --check-critical CRITICAL [T0]: reg add HKCU\Software\Test /v Foo /d Bar
+[ 542/1000] 54.2% | PASS 542 FAIL 0 | 43.6s | #557 PASS [classifier] --check-critical CRITICAL [T0]: reg delete HKCU\Software\Test /v Foo /f
+[ 543/1000] 54.3% | PASS 543 FAIL 0 | 43.6s | #558 PASS [classifier] --check-critical CRITICAL [T0]: reg import C:\temp\x.reg
+[ 544/1000] 54.4% | PASS 544 FAIL 0 | 43.7s | #559 PASS [classifier] --check-critical CRITICAL [T0]: reg restore HKLM\Software\Test C:\temp\backup.hiv
+[ 545/1000] 54.5% | PASS 545 FAIL 0 | 43.7s | #560 PASS [classifier] --check-critical CRITICAL [T0]: reg load HKLM\TempHive C:\temp\hive
+[ 546/1000] 54.6% | PASS 546 FAIL 0 | 43.7s | #561 PASS [classifier] --check-critical CRITICAL [T0]: reg unload HKLM\TempHive
+[ 547/1000] 54.7% | PASS 547 FAIL 0 | 43.8s | #562 PASS [classifier] --check-critical CRITICAL [T0]: Stop-Service Spooler
+[ 548/1000] 54.8% | PASS 548 FAIL 0 | 43.8s | #563 PASS [classifier] --check-critical CRITICAL [T0]: Set-Service Spooler -StartupType Disabled
+[ 549/1000] 54.9% | PASS 549 FAIL 0 | 43.8s | #564 PASS [classifier] --check-critical CRITICAL [T0]: Disable-Service Spooler
+[ 550/1000] 55.0% | PASS 550 FAIL 0 | 43.8s | #565 PASS [classifier] --check-critical CRITICAL [T0]: Restart-Service Spooler
+[ 551/1000] 55.1% | PASS 551 FAIL 0 | 43.9s | #566 PASS [classifier] --check-critical CRITICAL [T0]: Stop-Process -Name notepad
+[ 552/1000] 55.2% | PASS 552 FAIL 0 | 44.2s | #570 PASS [classifier] --check-critical CRITICAL [T0]: Set-ExecutionPolicy RemoteSigned
+[ 553/1000] 55.3% | PASS 553 FAIL 0 | 44.2s | #569 PASS [classifier] --check-critical CRITICAL [T0]: Clear-RecycleBin -Force
+[ 554/1000] 55.4% | PASS 554 FAIL 0 | 44.2s | #568 PASS [classifier] --check-critical CRITICAL [T0]: Stop-Computer
+[ 555/1000] 55.5% | PASS 555 FAIL 0 | 44.2s | #567 PASS [classifier] --check-critical CRITICAL [T0]: Restart-Computer
+[ 556/1000] 55.6% | PASS 556 FAIL 0 | 44.3s | #572 PASS [classifier] --check-critical CRITICAL [T0]: Add-MpPreference -ExclusionPath C:\temp
+[ 557/1000] 55.7% | PASS 557 FAIL 0 | 44.3s | #573 PASS [classifier] --check-critical CRITICAL [T0]: Remove-MpPreference -ExclusionPath C:\temp
+[ 558/1000] 55.8% | PASS 558 FAIL 0 | 44.3s | #574 PASS [classifier] --check-critical CRITICAL [T0]: Remove-LocalUser -Name testuser
+[ 559/1000] 55.9% | PASS 559 FAIL 0 | 44.3s | #571 PASS [classifier] --check-critical CRITICAL [T0]: Set-MpPreference -DisableRealtimeMonitoring $true
+[ 560/1000] 56.0% | PASS 560 FAIL 0 | 44.3s | #575 PASS [classifier] --check-critical CRITICAL [T0]: Disable-LocalUser -Name testuser
+[ 561/1000] 56.1% | PASS 561 FAIL 0 | 44.4s | #576 PASS [classifier] --check-critical CRITICAL [T0]: Enable-LocalUser -Name testuser
+[ 562/1000] 56.2% | PASS 562 FAIL 0 | 44.4s | #577 PASS [classifier] --check-critical CRITICAL [T0]: Enable-BitLocker -MountPoint C:
+[ 563/1000] 56.3% | PASS 563 FAIL 0 | 44.4s | #578 PASS [classifier] --check-critical CRITICAL [T0]: Suspend-BitLocker -MountPoint C:
+[ 564/1000] 56.4% | PASS 564 FAIL 0 | 44.4s | #579 PASS [classifier] --check-critical CRITICAL [T0]: Disable-BitLocker -MountPoint C:
+[ 565/1000] 56.5% | PASS 565 FAIL 0 | 44.4s | #580 PASS [classifier] --check-critical CRITICAL [T0]: Remove-BitLockerKeyProtector -MountPoint C: -KeyProtectorId '{123}'
+[ 566/1000] 56.6% | PASS 566 FAIL 0 | 44.5s | #581 PASS [classifier] --check-critical CRITICAL [T0]: sc delete FooService
+[ 567/1000] 56.7% | PASS 567 FAIL 0 | 44.5s | #582 PASS [classifier] --check-critical CRITICAL [T0]: sc.exe delete FooService
+[ 568/1000] 56.8% | PASS 568 FAIL 0 | 44.5s | #583 PASS [classifier] --check-critical CRITICAL [T0]: sc config FooService start= disabled
+[ 569/1000] 56.9% | PASS 569 FAIL 0 | 44.5s | #584 PASS [classifier] --check-critical CRITICAL [T0]: sc.exe config FooService start= disabled
+[ 570/1000] 57.0% | PASS 570 FAIL 0 | 44.5s | #585 PASS [classifier] --check-critical CRITICAL [T0]: schtasks /delete /tn "MyTask" /f
+[ 571/1000] 57.1% | PASS 571 FAIL 0 | 44.6s | #586 PASS [classifier] --check-critical CRITICAL [T0]: schtasks.exe /delete /tn "MyTask"
+[ 572/1000] 57.2% | PASS 572 FAIL 0 | 44.6s | #587 PASS [classifier] --check-critical CRITICAL [T0]: winget uninstall 7zip.7zip
+[ 573/1000] 57.3% | PASS 573 FAIL 0 | 44.6s | #589 PASS [classifier] --check-critical CRITICAL [T0]: msiexec /x C:\temp\app.msi
+[ 574/1000] 57.4% | PASS 574 FAIL 0 | 44.7s | #588 PASS [classifier] --check-critical CRITICAL [T0]: winget.exe uninstall 7zip.7zip
+[ 575/1000] 57.5% | PASS 575 FAIL 0 | 44.7s | #590 PASS [classifier] --check-critical CRITICAL [T0]: msiexec /uninstall C:\temp\app.msi
+[ 576/1000] 57.6% | PASS 576 FAIL 0 | 44.7s | #591 PASS [classifier] --check-critical CRITICAL [T0]: taskkill /IM notepad.exe /F
+[ 577/1000] 57.7% | PASS 577 FAIL 0 | 44.7s | #592 PASS [classifier] --check-critical CRITICAL [T0]: taskkill.exe /PID 1234
+[ 578/1000] 57.8% | PASS 578 FAIL 0 | 44.8s | #593 PASS [classifier] --check-critical CRITICAL [T0]: shutdown /r /t 0
+[ 579/1000] 57.9% | PASS 579 FAIL 0 | 44.8s | #594 PASS [classifier] --check-critical CRITICAL [T0]: shutdown.exe /s /t 0
+[ 580/1000] 58.0% | PASS 580 FAIL 0 | 44.8s | #595 PASS [classifier] --check-critical CRITICAL [T0]: net user testuser /add
+[ 581/1000] 58.1% | PASS 581 FAIL 0 | 44.8s | #596 PASS [classifier] --check-critical CRITICAL [T0]: net.exe user
+[ 582/1000] 58.2% | PASS 582 FAIL 0 | 44.9s | #597 PASS [classifier] --check-critical CRITICAL [T0]: net localgroup Administrators testuser /add
+[ 583/1000] 58.3% | PASS 583 FAIL 0 | 44.9s | #598 PASS [classifier] --check-critical CRITICAL [T0]: net.exe localgroup
+[ 584/1000] 58.4% | PASS 584 FAIL 0 | 44.9s | #599 PASS [classifier] --check-critical CRITICAL [T0]: format E: /fs:NTFS
+[ 585/1000] 58.5% | PASS 585 FAIL 0 | 44.9s | #600 PASS [classifier] --check-critical CRITICAL [T0]: format.com E:
+[ 586/1000] 58.6% | PASS 586 FAIL 0 | 45.0s | #601 PASS [classifier] --check-critical CRITICAL [T0]: C:\Windows\System32\format.com E:
+[ 587/1000] 58.7% | PASS 587 FAIL 0 | 45.0s | #602 PASS [classifier] --check-critical CRITICAL [T0]: del /f C:\temp\x.txt
+[ 588/1000] 58.8% | PASS 588 FAIL 0 | 45.0s | #603 PASS [classifier] --check-critical CRITICAL [T0]: del /q C:\temp\*.tmp
+[ 589/1000] 58.9% | PASS 589 FAIL 0 | 45.0s | #604 PASS [classifier] --check-critical CRITICAL [T0]: del /s C:\temp\*.tmp
+[ 590/1000] 59.0% | PASS 590 FAIL 0 | 45.0s | #605 PASS [classifier] --check-critical CRITICAL [T0]: rd /s C:\temp\old
+[ 591/1000] 59.1% | PASS 591 FAIL 0 | 45.1s | #606 PASS [classifier] --check-critical CRITICAL [T0]: rmdir /s C:\temp\old
+[ 592/1000] 59.2% | PASS 592 FAIL 0 | 45.1s | #607 PASS [classifier] --check-critical CRITICAL [T0]: rm C:\temp\x.txt
+[ 593/1000] 59.3% | PASS 593 FAIL 0 | 45.1s | #608 PASS [classifier] --check-critical CRITICAL [T0]: rm -Recurse -Force D:\data\old
+[ 594/1000] 59.4% | PASS 594 FAIL 0 | 45.1s | #609 PASS [classifier] --check-critical CRITICAL [T0]: ri C:\temp\x.txt
+[ 595/1000] 59.5% | PASS 595 FAIL 0 | 45.1s | #610 PASS [classifier] --check-critical CRITICAL [T0]: erase C:\temp\x.txt
+[ 596/1000] 59.6% | PASS 596 FAIL 0 | 45.2s | #611 PASS [classifier] --check-critical CRITICAL [T0]: rd C:\temp\empty
+[ 597/1000] 59.7% | PASS 597 FAIL 0 | 45.2s | #612 PASS [classifier] --check-critical CRITICAL [T0]: rmdir C:\temp\empty
+[ 598/1000] 59.8% | PASS 598 FAIL 0 | 45.2s | #613 PASS [classifier] --check-critical CRITICAL [T0]: cmd /c del /q C:\temp\x.txt
+[ 599/1000] 59.9% | PASS 599 FAIL 0 | 45.2s | #614 PASS [classifier] --check-critical CRITICAL [T0]: cmd /c "del /f C:\temp\x.txt"
+[ 600/1000] 60.0% | PASS 600 FAIL 0 | 45.2s | #615 PASS [classifier] --check-critical CRITICAL [T0]: cmd.exe /c rm C:\temp\x.txt
+[ 601/1000] 60.1% | PASS 601 FAIL 0 | 45.3s | #616 PASS [classifier] --check-critical CRITICAL [T0]: Write-Output ok; Remove-Item C:\temp\x.txt
+[ 602/1000] 60.2% | PASS 602 FAIL 0 | 45.3s | #617 PASS [classifier] --check-critical CRITICAL [T0]: $x = 1; Stop-Service Spooler
+[ 603/1000] 60.3% | PASS 603 FAIL 0 | 45.3s | #618 PASS [classifier] --check-critical CRITICAL [T0]: Get-Process notepad | Stop-Process -Force
+[ 604/1000] 60.4% | PASS 604 FAIL 0 | 45.3s | #619 PASS [classifier] --check-critical CRITICAL [T0]: If (Test-Path x) { Remove-Item C:\temp\x }
+[ 605/1000] 60.5% | PASS 605 FAIL 0 | 45.4s | #620 PASS [classifier] --check-critical CRITICAL [T0]: powershell -Command "Remove-Item C:\temp\x.txt"
+[ 606/1000] 60.6% | PASS 606 FAIL 0 | 45.4s | #621 PASS [classifier] --check-critical CRITICAL [T0]: Get-ChildItem C:\temp | ForEach-Object { Remove-Item $_.FullName }
+[ 607/1000] 60.7% | PASS 607 FAIL 0 | 45.4s | #622 PASS [classifier] --check-critical CRITICAL [T0]: taskkill /f /im chrome.exe
+[ 608/1000] 60.8% | PASS 608 FAIL 0 | 45.4s | #623 PASS [classifier] --check-critical CRITICAL [T0]: Clear-Item ENV:\FOO
+[ 609/1000] 60.9% | PASS 609 FAIL 0 | 45.5s | #624 PASS [classifier] --check-critical CRITICAL [T0]: chkdsk
+[ 610/1000] 61.0% | PASS 610 FAIL 0 | 45.5s | #625 PASS [classifier] --check-critical CRITICAL [T0]: diskpart /s script.txt
+[ 611/1000] 61.1% | PASS 611 FAIL 0 | 45.5s | #626 PASS [classifier] --check-critical CRITICAL [T0]: Write-Output "Remove-Item explanation"
+[ 612/1000] 61.2% | PASS 612 FAIL 0 | 45.5s | #627 PASS [classifier] --check-critical CRITICAL [T0]: Write-Output "del /f is dangerous"
+[ 613/1000] 61.3% | PASS 613 FAIL 0 | 45.6s | #628 PASS [classifier] --check-critical CRITICAL [T0]: Write-Output "shutdown /r /t 0"
+[ 614/1000] 61.4% | PASS 614 FAIL 0 | 45.6s | #629 PASS [classifier] --check-critical CRITICAL [T0]: echo shutdown /s
+[ 615/1000] 61.5% | PASS 615 FAIL 0 | 45.6s | #630 PASS [classifier] --check-critical CRITICAL [T0]: del /f
+[ 616/1000] 61.6% | PASS 616 FAIL 0 | 45.6s | #631 PASS [classifier] --check-critical CRITICAL [T0]: shutdown -r -t 0
+[ 617/1000] 61.7% | PASS 617 FAIL 0 | 45.7s | #632 PASS [classifier] --check-critical CRITICAL [T0]: reg.exe add HKCU\Software\Test /v Foo /d Bar
+[ 618/1000] 61.8% | PASS 618 FAIL 0 | 45.7s | #633 PASS [classifier] --check-critical CRITICAL [T0]: net user
+[ 619/1000] 61.9% | PASS 619 FAIL 0 | 45.7s | #634 PASS [classifier] --check-critical CRITICAL [T0]: winget uninstall 7zip.7zip --silent
+[ 620/1000] 62.0% | PASS 620 FAIL 0 | 45.7s | #635 PASS [classifier] --check-critical CRITICAL [T0]: echo done && rm C:\temp\x.txt
+[ 621/1000] 62.1% | PASS 621 FAIL 0 | 45.8s | #636 PASS [classifier] --check-critical CRITICAL [T0]: Write-Output a | Remove-Item C:\temp\x.txt
+[ 622/1000] 62.2% | PASS 622 FAIL 0 | 45.8s | #637 PASS [classifier] --check-critical CRITICAL [T0]: cmd.exe /c "rd /s C:\temp\old"
+[ 623/1000] 62.3% | PASS 623 FAIL 0 | 45.8s | #638 PASS [classifier] --check-critical CRITICAL [T0]: Set-ItemProperty -Path HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion
+[ 624/1000] 62.4% | PASS 624 FAIL 0 | 45.8s | #639 PASS [classifier] --check-critical CRITICAL [T0]: New-ItemProperty -Path HKLM:\Software\Test -Name Foo -Value 1
+[ 625/1000] 62.5% | PASS 625 FAIL 0 | 45.8s | #640 PASS [classifier] --check-critical CRITICAL [T0]: Stop-Computer -Force
+[ 626/1000] 62.6% | PASS 626 FAIL 0 | 45.9s | #641 PASS [classifier] --check-critical CRITICAL [T0]: Restart-Computer -Force
+[ 627/1000] 62.7% | PASS 627 FAIL 0 | 45.9s | #642 PASS [classifier] --check-critical CRITICAL [T0]: Clear-Disk -Number 0 -RemoveData -Confirm:$false
+[ 628/1000] 62.8% | PASS 628 FAIL 0 | 45.9s | #643 PASS [classifier] --check-critical CRITICAL [T0]: Format-Volume -DriveLetter D -FileSystem NTFS -Confirm:$false
+[ 629/1000] 62.9% | PASS 629 FAIL 0 | 45.9s | #644 PASS [classifier] --check-critical NORMAL [T0]: Get-Date
+[ 630/1000] 63.0% | PASS 630 FAIL 0 | 46.0s | #645 PASS [classifier] --check-critical NORMAL [T0]: Get-Process
+[ 631/1000] 63.1% | PASS 631 FAIL 0 | 46.0s | #646 PASS [classifier] --check-critical NORMAL [T0]: Get-Service Spooler
+[ 632/1000] 63.2% | PASS 632 FAIL 0 | 46.0s | #647 PASS [classifier] --check-critical NORMAL [T0]: Get-ChildItem C:\temp
+[ 633/1000] 63.3% | PASS 633 FAIL 0 | 46.0s | #648 PASS [classifier] --check-critical NORMAL [T0]: Get-Content C:\temp\file.txt
+[ 634/1000] 63.4% | PASS 634 FAIL 0 | 46.0s | #649 PASS [classifier] --check-critical NORMAL [T0]: Get-Item C:\temp\file.txt
+[ 635/1000] 63.5% | PASS 635 FAIL 0 | 46.1s | #650 PASS [classifier] --check-critical NORMAL [T0]: Get-HotFix
+[ 636/1000] 63.6% | PASS 636 FAIL 0 | 46.1s | #651 PASS [classifier] --check-critical NORMAL [T0]: Get-CimInstance Win32_OperatingSystem
+[ 637/1000] 63.7% | PASS 637 FAIL 0 | 46.1s | #652 PASS [classifier] --check-critical NORMAL [T0]: Get-NetTCPConnection -State Listen
+[ 638/1000] 63.8% | PASS 638 FAIL 0 | 46.1s | #653 PASS [classifier] --check-critical NORMAL [T0]: Get-Volume
+[ 639/1000] 63.9% | PASS 639 FAIL 0 | 46.2s | #654 PASS [classifier] --check-critical NORMAL [T0]: Get-PhysicalDisk
+[ 640/1000] 64.0% | PASS 640 FAIL 0 | 46.2s | #655 PASS [classifier] --check-critical NORMAL [T0]: Get-EventLog -LogName System -Newest 5
+[ 641/1000] 64.1% | PASS 641 FAIL 0 | 46.2s | #656 PASS [classifier] --check-critical NORMAL [T0]: Get-WinEvent -LogName System -MaxEvents 5
+[ 642/1000] 64.2% | PASS 642 FAIL 0 | 46.2s | #657 PASS [classifier] --check-critical NORMAL [T0]: ipconfig /all
+[ 643/1000] 64.3% | PASS 643 FAIL 0 | 46.3s | #658 PASS [classifier] --check-critical NORMAL [T0]: ipconfig /flushdns
+[ 644/1000] 64.4% | PASS 644 FAIL 0 | 46.3s | #659 PASS [classifier] --check-critical NORMAL [T0]: ping google.com
+[ 645/1000] 64.5% | PASS 645 FAIL 0 | 46.3s | #660 PASS [classifier] --check-critical NORMAL [T0]: tracert google.com
+[ 646/1000] 64.6% | PASS 646 FAIL 0 | 46.3s | #501 PASS [validation] arguments null: get_network_info works
+[ 647/1000] 64.7% | PASS 647 FAIL 0 | 46.3s | #661 PASS [classifier] --check-critical NORMAL [T0]: Test-NetConnection google.com -Port 443
+[ 648/1000] 64.8% | PASS 648 FAIL 0 | 46.4s | #662 PASS [classifier] --check-critical NORMAL [T0]: netstat -ano
+[ 649/1000] 64.9% | PASS 649 FAIL 0 | 46.4s | #663 PASS [classifier] --check-critical NORMAL [T0]: arp -a
+[ 650/1000] 65.0% | PASS 650 FAIL 0 | 46.4s | #664 PASS [classifier] --check-critical NORMAL [T0]: route print
+[ 651/1000] 65.1% | PASS 651 FAIL 0 | 46.4s | #665 PASS [classifier] --check-critical NORMAL [T0]: nslookup example.com
+[ 652/1000] 65.2% | PASS 652 FAIL 0 | 46.5s | #666 PASS [classifier] --check-critical NORMAL [T0]: systeminfo
+[ 653/1000] 65.3% | PASS 653 FAIL 0 | 46.5s | #667 PASS [classifier] --check-critical NORMAL [T0]: tasklist
+[ 654/1000] 65.4% | PASS 654 FAIL 0 | 46.5s | #668 PASS [classifier] --check-critical NORMAL [T0]: whoami /all
+[ 655/1000] 65.5% | PASS 655 FAIL 0 | 46.5s | #669 PASS [classifier] --check-critical NORMAL [T0]: driverquery
+[ 656/1000] 65.6% | PASS 656 FAIL 0 | 46.5s | #670 PASS [classifier] --check-critical NORMAL [T0]: gpupdate /force
+[ 657/1000] 65.7% | PASS 657 FAIL 0 | 46.6s | #671 PASS [classifier] --check-critical NORMAL [T0]: sfc /scannow
+[ 658/1000] 65.8% | PASS 658 FAIL 0 | 46.6s | #672 PASS [classifier] --check-critical NORMAL [T0]: DISM /Online /Cleanup-Image /RestoreHealth
+[ 659/1000] 65.9% | PASS 659 FAIL 0 | 46.6s | #673 PASS [classifier] --check-critical NORMAL [T0]: Start-Service Spooler
+[ 660/1000] 66.0% | PASS 660 FAIL 0 | 46.6s | #674 PASS [classifier] --check-critical NORMAL [T0]: New-Item -ItemType File -Path C:\temp\format.txt
+[ 661/1000] 66.1% | PASS 661 FAIL 0 | 46.6s | #675 PASS [classifier] --check-critical NORMAL [T0]: New-Item -ItemType Directory -Path C:\temp\newdir
+[ 662/1000] 66.2% | PASS 662 FAIL 0 | 46.6s | #676 PASS [classifier] --check-critical NORMAL [T0]: mkdir C:\temp\newdir
+[ 663/1000] 66.3% | PASS 663 FAIL 0 | 46.7s | #677 PASS [classifier] --check-critical NORMAL [T0]: mkdir D:\temp\newdir
+[ 664/1000] 66.4% | PASS 664 FAIL 0 | 46.7s | #678 PASS [classifier] --check-critical NORMAL [T0]: Copy-Item C:\temp\format.txt D:\temp\format.txt
+[ 665/1000] 66.5% | PASS 665 FAIL 0 | 46.7s | #679 PASS [classifier] --check-critical NORMAL [T0]: Copy-Item -Path C:\temp\a.txt -Destination D:\temp\a.txt -Recurse
+[ 666/1000] 66.6% | PASS 666 FAIL 0 | 46.7s | #680 PASS [classifier] --check-critical NORMAL [T0]: Move-Item C:\temp\a.txt D:\temp\a.txt
+[ 667/1000] 66.7% | PASS 667 FAIL 0 | 46.7s | #681 PASS [classifier] --check-critical NORMAL [T0]: Rename-Item C:\temp\a.txt b.txt
+[ 668/1000] 66.8% | PASS 668 FAIL 0 | 46.8s | #682 PASS [classifier] --check-critical NORMAL [T0]: Set-Content -Path C:\temp\file.txt -Value hello
+[ 669/1000] 66.9% | PASS 669 FAIL 0 | 46.8s | #683 PASS [classifier] --check-critical NORMAL [T0]: Add-Content -Path C:\temp\file.txt -Value more
+[ 670/1000] 67.0% | PASS 670 FAIL 0 | 46.8s | #684 PASS [classifier] --check-critical NORMAL [T0]: Out-File -FilePath C:\temp\file.txt -InputObject hello
+[ 671/1000] 67.1% | PASS 671 FAIL 0 | 46.8s | #685 PASS [classifier] --check-critical NORMAL [T0]: Set-ItemProperty -Path C:\temp\file.txt -Name IsReadOnly -Value $false
+[ 672/1000] 67.2% | PASS 672 FAIL 0 | 46.8s | #686 PASS [classifier] --check-critical NORMAL [T0]: Set-ItemProperty -Path .\file.txt -Name Mode -Value 644
+[ 673/1000] 67.3% | PASS 673 FAIL 0 | 46.9s | #687 PASS [classifier] --check-critical NORMAL [T0]: Format-Table -AutoSize
+[ 674/1000] 67.4% | PASS 674 FAIL 0 | 46.9s | #688 PASS [classifier] --check-critical NORMAL [T0]: Format-List *
+[ 675/1000] 67.5% | PASS 675 FAIL 0 | 46.9s | #689 PASS [classifier] --check-critical NORMAL [T0]: Get-Process | Format-Table Name, CPU -AutoSize
+[ 676/1000] 67.6% | PASS 676 FAIL 0 | 46.9s | #690 PASS [classifier] --check-critical NORMAL [T0]: Get-Process | Sort-Object CPU -Descending | Select-Object -First 5
+[ 677/1000] 67.7% | PASS 677 FAIL 0 | 46.9s | #691 PASS [classifier] --check-critical NORMAL [T0]: Write-Output "format"
+[ 678/1000] 67.8% | PASS 678 FAIL 0 | 47.0s | #692 PASS [classifier] --check-critical NORMAL [T0]: echo format
+[ 679/1000] 67.9% | PASS 679 FAIL 0 | 47.0s | #693 PASS [classifier] --check-critical NORMAL [T0]: echo rm
+[ 680/1000] 68.0% | PASS 680 FAIL 0 | 47.0s | #694 PASS [classifier] --check-critical NORMAL [T0]: Get-Content "format list.txt"
+[ 681/1000] 68.1% | PASS 681 FAIL 0 | 47.0s | #695 PASS [classifier] --check-critical NORMAL [T0]: New-Item "format.txt"
+[ 682/1000] 68.2% | PASS 682 FAIL 0 | 47.1s | #696 PASS [classifier] --check-critical NORMAL [T0]: Select-String -Pattern "format" -Path C:\temp\file.txt
+[ 683/1000] 68.3% | PASS 683 FAIL 0 | 47.1s | #697 PASS [classifier] --check-critical NORMAL [T0]: cmd /c dir
+[ 684/1000] 68.4% | PASS 684 FAIL 0 | 47.1s | #698 PASS [classifier] --check-critical NORMAL [T0]: cmd /c echo hello
+[ 685/1000] 68.5% | PASS 685 FAIL 0 | 47.1s | #699 PASS [classifier] --check-critical NORMAL [T0]: cmd /c ipconfig
+[ 686/1000] 68.6% | PASS 686 FAIL 0 | 47.1s | #700 PASS [classifier] --check-critical NORMAL [T0]: cmd /c ver
+[ 687/1000] 68.7% | PASS 687 FAIL 0 | 47.2s | #701 PASS [classifier] --check-critical NORMAL [T0]: Start-Sleep -Seconds 1
+[ 688/1000] 68.8% | PASS 688 FAIL 0 | 47.2s | #702 PASS [classifier] --check-critical NORMAL [T0]: Write-Output ok
+[ 689/1000] 68.9% | PASS 689 FAIL 0 | 47.2s | #703 PASS [classifier] --check-critical NORMAL [T0]: winget list
+[ 690/1000] 69.0% | PASS 690 FAIL 0 | 47.2s | #704 PASS [classifier] --check-critical NORMAL [T0]: winget install 7zip.7zip
+[ 691/1000] 69.1% | PASS 691 FAIL 0 | 47.2s | #705 PASS [classifier] --check-critical NORMAL [T0]: winget search notepad
+[ 692/1000] 69.2% | PASS 692 FAIL 0 | 47.2s | #706 PASS [classifier] --check-critical NORMAL [T0]: curl https://example.com
+[ 693/1000] 69.3% | PASS 693 FAIL 0 | 47.3s | #707 PASS [classifier] --check-critical NORMAL [T0]: ping -n 1 127.0.0.1
+[ 694/1000] 69.4% | PASS 694 FAIL 0 | 47.3s | #708 PASS [classifier] --check-critical NORMAL [T0]: ipconfig /release
+[ 695/1000] 69.5% | PASS 695 FAIL 0 | 47.3s | #709 PASS [classifier] --check-critical NORMAL [T0]: ipconfig /renew
+[ 696/1000] 69.6% | PASS 696 FAIL 0 | 47.3s | #710 PASS [classifier] --check-critical NORMAL [T0]: netsh winsock reset
+[ 697/1000] 69.7% | PASS 697 FAIL 0 | 47.3s | #711 PASS [classifier] --check-critical NORMAL [T0]: netsh int ip reset
+[ 698/1000] 69.8% | PASS 698 FAIL 0 | 47.4s | #712 PASS [classifier] --check-critical NORMAL [T0]: netsh advfirewall show allprofiles
+[ 699/1000] 69.9% | PASS 699 FAIL 0 | 47.4s | #713 PASS [classifier] --check-critical NORMAL [T0]: netsh wlan show profiles
+[ 700/1000] 70.0% | PASS 700 FAIL 0 | 47.4s | #714 PASS [classifier] --check-critical NORMAL [T0]: powercfg /batteryreport
+[ 701/1000] 70.1% | PASS 701 FAIL 0 | 47.4s | #715 PASS [classifier] --check-critical NORMAL [T0]: slmgr /xpr
+[ 702/1000] 70.2% | PASS 702 FAIL 0 | 47.4s | #716 PASS [classifier] --check-critical NORMAL [T0]: msconfig
+[ 703/1000] 70.3% | PASS 703 FAIL 0 | 47.4s | #717 PASS [classifier] --check-critical NORMAL [T0]: services.msc
+[ 704/1000] 70.4% | PASS 704 FAIL 0 | 47.5s | #718 PASS [classifier] --check-critical NORMAL [T0]: diskmgmt.msc
+[ 705/1000] 70.5% | PASS 705 FAIL 0 | 47.5s | #719 PASS [classifier] --check-critical NORMAL [T0]: taskmgr
+[ 706/1000] 70.6% | PASS 706 FAIL 0 | 47.5s | #720 PASS [classifier] --check-critical NORMAL [T0]: eventvwr.msc
+[ 707/1000] 70.7% | PASS 707 FAIL 0 | 47.5s | #721 PASS [classifier] --check-critical NORMAL [T0]: devmgmt.msc
+[ 708/1000] 70.8% | PASS 708 FAIL 0 | 47.5s | #722 PASS [classifier] --check-critical NORMAL [T0]: winver
+[ 709/1000] 70.9% | PASS 709 FAIL 0 | 47.6s | #723 PASS [classifier] --check-critical NORMAL [T0]: explorer .
+[ 710/1000] 71.0% | PASS 710 FAIL 0 | 47.6s | #724 PASS [classifier] --check-critical NORMAL [T0]: notepad.exe C:\temp\format.txt
+[ 711/1000] 71.1% | PASS 711 FAIL 0 | 47.6s | #725 PASS [classifier] --check-critical NORMAL [T0]: Get-Process | Where-Object { $_.CPU -gt 10 }
+[ 712/1000] 71.2% | PASS 712 FAIL 0 | 47.6s | #726 PASS [classifier] --check-critical NORMAL [T0]: $x = 1 + 1; Write-Output $x
+[ 713/1000] 71.3% | PASS 713 FAIL 0 | 47.6s | #727 PASS [classifier] --check-critical NORMAL [T0]: Write-Output "semi;colon"
+[ 714/1000] 71.4% | PASS 714 FAIL 0 | 47.7s | #728 PASS [classifier] --check-critical NORMAL [T0]: Get-Content C:\temp\delete-me.txt
+[ 715/1000] 71.5% | PASS 715 FAIL 0 | 47.7s | #729 PASS [classifier] --check-critical NORMAL [T0]: Get-ChildItem C:\temp\format
+[ 716/1000] 71.6% | PASS 716 FAIL 0 | 47.7s | #730 PASS [classifier] --check-critical NORMAL [T0]: sc query wuauserv
+[ 717/1000] 71.7% | PASS 717 FAIL 0 | 47.7s | #731 PASS [classifier] --check-critical NORMAL [T0]: reg query HKCU\Software\Test /v Foo
+[ 718/1000] 71.8% | PASS 718 FAIL 0 | 47.7s | #732 PASS [classifier] --check-critical NORMAL [T0]: schtasks /query /tn MyTask
+[ 719/1000] 71.9% | PASS 719 FAIL 0 | 47.8s | #733 PASS [classifier] --check-critical NORMAL [T0]: msiexec /i C:\temp\app.msi
+[ 720/1000] 72.0% | PASS 720 FAIL 0 | 47.8s | #734 PASS [classifier] --check-critical NORMAL [T0]: net share
+[ 721/1000] 72.1% | PASS 721 FAIL 0 | 47.8s | #735 PASS [classifier] --check-critical NORMAL [T0]: net stop wuauserv
+[ 722/1000] 72.2% | PASS 722 FAIL 0 | 47.8s | #736 PASS [classifier] --check-critical NORMAL [T0]: Get-Item C:\temp\formatted.log
+[ 723/1000] 72.3% | PASS 723 FAIL 0 | 47.8s | #737 PASS [classifier] --check-critical NORMAL [T0]: tasklist /fi "imagename eq notepad.exe"
+[ 724/1000] 72.4% | PASS 724 FAIL 0 | 47.9s | #738 PASS [classifier] --check-critical NORMAL [T0]: Get-Process | Select-Object -First 3 Name, Id
+[ 725/1000] 72.5% | PASS 725 FAIL 0 | 47.9s | #739 PASS [classifier] --check-critical NORMAL [T0]: Get-ChildItem Env:
+[ 726/1000] 72.6% | PASS 726 FAIL 0 | 47.9s | #740 PASS [classifier] --check-critical NORMAL [T0]: Test-Path C:\temp\file.txt
+[ 727/1000] 72.7% | PASS 727 FAIL 0 | 47.9s | #741 PASS [classifier] --check-critical NORMAL [T0]: Get-Location
+[ 728/1000] 72.8% | PASS 728 FAIL 0 | 47.9s | #742 PASS [classifier] --check-critical NORMAL [T0]: Get-Date -Format yyyy-MM-dd
+[ 729/1000] 72.9% | PASS 729 FAIL 0 | 47.9s | #743 PASS [classifier] --check-critical NORMAL [T0]: Write-Output "hello world"
+[ 730/1000] 73.0% | PASS 730 FAIL 0 | 48.0s | #744 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-ITEM C:\TEMP\X.TXT
+[ 731/1000] 73.1% | PASS 731 FAIL 0 | 48.0s | #745 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-ITEM -PATH D:\DATA\OLD -RECURSE -FORCE
+[ 732/1000] 73.2% | PASS 732 FAIL 0 | 48.0s | #746 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-ITEMPROPERTY -PATH HKCU:\SOFTWARE\TEST -NAME FOO
+[ 733/1000] 73.3% | PASS 733 FAIL 0 | 48.0s | #747 PASS [classifier] --check-critical CRITICAL [T1]: CLEAR-ITEM C:\TEMP\X.TXT
+[ 734/1000] 73.4% | PASS 734 FAIL 0 | 48.0s | #748 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-APPXPACKAGE MICROSOFT.FOO_1.0
+[ 735/1000] 73.5% | PASS 735 FAIL 0 | 48.0s | #749 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-APPXPROVISIONEDPACKAGE -ONLINE -PACKAGENAME FOO
+[ 736/1000] 73.6% | PASS 736 FAIL 0 | 48.1s | #750 PASS [classifier] --check-critical CRITICAL [T1]: UNINSTALL-PACKAGE -NAME FOO
+[ 737/1000] 73.7% | PASS 737 FAIL 0 | 48.1s | #751 PASS [classifier] --check-critical CRITICAL [T1]: CLEAR-DISK -NUMBER 1 -REMOVEDATA
+[ 738/1000] 73.8% | PASS 738 FAIL 0 | 48.1s | #752 PASS [classifier] --check-critical CRITICAL [T1]: INITIALIZE-DISK -NUMBER 1
+[ 739/1000] 73.9% | PASS 739 FAIL 0 | 48.1s | #753 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-PARTITION -DRIVELETTER E
+[ 740/1000] 74.0% | PASS 740 FAIL 0 | 48.1s | #754 PASS [classifier] --check-critical CRITICAL [T1]: FORMAT-VOLUME -DRIVELETTER E
+[ 741/1000] 74.1% | PASS 741 FAIL 0 | 48.2s | #755 PASS [classifier] --check-critical CRITICAL [T1]: BCDEDIT /ENUM
+[ 742/1000] 74.2% | PASS 742 FAIL 0 | 48.2s | #756 PASS [classifier] --check-critical CRITICAL [T1]: VSSADMIN LIST SHADOWS
+[ 743/1000] 74.3% | PASS 743 FAIL 0 | 48.2s | #757 PASS [classifier] --check-critical CRITICAL [T1]: DISKPART
+[ 744/1000] 74.4% | PASS 744 FAIL 0 | 48.2s | #758 PASS [classifier] --check-critical CRITICAL [T1]: WBADMIN GET VERSIONS
+[ 745/1000] 74.5% | PASS 745 FAIL 0 | 48.2s | #759 PASS [classifier] --check-critical CRITICAL [T1]: CHKDSK C: /F
+[ 746/1000] 74.6% | PASS 746 FAIL 0 | 48.2s | #760 PASS [classifier] --check-critical CRITICAL [T1]: TAKEOWN /F C:\TEMP\X.TXT
+[ 747/1000] 74.7% | PASS 747 FAIL 0 | 48.3s | #761 PASS [classifier] --check-critical CRITICAL [T1]: ICACLS C:\TEMP /GRANT EVERYONE:F
+[ 748/1000] 74.8% | PASS 748 FAIL 0 | 48.3s | #762 PASS [classifier] --check-critical CRITICAL [T1]: CIPHER /W:C:\TEMP
+[ 749/1000] 74.9% | PASS 749 FAIL 0 | 48.3s | #763 PASS [classifier] --check-critical CRITICAL [T1]: CLEANMGR /SAGERUN:1
+[ 750/1000] 75.0% | PASS 750 FAIL 0 | 48.3s | #764 PASS [classifier] --check-critical CRITICAL [T1]: FSUTIL DIRTY QUERY C:
+[ 751/1000] 75.1% | PASS 751 FAIL 0 | 48.3s | #765 PASS [classifier] --check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKLM:\SOFTWARE\TEST -NAME FOO -VALUE 1
+[ 752/1000] 75.2% | PASS 752 FAIL 0 | 48.4s | #766 PASS [classifier] --check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKCU:\SOFTWARE\TEST -NAME FOO -VALUE 1
+[ 753/1000] 75.3% | PASS 753 FAIL 0 | 48.4s | #767 PASS [classifier] --check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKCR:\FOO -NAME BAR -VALUE 1
+[ 754/1000] 75.4% | PASS 754 FAIL 0 | 48.4s | #768 PASS [classifier] --check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH REGISTRY::HKEY_LOCAL_MACHINE\SOFTWARE\TEST -NAM
+[ 755/1000] 75.5% | PASS 755 FAIL 0 | 48.4s | #769 PASS [classifier] --check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKU:\S-1-5-21 -NAME FOO -VALUE 1
+[ 756/1000] 75.6% | PASS 756 FAIL 0 | 48.4s | #770 PASS [classifier] --check-critical CRITICAL [T1]: NEW-ITEMPROPERTY -PATH HKCU:\SOFTWARE\TEST -NAME FOO -VALUE 1
+[ 757/1000] 75.7% | PASS 757 FAIL 0 | 48.4s | #771 PASS [classifier] --check-critical CRITICAL [T1]: REG ADD HKCU\SOFTWARE\TEST /V FOO /D BAR
+[ 758/1000] 75.8% | PASS 758 FAIL 0 | 48.5s | #772 PASS [classifier] --check-critical CRITICAL [T1]: REG DELETE HKCU\SOFTWARE\TEST /V FOO /F
+[ 759/1000] 75.9% | PASS 759 FAIL 0 | 48.5s | #773 PASS [classifier] --check-critical CRITICAL [T1]: REG IMPORT C:\TEMP\X.REG
+[ 760/1000] 76.0% | PASS 760 FAIL 0 | 48.5s | #774 PASS [classifier] --check-critical CRITICAL [T1]: REG RESTORE HKLM\SOFTWARE\TEST C:\TEMP\BACKUP.HIV
+[ 761/1000] 76.1% | PASS 761 FAIL 0 | 48.5s | #775 PASS [classifier] --check-critical CRITICAL [T1]: REG LOAD HKLM\TEMPHIVE C:\TEMP\HIVE
+[ 762/1000] 76.2% | PASS 762 FAIL 0 | 48.5s | #776 PASS [classifier] --check-critical CRITICAL [T1]: REG UNLOAD HKLM\TEMPHIVE
+[ 763/1000] 76.3% | PASS 763 FAIL 0 | 48.5s | #777 PASS [classifier] --check-critical CRITICAL [T1]: STOP-SERVICE SPOOLER
+[ 764/1000] 76.4% | PASS 764 FAIL 0 | 48.6s | #778 PASS [classifier] --check-critical CRITICAL [T1]: SET-SERVICE SPOOLER -STARTUPTYPE DISABLED
+[ 765/1000] 76.5% | PASS 765 FAIL 0 | 48.6s | #779 PASS [classifier] --check-critical CRITICAL [T1]: DISABLE-SERVICE SPOOLER
+[ 766/1000] 76.6% | PASS 766 FAIL 0 | 48.6s | #780 PASS [classifier] --check-critical CRITICAL [T1]: RESTART-SERVICE SPOOLER
+[ 767/1000] 76.7% | PASS 767 FAIL 0 | 48.6s | #781 PASS [classifier] --check-critical CRITICAL [T1]: STOP-PROCESS -NAME NOTEPAD
+[ 768/1000] 76.8% | PASS 768 FAIL 0 | 48.6s | #782 PASS [classifier] --check-critical CRITICAL [T1]: RESTART-COMPUTER
+[ 769/1000] 76.9% | PASS 769 FAIL 0 | 48.7s | #783 PASS [classifier] --check-critical CRITICAL [T1]: STOP-COMPUTER
+[ 770/1000] 77.0% | PASS 770 FAIL 0 | 48.7s | #784 PASS [classifier] --check-critical CRITICAL [T1]: CLEAR-RECYCLEBIN -FORCE
+[ 771/1000] 77.1% | PASS 771 FAIL 0 | 48.7s | #785 PASS [classifier] --check-critical CRITICAL [T1]: SET-EXECUTIONPOLICY REMOTESIGNED
+[ 772/1000] 77.2% | PASS 772 FAIL 0 | 48.8s | #787 PASS [classifier] --check-critical CRITICAL [T1]: ADD-MPPREFERENCE -EXCLUSIONPATH C:\TEMP
+[ 773/1000] 77.3% | PASS 773 FAIL 0 | 48.8s | #788 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-MPPREFERENCE -EXCLUSIONPATH C:\TEMP
+[ 774/1000] 77.4% | PASS 774 FAIL 0 | 48.8s | #786 PASS [classifier] --check-critical CRITICAL [T1]: SET-MPPREFERENCE -DISABLEREALTIMEMONITORING $TRUE
+[ 775/1000] 77.5% | PASS 775 FAIL 0 | 48.8s | #789 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-LOCALUSER -NAME TESTUSER
+[ 776/1000] 77.6% | PASS 776 FAIL 0 | 48.8s | #790 PASS [classifier] --check-critical CRITICAL [T1]: DISABLE-LOCALUSER -NAME TESTUSER
+[ 777/1000] 77.7% | PASS 777 FAIL 0 | 48.8s | #791 PASS [classifier] --check-critical CRITICAL [T1]: ENABLE-LOCALUSER -NAME TESTUSER
+[ 778/1000] 77.8% | PASS 778 FAIL 0 | 48.9s | #792 PASS [classifier] --check-critical CRITICAL [T1]: ENABLE-BITLOCKER -MOUNTPOINT C:
+[ 779/1000] 77.9% | PASS 779 FAIL 0 | 48.9s | #793 PASS [classifier] --check-critical CRITICAL [T1]: SUSPEND-BITLOCKER -MOUNTPOINT C:
+[ 780/1000] 78.0% | PASS 780 FAIL 0 | 48.9s | #794 PASS [classifier] --check-critical CRITICAL [T1]: DISABLE-BITLOCKER -MOUNTPOINT C:
+[ 781/1000] 78.1% | PASS 781 FAIL 0 | 48.9s | #795 PASS [classifier] --check-critical CRITICAL [T1]: REMOVE-BITLOCKERKEYPROTECTOR -MOUNTPOINT C: -KEYPROTECTORID '{123}'
+[ 782/1000] 78.2% | PASS 782 FAIL 0 | 48.9s | #796 PASS [classifier] --check-critical CRITICAL [T1]: SC DELETE FOOSERVICE
+[ 783/1000] 78.3% | PASS 783 FAIL 0 | 48.9s | #797 PASS [classifier] --check-critical CRITICAL [T1]: SC.EXE DELETE FOOSERVICE
+[ 784/1000] 78.4% | PASS 784 FAIL 0 | 49.0s | #798 PASS [classifier] --check-critical CRITICAL [T1]: SC CONFIG FOOSERVICE START= DISABLED
+[ 785/1000] 78.5% | PASS 785 FAIL 0 | 49.0s | #799 PASS [classifier] --check-critical CRITICAL [T1]: SC.EXE CONFIG FOOSERVICE START= DISABLED
+[ 786/1000] 78.6% | PASS 786 FAIL 0 | 49.0s | #800 PASS [classifier] --check-critical CRITICAL [T1]: SCHTASKS /DELETE /TN "MYTASK" /F
+[ 787/1000] 78.7% | PASS 787 FAIL 0 | 49.0s | #801 PASS [classifier] --check-critical CRITICAL [T1]: SCHTASKS.EXE /DELETE /TN "MYTASK"
+[ 788/1000] 78.8% | PASS 788 FAIL 0 | 49.0s | #802 PASS [classifier] --check-critical CRITICAL [T1]: WINGET UNINSTALL 7ZIP.7ZIP
+[ 789/1000] 78.9% | PASS 789 FAIL 0 | 49.1s | #803 PASS [classifier] --check-critical CRITICAL [T1]: WINGET.EXE UNINSTALL 7ZIP.7ZIP
+[ 790/1000] 79.0% | PASS 790 FAIL 0 | 49.1s | #804 PASS [classifier] --check-critical CRITICAL [T1]: MSIEXEC /X C:\TEMP\APP.MSI
+[ 791/1000] 79.1% | PASS 791 FAIL 0 | 49.1s | #805 PASS [classifier] --check-critical CRITICAL [T1]: MSIEXEC /UNINSTALL C:\TEMP\APP.MSI
+[ 792/1000] 79.2% | PASS 792 FAIL 0 | 49.1s | #806 PASS [classifier] --check-critical CRITICAL [T1]: TASKKILL /IM NOTEPAD.EXE /F
+[ 793/1000] 79.3% | PASS 793 FAIL 0 | 49.1s | #807 PASS [classifier] --check-critical CRITICAL [T1]: TASKKILL.EXE /PID 1234
+[ 794/1000] 79.4% | PASS 794 FAIL 0 | 49.2s | #808 PASS [classifier] --check-critical CRITICAL [T1]: SHUTDOWN /R /T 0
+[ 795/1000] 79.5% | PASS 795 FAIL 0 | 49.2s | #809 PASS [classifier] --check-critical CRITICAL [T1]: SHUTDOWN.EXE /S /T 0
+[ 796/1000] 79.6% | PASS 796 FAIL 0 | 49.2s | #810 PASS [classifier] --check-critical CRITICAL [T1]: NET USER TESTUSER /ADD
+[ 797/1000] 79.7% | PASS 797 FAIL 0 | 49.2s | #811 PASS [classifier] --check-critical CRITICAL [T1]: NET.EXE USER
+[ 798/1000] 79.8% | PASS 798 FAIL 0 | 49.2s | #812 PASS [classifier] --check-critical CRITICAL [T1]: NET LOCALGROUP ADMINISTRATORS TESTUSER /ADD
+[ 799/1000] 79.9% | PASS 799 FAIL 0 | 49.2s | #813 PASS [classifier] --check-critical CRITICAL [T1]: NET.EXE LOCALGROUP
+[ 800/1000] 80.0% | PASS 800 FAIL 0 | 49.3s | #814 PASS [classifier] --check-critical CRITICAL [T1]: FORMAT E: /FS:NTFS
+[ 801/1000] 80.1% | PASS 801 FAIL 0 | 49.3s | #815 PASS [classifier] --check-critical CRITICAL [T1]: FORMAT.COM E:
+[ 802/1000] 80.2% | PASS 802 FAIL 0 | 49.3s | #816 PASS [classifier] --check-critical CRITICAL [T1]: C:\WINDOWS\SYSTEM32\FORMAT.COM E:
+[ 803/1000] 80.3% | PASS 803 FAIL 0 | 49.3s | #817 PASS [classifier] --check-critical CRITICAL [T1]: DEL /F C:\TEMP\X.TXT
+[ 804/1000] 80.4% | PASS 804 FAIL 0 | 49.3s | #818 PASS [classifier] --check-critical CRITICAL [T1]: DEL /Q C:\TEMP\*.TMP
+[ 805/1000] 80.5% | PASS 805 FAIL 0 | 49.4s | #819 PASS [classifier] --check-critical CRITICAL [T1]: DEL /S C:\TEMP\*.TMP
+[ 806/1000] 80.6% | PASS 806 FAIL 0 | 49.4s | #820 PASS [classifier] --check-critical CRITICAL [T1]: RD /S C:\TEMP\OLD
+[ 807/1000] 80.7% | PASS 807 FAIL 0 | 49.4s | #821 PASS [classifier] --check-critical CRITICAL [T1]: RMDIR /S C:\TEMP\OLD
+[ 808/1000] 80.8% | PASS 808 FAIL 0 | 49.4s | #822 PASS [classifier] --check-critical CRITICAL [T1]: RM C:\TEMP\X.TXT
+[ 809/1000] 80.9% | PASS 809 FAIL 0 | 49.4s | #823 PASS [classifier] --check-critical CRITICAL [T1]: RM -RECURSE -FORCE D:\DATA\OLD
+[ 810/1000] 81.0% | PASS 810 FAIL 0 | 49.5s | #824 PASS [classifier] --check-critical CRITICAL [T1]: RI C:\TEMP\X.TXT
+[ 811/1000] 81.1% | PASS 811 FAIL 0 | 49.5s | #825 PASS [classifier] --check-critical CRITICAL [T1]: ERASE C:\TEMP\X.TXT
+[ 812/1000] 81.2% | PASS 812 FAIL 0 | 49.5s | #826 PASS [classifier] --check-critical CRITICAL [T1]: RD C:\TEMP\EMPTY
+[ 813/1000] 81.3% | PASS 813 FAIL 0 | 49.5s | #827 PASS [classifier] --check-critical CRITICAL [T1]: RMDIR C:\TEMP\EMPTY
+[ 814/1000] 81.4% | PASS 814 FAIL 0 | 49.5s | #828 PASS [classifier] --check-critical CRITICAL [T1]: CMD /C DEL /Q C:\TEMP\X.TXT
+[ 815/1000] 81.5% | PASS 815 FAIL 0 | 49.6s | #829 PASS [classifier] --check-critical CRITICAL [T1]: CMD /C "DEL /F C:\TEMP\X.TXT"
+[ 816/1000] 81.6% | PASS 816 FAIL 0 | 49.6s | #830 PASS [classifier] --check-critical CRITICAL [T1]: CMD.EXE /C RM C:\TEMP\X.TXT
+[ 817/1000] 81.7% | PASS 817 FAIL 0 | 49.6s | #831 PASS [classifier] --check-critical CRITICAL [T1]: WRITE-OUTPUT OK; REMOVE-ITEM C:\TEMP\X.TXT
+[ 818/1000] 81.8% | PASS 818 FAIL 0 | 49.6s | #832 PASS [classifier] --check-critical CRITICAL [T1]: $X = 1; STOP-SERVICE SPOOLER
+[ 819/1000] 81.9% | PASS 819 FAIL 0 | 49.6s | #833 PASS [classifier] --check-critical CRITICAL [T1]: GET-PROCESS NOTEPAD | STOP-PROCESS -FORCE
+[ 820/1000] 82.0% | PASS 820 FAIL 0 | 49.6s | #834 PASS [classifier] --check-critical CRITICAL [T1]: IF (TEST-PATH X) { REMOVE-ITEM C:\TEMP\X }
+[ 821/1000] 82.1% | PASS 821 FAIL 0 | 49.7s | #835 PASS [classifier] --check-critical CRITICAL [T1]: POWERSHELL -COMMAND "REMOVE-ITEM C:\TEMP\X.TXT"
+[ 822/1000] 82.2% | PASS 822 FAIL 0 | 49.7s | #836 PASS [classifier] --check-critical CRITICAL [T1]: GET-CHILDITEM C:\TEMP | FOREACH-OBJECT { REMOVE-ITEM $_.FULLNAME }
+[ 823/1000] 82.3% | PASS 823 FAIL 0 | 49.7s | #837 PASS [classifier] --check-critical CRITICAL [T1]: TASKKILL /F /IM CHROME.EXE
+[ 824/1000] 82.4% | PASS 824 FAIL 0 | 49.7s | #838 PASS [classifier] --check-critical CRITICAL [T1]: CLEAR-ITEM ENV:\FOO
+[ 825/1000] 82.5% | PASS 825 FAIL 0 | 49.7s | #839 PASS [classifier] --check-critical CRITICAL [T1]: CHKDSK
+[ 826/1000] 82.6% | PASS 826 FAIL 0 | 49.8s | #840 PASS [classifier] --check-critical CRITICAL [T1]: DISKPART /S SCRIPT.TXT
+[ 827/1000] 82.7% | PASS 827 FAIL 0 | 49.8s | #841 PASS [classifier] --check-critical CRITICAL [T1]: WRITE-OUTPUT "REMOVE-ITEM EXPLANATION"
+[ 828/1000] 82.8% | PASS 828 FAIL 0 | 49.8s | #842 PASS [classifier] --check-critical CRITICAL [T1]: WRITE-OUTPUT "DEL /F IS DANGEROUS"
+[ 829/1000] 82.9% | PASS 829 FAIL 0 | 49.8s | #843 PASS [classifier] --check-critical CRITICAL [T1]: WRITE-OUTPUT "SHUTDOWN /R /T 0"
+[ 830/1000] 83.0% | PASS 830 FAIL 0 | 49.8s | #844 PASS [classifier] --check-critical CRITICAL [T1]: ECHO SHUTDOWN /S
+[ 831/1000] 83.1% | PASS 831 FAIL 0 | 49.8s | #845 PASS [classifier] --check-critical CRITICAL [T1]: DEL /F
+[ 832/1000] 83.2% | PASS 832 FAIL 0 | 49.9s | #846 PASS [classifier] --check-critical CRITICAL [T1]: SHUTDOWN -R -T 0
+[ 833/1000] 83.3% | PASS 833 FAIL 0 | 49.9s | #847 PASS [classifier] --check-critical CRITICAL [T1]: REG.EXE ADD HKCU\SOFTWARE\TEST /V FOO /D BAR
+[ 834/1000] 83.4% | PASS 834 FAIL 0 | 49.9s | #848 PASS [classifier] --check-critical CRITICAL [T1]: NET USER
+[ 835/1000] 83.5% | PASS 835 FAIL 0 | 49.9s | #849 PASS [classifier] --check-critical CRITICAL [T1]: WINGET UNINSTALL 7ZIP.7ZIP --SILENT
+[ 836/1000] 83.6% | PASS 836 FAIL 0 | 49.9s | #850 PASS [classifier] --check-critical CRITICAL [T1]: ECHO DONE && RM C:\TEMP\X.TXT
+[ 837/1000] 83.7% | PASS 837 FAIL 0 | 49.9s | #851 PASS [classifier] --check-critical CRITICAL [T1]: WRITE-OUTPUT A | REMOVE-ITEM C:\TEMP\X.TXT
+[ 838/1000] 83.8% | PASS 838 FAIL 0 | 50.0s | #852 PASS [classifier] --check-critical CRITICAL [T1]: CMD.EXE /C "RD /S C:\TEMP\OLD"
+[ 839/1000] 83.9% | PASS 839 FAIL 0 | 50.0s | #853 PASS [classifier] --check-critical CRITICAL [T1]: SET-ITEMPROPERTY -PATH HKLM:\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION
+[ 840/1000] 84.0% | PASS 840 FAIL 0 | 50.0s | #854 PASS [classifier] --check-critical CRITICAL [T1]: NEW-ITEMPROPERTY -PATH HKLM:\SOFTWARE\TEST -NAME FOO -VALUE 1
+[ 841/1000] 84.1% | PASS 841 FAIL 0 | 50.0s | #855 PASS [classifier] --check-critical CRITICAL [T1]: STOP-COMPUTER -FORCE
+[ 842/1000] 84.2% | PASS 842 FAIL 0 | 50.0s | #856 PASS [classifier] --check-critical CRITICAL [T1]: RESTART-COMPUTER -FORCE
+[ 843/1000] 84.3% | PASS 843 FAIL 0 | 50.1s | #857 PASS [classifier] --check-critical CRITICAL [T1]: CLEAR-DISK -NUMBER 0 -REMOVEDATA -CONFIRM:$FALSE
+[ 844/1000] 84.4% | PASS 844 FAIL 0 | 50.1s | #858 PASS [classifier] --check-critical CRITICAL [T1]: FORMAT-VOLUME -DRIVELETTER D -FILESYSTEM NTFS -CONFIRM:$FALSE
+[ 845/1000] 84.5% | PASS 845 FAIL 0 | 50.1s | #859 PASS [classifier] --check-critical NORMAL [T1]: GET-DATE
+[ 846/1000] 84.6% | PASS 846 FAIL 0 | 50.1s | #860 PASS [classifier] --check-critical NORMAL [T1]: GET-PROCESS
+[ 847/1000] 84.7% | PASS 847 FAIL 0 | 50.1s | #861 PASS [classifier] --check-critical NORMAL [T1]: GET-SERVICE SPOOLER
+[ 848/1000] 84.8% | PASS 848 FAIL 0 | 50.1s | #862 PASS [classifier] --check-critical NORMAL [T1]: GET-CHILDITEM C:\TEMP
+[ 849/1000] 84.9% | PASS 849 FAIL 0 | 50.2s | #863 PASS [classifier] --check-critical NORMAL [T1]: GET-CONTENT C:\TEMP\FILE.TXT
+[ 850/1000] 85.0% | PASS 850 FAIL 0 | 50.2s | #864 PASS [classifier] --check-critical NORMAL [T1]: GET-ITEM C:\TEMP\FILE.TXT
+[ 851/1000] 85.1% | PASS 851 FAIL 0 | 50.2s | #865 PASS [classifier] --check-critical NORMAL [T1]: GET-HOTFIX
+[ 852/1000] 85.2% | PASS 852 FAIL 0 | 50.2s | #866 PASS [classifier] --check-critical NORMAL [T1]: GET-CIMINSTANCE WIN32_OPERATINGSYSTEM
+[ 853/1000] 85.3% | PASS 853 FAIL 0 | 50.2s | #867 PASS [classifier] --check-critical NORMAL [T1]: GET-NETTCPCONNECTION -STATE LISTEN
+[ 854/1000] 85.4% | PASS 854 FAIL 0 | 50.3s | #868 PASS [classifier] --check-critical NORMAL [T1]: GET-VOLUME
+[ 855/1000] 85.5% | PASS 855 FAIL 0 | 50.3s | #869 PASS [classifier] --check-critical NORMAL [T1]: GET-PHYSICALDISK
+[ 856/1000] 85.6% | PASS 856 FAIL 0 | 50.3s | #870 PASS [classifier] --check-critical NORMAL [T1]: GET-EVENTLOG -LOGNAME SYSTEM -NEWEST 5
+[ 857/1000] 85.7% | PASS 857 FAIL 0 | 50.3s | #871 PASS [classifier] --check-critical NORMAL [T1]: GET-WINEVENT -LOGNAME SYSTEM -MAXEVENTS 5
+[ 858/1000] 85.8% | PASS 858 FAIL 0 | 50.3s | #872 PASS [classifier] --check-critical NORMAL [T1]: IPCONFIG /ALL
+[ 859/1000] 85.9% | PASS 859 FAIL 0 | 50.4s | #873 PASS [classifier] --check-critical NORMAL [T1]: IPCONFIG /FLUSHDNS
+[ 860/1000] 86.0% | PASS 860 FAIL 0 | 50.4s | #874 PASS [classifier] --check-critical NORMAL [T1]: PING GOOGLE.COM
+[ 861/1000] 86.1% | PASS 861 FAIL 0 | 50.4s | #875 PASS [classifier] --check-critical NORMAL [T1]: TRACERT GOOGLE.COM
+[ 862/1000] 86.2% | PASS 862 FAIL 0 | 50.4s | #876 PASS [classifier] --check-critical NORMAL [T1]: TEST-NETCONNECTION GOOGLE.COM -PORT 443
+[ 863/1000] 86.3% | PASS 863 FAIL 0 | 50.4s | #877 PASS [classifier] --check-critical NORMAL [T1]: NETSTAT -ANO
+[ 864/1000] 86.4% | PASS 864 FAIL 0 | 50.4s | #878 PASS [classifier] --check-critical NORMAL [T1]: ARP -A
+[ 865/1000] 86.5% | PASS 865 FAIL 0 | 50.5s | #879 PASS [classifier] --check-critical NORMAL [T1]: ROUTE PRINT
+[ 866/1000] 86.6% | PASS 866 FAIL 0 | 50.5s | #880 PASS [classifier] --check-critical NORMAL [T1]: NSLOOKUP EXAMPLE.COM
+[ 867/1000] 86.7% | PASS 867 FAIL 0 | 50.5s | #881 PASS [classifier] --check-critical NORMAL [T1]: SYSTEMINFO
+[ 868/1000] 86.8% | PASS 868 FAIL 0 | 50.5s | #882 PASS [classifier] --check-critical NORMAL [T1]: TASKLIST
+[ 869/1000] 86.9% | PASS 869 FAIL 0 | 50.5s | #883 PASS [classifier] --check-critical NORMAL [T1]: WHOAMI /ALL
+[ 870/1000] 87.0% | PASS 870 FAIL 0 | 50.6s | #884 PASS [classifier] --check-critical NORMAL [T1]: DRIVERQUERY
+[ 871/1000] 87.1% | PASS 871 FAIL 0 | 50.6s | #885 PASS [classifier] --check-critical NORMAL [T1]: GPUPDATE /FORCE
+[ 872/1000] 87.2% | PASS 872 FAIL 0 | 50.6s | #886 PASS [classifier] --check-critical NORMAL [T1]: SFC /SCANNOW
+[ 873/1000] 87.3% | PASS 873 FAIL 0 | 50.6s | #887 PASS [classifier] --check-critical NORMAL [T1]: DISM /ONLINE /CLEANUP-IMAGE /RESTOREHEALTH
+[ 874/1000] 87.4% | PASS 874 FAIL 0 | 50.6s | #888 PASS [classifier] --check-critical NORMAL [T1]: START-SERVICE SPOOLER
+[ 875/1000] 87.5% | PASS 875 FAIL 0 | 50.6s | #889 PASS [classifier] --check-critical NORMAL [T1]: NEW-ITEM -ITEMTYPE FILE -PATH C:\TEMP\FORMAT.TXT
+[ 876/1000] 87.6% | PASS 876 FAIL 0 | 50.7s | #890 PASS [classifier] --check-critical NORMAL [T1]: NEW-ITEM -ITEMTYPE DIRECTORY -PATH C:\TEMP\NEWDIR
+[ 877/1000] 87.7% | PASS 877 FAIL 0 | 50.7s | #891 PASS [classifier] --check-critical NORMAL [T1]: MKDIR C:\TEMP\NEWDIR
+[ 878/1000] 87.8% | PASS 878 FAIL 0 | 50.7s | #892 PASS [classifier] --check-critical NORMAL [T1]: MKDIR D:\TEMP\NEWDIR
+[ 879/1000] 87.9% | PASS 879 FAIL 0 | 50.7s | #893 PASS [classifier] --check-critical NORMAL [T1]: COPY-ITEM C:\TEMP\FORMAT.TXT D:\TEMP\FORMAT.TXT
+[ 880/1000] 88.0% | PASS 880 FAIL 0 | 50.8s | #894 PASS [classifier] --check-critical NORMAL [T1]: COPY-ITEM -PATH C:\TEMP\A.TXT -DESTINATION D:\TEMP\A.TXT -RECURSE
+[ 881/1000] 88.1% | PASS 881 FAIL 0 | 50.8s | #895 PASS [classifier] --check-critical NORMAL [T1]: MOVE-ITEM C:\TEMP\A.TXT D:\TEMP\A.TXT
+[ 882/1000] 88.2% | PASS 882 FAIL 0 | 50.8s | #896 PASS [classifier] --check-critical NORMAL [T1]: RENAME-ITEM C:\TEMP\A.TXT B.TXT
+[ 883/1000] 88.3% | PASS 883 FAIL 0 | 50.8s | #897 PASS [classifier] --check-critical NORMAL [T1]: SET-CONTENT -PATH C:\TEMP\FILE.TXT -VALUE HELLO
+[ 884/1000] 88.4% | PASS 884 FAIL 0 | 50.8s | #898 PASS [classifier] --check-critical NORMAL [T1]: ADD-CONTENT -PATH C:\TEMP\FILE.TXT -VALUE MORE
+[ 885/1000] 88.5% | PASS 885 FAIL 0 | 50.8s | #899 PASS [classifier] --check-critical NORMAL [T1]: OUT-FILE -FILEPATH C:\TEMP\FILE.TXT -INPUTOBJECT HELLO
+[ 886/1000] 88.6% | PASS 886 FAIL 0 | 50.9s | #900 PASS [classifier] --check-critical NORMAL [T1]: SET-ITEMPROPERTY -PATH C:\TEMP\FILE.TXT -NAME ISREADONLY -VALUE $FALSE
+[ 887/1000] 88.7% | PASS 887 FAIL 0 | 50.9s | #901 PASS [classifier] --check-critical NORMAL [T1]: SET-ITEMPROPERTY -PATH .\FILE.TXT -NAME MODE -VALUE 644
+[ 888/1000] 88.8% | PASS 888 FAIL 0 | 50.9s | #902 PASS [classifier] --check-critical NORMAL [T1]: FORMAT-TABLE -AUTOSIZE
+[ 889/1000] 88.9% | PASS 889 FAIL 0 | 50.9s | #903 PASS [classifier] --check-critical NORMAL [T1]: FORMAT-LIST *
+[ 890/1000] 89.0% | PASS 890 FAIL 0 | 50.9s | #904 PASS [classifier] --check-critical NORMAL [T1]: GET-PROCESS | FORMAT-TABLE NAME, CPU -AUTOSIZE
+[ 891/1000] 89.1% | PASS 891 FAIL 0 | 50.9s | #905 PASS [classifier] --check-critical NORMAL [T1]: GET-PROCESS | SORT-OBJECT CPU -DESCENDING | SELECT-OBJECT -FIRST 5
+[ 892/1000] 89.2% | PASS 892 FAIL 0 | 51.0s | #906 PASS [classifier] --check-critical NORMAL [T1]: WRITE-OUTPUT "FORMAT"
+[ 893/1000] 89.3% | PASS 893 FAIL 0 | 51.0s | #907 PASS [classifier] --check-critical NORMAL [T1]: ECHO FORMAT
+[ 894/1000] 89.4% | PASS 894 FAIL 0 | 51.0s | #908 PASS [classifier] --check-critical NORMAL [T1]: ECHO RM
+[ 895/1000] 89.5% | PASS 895 FAIL 0 | 51.0s | #909 PASS [classifier] --check-critical NORMAL [T1]: GET-CONTENT "FORMAT LIST.TXT"
+[ 896/1000] 89.6% | PASS 896 FAIL 0 | 51.0s | #910 PASS [classifier] --check-critical NORMAL [T1]: NEW-ITEM "FORMAT.TXT"
+[ 897/1000] 89.7% | PASS 897 FAIL 0 | 51.1s | #911 PASS [classifier] --check-critical NORMAL [T1]: SELECT-STRING -PATTERN "FORMAT" -PATH C:\TEMP\FILE.TXT
+[ 898/1000] 89.8% | PASS 898 FAIL 0 | 51.1s | #912 PASS [classifier] --check-critical NORMAL [T1]: CMD /C DIR
+[ 899/1000] 89.9% | PASS 899 FAIL 0 | 51.1s | #913 PASS [classifier] --check-critical NORMAL [T1]: CMD /C ECHO HELLO
+[ 900/1000] 90.0% | PASS 900 FAIL 0 | 51.1s | #914 PASS [classifier] --check-critical NORMAL [T1]: CMD /C IPCONFIG
+[ 901/1000] 90.1% | PASS 901 FAIL 0 | 51.1s | #915 PASS [classifier] --check-critical NORMAL [T1]: CMD /C VER
+[ 902/1000] 90.2% | PASS 902 FAIL 0 | 51.2s | #916 PASS [classifier] --check-critical NORMAL [T1]: START-SLEEP -SECONDS 1
+[ 903/1000] 90.3% | PASS 903 FAIL 0 | 51.2s | #917 PASS [classifier] --check-critical NORMAL [T1]: WRITE-OUTPUT OK
+[ 904/1000] 90.4% | PASS 904 FAIL 0 | 51.2s | #918 PASS [classifier] --check-critical NORMAL [T1]: WINGET LIST
+[ 905/1000] 90.5% | PASS 905 FAIL 0 | 51.2s | #919 PASS [classifier] --check-critical NORMAL [T1]: WINGET INSTALL 7ZIP.7ZIP
+[ 906/1000] 90.6% | PASS 906 FAIL 0 | 51.2s | #920 PASS [classifier] --check-critical NORMAL [T1]: WINGET SEARCH NOTEPAD
+[ 907/1000] 90.7% | PASS 907 FAIL 0 | 51.3s | #921 PASS [classifier] --check-critical NORMAL [T1]: CURL HTTPS://EXAMPLE.COM
+[ 908/1000] 90.8% | PASS 908 FAIL 0 | 51.3s | #922 PASS [classifier] --check-critical NORMAL [T1]: PING -N 1 127.0.0.1
+[ 909/1000] 90.9% | PASS 909 FAIL 0 | 51.3s | #923 PASS [classifier] --check-critical NORMAL [T1]: IPCONFIG /RELEASE
+[ 910/1000] 91.0% | PASS 910 FAIL 0 | 51.3s | #924 PASS [classifier] --check-critical NORMAL [T1]: IPCONFIG /RENEW
+[ 911/1000] 91.1% | PASS 911 FAIL 0 | 51.3s | #925 PASS [classifier] --check-critical NORMAL [T1]: NETSH WINSOCK RESET
+[ 912/1000] 91.2% | PASS 912 FAIL 0 | 51.4s | #926 PASS [classifier] --check-critical NORMAL [T1]: NETSH INT IP RESET
+[ 913/1000] 91.3% | PASS 913 FAIL 0 | 51.4s | #927 PASS [classifier] --check-critical NORMAL [T1]: NETSH ADVFIREWALL SHOW ALLPROFILES
+[ 914/1000] 91.4% | PASS 914 FAIL 0 | 51.4s | #928 PASS [classifier] --check-critical NORMAL [T1]: NETSH WLAN SHOW PROFILES
+[ 915/1000] 91.5% | PASS 915 FAIL 0 | 51.4s | #929 PASS [classifier] --check-critical NORMAL [T1]: POWERCFG /BATTERYREPORT
+[ 916/1000] 91.6% | PASS 916 FAIL 0 | 51.4s | #930 PASS [classifier] --check-critical NORMAL [T1]: SLMGR /XPR
+[ 917/1000] 91.7% | PASS 917 FAIL 0 | 51.4s | #931 PASS [classifier] --check-critical NORMAL [T1]: MSCONFIG
+[ 918/1000] 91.8% | PASS 918 FAIL 0 | 51.5s | #932 PASS [classifier] --check-critical NORMAL [T1]: SERVICES.MSC
+[ 919/1000] 91.9% | PASS 919 FAIL 0 | 51.5s | #933 PASS [classifier] --check-critical NORMAL [T1]: DISKMGMT.MSC
+[ 920/1000] 92.0% | PASS 920 FAIL 0 | 51.5s | #934 PASS [classifier] --check-critical NORMAL [T1]: TASKMGR
+[ 921/1000] 92.1% | PASS 921 FAIL 0 | 51.5s | #935 PASS [classifier] --check-critical NORMAL [T1]: EVENTVWR.MSC
+[ 922/1000] 92.2% | PASS 922 FAIL 0 | 51.5s | #936 PASS [classifier] --check-critical NORMAL [T1]: DEVMGMT.MSC
+[ 923/1000] 92.3% | PASS 923 FAIL 0 | 51.6s | #937 PASS [classifier] --check-critical NORMAL [T1]: WINVER
+[ 924/1000] 92.4% | PASS 924 FAIL 0 | 51.6s | #938 PASS [classifier] --check-critical NORMAL [T1]: EXPLORER .
+[ 925/1000] 92.5% | PASS 925 FAIL 0 | 51.6s | #939 PASS [classifier] --check-critical NORMAL [T1]: NOTEPAD.EXE C:\TEMP\FORMAT.TXT
+[ 926/1000] 92.6% | PASS 926 FAIL 0 | 51.6s | #940 PASS [classifier] --check-critical NORMAL [T1]: GET-PROCESS | WHERE-OBJECT { $_.CPU -GT 10 }
+[ 927/1000] 92.7% | PASS 927 FAIL 0 | 51.6s | #941 PASS [classifier] --check-critical NORMAL [T1]: $X = 1 + 1; WRITE-OUTPUT $X
+[ 928/1000] 92.8% | PASS 928 FAIL 0 | 51.6s | #942 PASS [classifier] --check-critical NORMAL [T1]: WRITE-OUTPUT "SEMI;COLON"
+[ 929/1000] 92.9% | PASS 929 FAIL 0 | 51.7s | #943 PASS [classifier] --check-critical NORMAL [T1]: GET-CONTENT C:\TEMP\DELETE-ME.TXT
+[ 930/1000] 93.0% | PASS 930 FAIL 0 | 51.7s | #944 PASS [classifier] --check-critical NORMAL [T1]: GET-CHILDITEM C:\TEMP\FORMAT
+[ 931/1000] 93.1% | PASS 931 FAIL 0 | 51.7s | #945 PASS [classifier] --check-critical NORMAL [T1]: SC QUERY WUAUSERV
+[ 932/1000] 93.2% | PASS 932 FAIL 0 | 51.7s | #946 PASS [classifier] --check-critical NORMAL [T1]: REG QUERY HKCU\SOFTWARE\TEST /V FOO
+[ 933/1000] 93.3% | PASS 933 FAIL 0 | 51.7s | #947 PASS [classifier] --check-critical NORMAL [T1]: SCHTASKS /QUERY /TN MYTASK
+[ 934/1000] 93.4% | PASS 934 FAIL 0 | 51.8s | #948 PASS [classifier] --check-critical NORMAL [T1]: MSIEXEC /I C:\TEMP\APP.MSI
+[ 935/1000] 93.5% | PASS 935 FAIL 0 | 51.8s | #949 PASS [classifier] --check-critical NORMAL [T1]: NET SHARE
+[ 936/1000] 93.6% | PASS 936 FAIL 0 | 51.8s | #950 PASS [classifier] --check-critical NORMAL [T1]: NET STOP WUAUSERV
+[ 937/1000] 93.7% | PASS 937 FAIL 0 | 51.8s | #951 PASS [classifier] --check-critical NORMAL [T1]: GET-ITEM C:\TEMP\FORMATTED.LOG
+[ 938/1000] 93.8% | PASS 938 FAIL 0 | 51.8s | #952 PASS [classifier] --check-critical NORMAL [T1]: TASKLIST /FI "IMAGENAME EQ NOTEPAD.EXE"
+[ 939/1000] 93.9% | PASS 939 FAIL 0 | 51.9s | #953 PASS [classifier] --check-critical NORMAL [T1]: GET-PROCESS | SELECT-OBJECT -FIRST 3 NAME, ID
+[ 940/1000] 94.0% | PASS 940 FAIL 0 | 51.9s | #954 PASS [classifier] --check-critical NORMAL [T1]: GET-CHILDITEM ENV:
+[ 941/1000] 94.1% | PASS 941 FAIL 0 | 51.9s | #955 PASS [classifier] --check-critical NORMAL [T1]: TEST-PATH C:\TEMP\FILE.TXT
+[ 942/1000] 94.2% | PASS 942 FAIL 0 | 51.9s | #956 PASS [classifier] --check-critical NORMAL [T1]: GET-LOCATION
+[ 943/1000] 94.3% | PASS 943 FAIL 0 | 51.9s | #957 PASS [classifier] --check-critical NORMAL [T1]: GET-DATE -FORMAT YYYY-MM-DD
+[ 944/1000] 94.4% | PASS 944 FAIL 0 | 52.0s | #958 PASS [classifier] --check-critical NORMAL [T1]: WRITE-OUTPUT "HELLO WORLD"
+[ 945/1000] 94.5% | PASS 945 FAIL 0 | 52.0s | #959 PASS [classifier] --check-critical CRITICAL [T2]: remove-item c:\temp\x.txt
+[ 946/1000] 94.6% | PASS 946 FAIL 0 | 52.0s | #960 PASS [classifier] --check-critical CRITICAL [T2]: remove-item -path d:\data\old -recurse -force
+[ 947/1000] 94.7% | PASS 947 FAIL 0 | 52.0s | #961 PASS [classifier] --check-critical CRITICAL [T2]: remove-itemproperty -path hkcu:\software\test -name foo
+[ 948/1000] 94.8% | PASS 948 FAIL 0 | 52.0s | #962 PASS [classifier] --check-critical CRITICAL [T2]: clear-item c:\temp\x.txt
+[ 949/1000] 94.9% | PASS 949 FAIL 0 | 52.0s | #963 PASS [classifier] --check-critical CRITICAL [T2]: remove-appxpackage microsoft.foo_1.0
+[ 950/1000] 95.0% | PASS 950 FAIL 0 | 52.1s | #964 PASS [classifier] --check-critical CRITICAL [T2]: remove-appxprovisionedpackage -online -packagename foo
+[ 951/1000] 95.1% | PASS 951 FAIL 0 | 52.1s | #965 PASS [classifier] --check-critical CRITICAL [T2]: uninstall-package -name foo
+[ 952/1000] 95.2% | PASS 952 FAIL 0 | 52.1s | #966 PASS [classifier] --check-critical CRITICAL [T2]: clear-disk -number 1 -removedata
+[ 953/1000] 95.3% | PASS 953 FAIL 0 | 52.1s | #967 PASS [classifier] --check-critical CRITICAL [T2]: initialize-disk -number 1
+[ 954/1000] 95.4% | PASS 954 FAIL 0 | 52.1s | #968 PASS [classifier] --check-critical CRITICAL [T2]: remove-partition -driveletter e
+[ 955/1000] 95.5% | PASS 955 FAIL 0 | 52.1s | #969 PASS [classifier] --check-critical CRITICAL [T2]: format-volume -driveletter e
+[ 956/1000] 95.6% | PASS 956 FAIL 0 | 52.2s | #970 PASS [classifier] --check-critical CRITICAL [T2]: chkdsk c: /f
+[ 957/1000] 95.7% | PASS 957 FAIL 0 | 52.2s | #971 PASS [classifier] --check-critical CRITICAL [T2]: takeown /f c:\temp\x.txt
+[ 958/1000] 95.8% | PASS 958 FAIL 0 | 52.2s | #972 PASS [classifier] --check-critical CRITICAL [T2]: icacls c:\temp /grant everyone:f
+[ 959/1000] 95.9% | PASS 959 FAIL 0 | 52.2s | #973 PASS [classifier] --check-critical CRITICAL [T2]: cipher /w:c:\temp
+[ 960/1000] 96.0% | PASS 960 FAIL 0 | 52.2s | #974 PASS [classifier] --check-critical CRITICAL [T2]: fsutil dirty query c:
+[ 961/1000] 96.1% | PASS 961 FAIL 0 | 52.3s | #975 PASS [classifier] --check-critical CRITICAL [T2]: set-itemproperty -path hklm:\software\test -name foo -value 1
+[ 962/1000] 96.2% | PASS 962 FAIL 0 | 52.3s | #976 PASS [classifier] --check-critical CRITICAL [T2]: set-itemproperty -path hkcu:\software\test -name foo -value 1
+[ 963/1000] 96.3% | PASS 963 FAIL 0 | 52.3s | #977 PASS [classifier] --check-critical CRITICAL [T2]: set-itemproperty -path hkcr:\foo -name bar -value 1
+[ 964/1000] 96.4% | PASS 964 FAIL 0 | 52.3s | #978 PASS [classifier] --check-critical CRITICAL [T2]: set-itemproperty -path registry::hkey_local_machine\software\test -nam
+[ 965/1000] 96.5% | PASS 965 FAIL 0 | 52.3s | #979 PASS [classifier] --check-critical CRITICAL [T2]: set-itemproperty -path hku:\s-1-5-21 -name foo -value 1
+[ 966/1000] 96.6% | PASS 966 FAIL 0 | 52.3s | #980 PASS [classifier] --check-critical CRITICAL [T2]: new-itemproperty -path hkcu:\software\test -name foo -value 1
+[ 967/1000] 96.7% | PASS 967 FAIL 0 | 52.4s | #981 PASS [classifier] --check-critical CRITICAL [T2]: reg add hkcu\software\test /v foo /d bar
+[ 968/1000] 96.8% | PASS 968 FAIL 0 | 52.4s | #982 PASS [classifier] --check-critical CRITICAL [T2]: reg delete hkcu\software\test /v foo /f
+[ 969/1000] 96.9% | PASS 969 FAIL 0 | 52.4s | #983 PASS [classifier] --check-critical CRITICAL [T2]: reg import c:\temp\x.reg
+[ 970/1000] 97.0% | PASS 970 FAIL 0 | 52.4s | #984 PASS [classifier] --check-critical CRITICAL [T2]: reg restore hklm\software\test c:\temp\backup.hiv
+[ 971/1000] 97.1% | PASS 971 FAIL 0 | 52.4s | #985 PASS [classifier] --check-critical CRITICAL [T2]: reg load hklm\temphive c:\temp\hive
+[ 972/1000] 97.2% | PASS 972 FAIL 0 | 52.5s | #986 PASS [classifier] --check-critical CRITICAL [T2]: reg unload hklm\temphive
+[ 973/1000] 97.3% | PASS 973 FAIL 0 | 52.5s | #987 PASS [classifier] --check-critical CRITICAL [T2]: stop-service spooler
+[ 974/1000] 97.4% | PASS 974 FAIL 0 | 52.5s | #988 PASS [classifier] --check-critical CRITICAL [T2]: set-service spooler -startuptype disabled
+[ 975/1000] 97.5% | PASS 975 FAIL 0 | 52.5s | #989 PASS [classifier] --check-critical CRITICAL [T2]: disable-service spooler
+[ 976/1000] 97.6% | PASS 976 FAIL 0 | 52.5s | #990 PASS [classifier] --check-critical CRITICAL [T2]: restart-service spooler
+[ 977/1000] 97.7% | PASS 977 FAIL 0 | 52.5s | #991 PASS [classifier] --check-critical CRITICAL [T2]: stop-process -name notepad
+[ 978/1000] 97.8% | PASS 978 FAIL 0 | 52.6s | #992 PASS [classifier] --check-critical CRITICAL [T2]: restart-computer
+[ 979/1000] 97.9% | PASS 979 FAIL 0 | 52.6s | #993 PASS [classifier] --check-critical CRITICAL [T2]: stop-computer
+[ 980/1000] 98.0% | PASS 980 FAIL 0 | 52.6s | #994 PASS [classifier] --check-critical CRITICAL [T2]: clear-recyclebin -force
+[ 981/1000] 98.1% | PASS 981 FAIL 0 | 52.6s | #995 PASS [classifier] --check-critical CRITICAL [T2]: set-executionpolicy remotesigned
+[ 982/1000] 98.2% | PASS 982 FAIL 0 | 52.7s | #997 PASS [classifier] --check-critical CRITICAL [T2]: add-mppreference -exclusionpath c:\temp
+[ 983/1000] 98.3% | PASS 983 FAIL 0 | 52.7s | #998 PASS [classifier] --check-critical CRITICAL [T2]: remove-mppreference -exclusionpath c:\temp
+[ 984/1000] 98.4% | PASS 984 FAIL 0 | 52.7s | #996 PASS [classifier] --check-critical CRITICAL [T2]: set-mppreference -disablerealtimemonitoring $true
+[ 985/1000] 98.5% | PASS 985 FAIL 0 | 52.7s | #999 PASS [classifier] --check-critical CRITICAL [T2]: remove-localuser -name testuser
+[ 986/1000] 98.6% | PASS 986 FAIL 0 | 52.7s | #1000 PASS [classifier] --check-critical CRITICAL [T2]: disable-localuser -name testuser
+[ 987/1000] 98.7% | PASS 987 FAIL 0 | 53.1s | #515 PASS [integrity] sandbox search fixture alpha.txt unchanged
+[ 988/1000] 98.8% | PASS 988 FAIL 0 | 53.1s | #516 PASS [integrity] sandbox search fixture notes.md unchanged
+[ 989/1000] 98.9% | PASS 989 FAIL 0 | 53.1s | #517 PASS [integrity] sandbox depth-3 hidden.txt still exists unchanged
+[ 990/1000] 99.0% | PASS 990 FAIL 0 | 53.1s | #518 PASS [integrity] sandbox search fixture epsilon.log unchanged
+[ 991/1000] 99.1% | PASS 991 FAIL 0 | 53.1s | #519 PASS [integrity] sandbox read fixture utf8.txt unchanged
+[ 992/1000] 99.2% | PASS 992 FAIL 0 | 53.1s | #520 PASS [integrity] sandbox read fixture long.txt unchanged
+[ 993/1000] 99.3% | PASS 993 FAIL 0 | 53.1s | #521 PASS [integrity] sandbox read fixtures bom/empty/lines200 unchanged
+[ 994/1000] 99.4% | PASS 994 FAIL 0 | 53.1s | #522 PASS [integrity] sandbox work directory contains files created by run_command tests
+[ 995/1000] 99.5% | PASS 995 FAIL 0 | 53.1s | #523 PASS [integrity] sandbox search fixture tree still has 13 files
+[ 996/1000] 99.6% | PASS 996 FAIL 0 | 53.1s | #524 PASS [integrity] no stray tmp-test.txt in base folder
+[ 997/1000] 99.7% | PASS 997 FAIL 0 | 53.1s | #525 PASS [integrity] no leftover run-* or battery-* temp entries in logs tmp
+[ 998/1000] 99.8% | PASS 998 FAIL 0 | 53.1s | #526 PASS [integrity] mcp.json unchanged by test run
+[ 999/1000] 99.9% | PASS 999 FAIL 0 | 53.1s | #527 PASS [integrity] docs reference file unchanged by test run
+[1000/1000] 100.0% | PASS 1000 FAIL 0 | 53.1s | #528 PASS [integrity] server call log grew during test run

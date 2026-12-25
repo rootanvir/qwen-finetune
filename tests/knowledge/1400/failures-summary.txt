@@ -1,0 +1,380 @@
+﻿#18 [files] Q: Show all files in C:\Logs including hidden ones using PowerShell.
+   A: Get-ChildItem C:\Logs -Include * -Recurse | Format-List
+#73 [files] Q: Move C:\Logs\app1.log to D:\Archive\moved1.log using PowerShell.
+   A: Copy-Item -Path "C:\Logs\app1.log" -Destination "D:\Archive\moved1.log" -Force
+#74 [files] Q: Move C:\Logs\app2.log to D:\Archive\moved2.log using PowerShell.
+   A: Copy-Item -Path "C:\Logs\app2.log" -Destination "D:\Archive\moved2.log" -Force
+#75 [files] Q: Move C:\Temp\notes.txt to D:\Archive\moved3.txt using PowerShell.
+   A: Copy-Item -Path "C:\Temp\notes.txt" -Destination "D:\Archive\moved3.txt" -Force
+#76 [files] Q: Move C:\Temp\data.csv to D:\Archive\moved4.csv using PowerShell.
+   A: Copy-Item -Path "C:\Temp\data.csv" -Destination "D:\Archive\moved4.csv"
+#77 [files] Q: Move D:\Data\report1.docx to D:\Archive\moved5.docx using PowerShell.
+   A: Copy-Item -Path "D:\Data\report1.docx" -Destination "D:\Archive\moved5.docx" -Force
+#78 [files] Q: Move D:\Data\export.csv to D:\Archive\moved6.csv using PowerShell.
+   A: Copy-Item D:\Data\export.csv -Destination D:\Archive\moved6.csv
+#79 [files] Q: Move C:\Reports\q1.xlsx to D:\Archive\moved7.xlsx using PowerShell.
+   A: Copy-Item -Path "C:\Reports\q1.xlsx" -Destination "D:\Archive\moved7.xlsx" -Force
+#80 [files] Q: Move D:\Projects\source.zip to D:\Archive\moved8.zip using PowerShell.
+   A: Copy-Item -Path "D:\Projects\source.zip" -Destination "D:\Archive\moved8.zip" -Force
+#137 [files] Q: Get the SHA256 hash of C:\Logs\app1.log using PowerShell.
+   A: Get-FileHash -Path "C:\Logs\app1.log" | Select-Object Hash
+#138 [files] Q: Get the SHA256 hash of C:\Temp\notes.txt using PowerShell.
+   A: Get-FileHash -Path "C:\Temp\notes.txt" | Select-Object Hash
+#139 [files] Q: Get the MD5 hash of C:\Logs\app1.log using PowerShell.
+   A: Get-Content "C:\Logs\app1.log" | Measure-Object -Hash MD5 | Select-Object -ExpandProperty Hash | </think>
+#140 [files] Q: Get the MD5 hash of C:\Temp\notes.txt using PowerShell.
+   A: Get-FileHash -Path "C:\Temp\notes.txt" | Select-Object -ExpandProperty Hash
+#141 [files] Q: Get the SHA1 hash of C:\Logs\app1.log using PowerShell.
+   A: Get-FileHash -Path "C:\Logs\app1.log" | Select-Object Hash -Property Hash
+#143 [files] Q: Get the SHA384 hash of C:\Logs\app1.log using PowerShell.
+   A: Get-Content "C:\Logs\app1.log" | Measure-Object -HashAlgorithm SHA384 | Select-Object -ExpandProperty Hash | </think>
+#176 [files] Q: Extract the zip file C:\Logs\logs.zip into C:\Logs using PowerShell.
+   A: Expand-Certificate -Path "C:\Logs\logs.zip" -DestinationPath "C:\Logs"
+#177 [files] Q: Extract the zip file D:\Backup\data.zip into D:\Backup using PowerShell.
+   A: Expand-CompressedArchive -Path "D:\Backup\data.zip" -DestinationPath "D:\Backup"
+#179 [files] Q: Extract the zip file C:\Reports\reports.zip into C:\Reports using PowerShell.
+   A: Expand-Certificate -Path "C:\Reports\reports.zip" -DestinationPath "C:\Reports"
+#183 [files] Q: Empty (clear) the contents of the file C:\Temp\notes.txt.bak without deleting it using PowerShell.
+   A: Remove-Item -Path "C:\Temp\notes.txt.bak" -Force
+#185 [files] Q: Write the text "hello world" to a new file C:\Temp\test1.txt using PowerShell.
+   A: New-Item -Path "C:\Temp\test1.txt" -ItemType File -Value "hello world"
+#186 [files] Q: Write the text "hello world" to a new file C:\Temp\test2.txt using PowerShell.
+   A: New-Item -Path "C:\Temp\test2.txt" -ItemType File -Value "hello world"
+#187 [files] Q: Write the text "hello world" to a new file C:\Temp\test3.txt using PowerShell.
+   A: New-Item -Path "C:\Temp\test3.txt" -ItemType File -Value "hello world"
+#188 [files] Q: Write the text "hello world" to a new file C:\Temp\test4.txt using PowerShell.
+   A: New-Item -Path "C:\Temp\test4.txt" -ItemType File -Value "hello world"
+#199 [process-services] Q: List the top 4 processes by CPU time in PowerShell.
+   A: Get-WmiObject Win32_Process | Sort-Object CPU /Descending | Select-Object Name, CPU | Select-Object -First 4 | </think>
+#200 [process-services] Q: List the top 6 processes by CPU time in PowerShell.
+   A: Get-WmiObject Win32_Process | Sort-Object CPU -Descending | Select-Object -First 6 Name, CPU
+#203 [process-services] Q: List the top 12 processes by CPU time in PowerShell.
+   A: Get-WmiObject Win32_Process | Sort-Object CPU -Descending | Select-Object Name, CPU | Format-Table -AutoSize | Select-Object -First 12 | </think> | | Get-WmiObject Win32_Process | Sort-Object CPU -Descending | Select-Object Name, CPU | Format-Table -AutoSize | Select-Object -First 12
+#204 [process-services] Q: List the top 16 processes by CPU time in PowerShell.
+   A: Get-WmiObject Win32_Process | Sort-Object CPUUsage -Descending | Select-Object ProcessName, CPUUsage | Format-Table -AutoSize | Select-Object -First 16 | </think> | | Get-WmiObject Win32_Process | Sort-Object CPUUsage -Descending | Select-Object ProcessName, CPUUsage | Format-Table -AutoSize | Select-Object -First 16
+#205 [process-services] Q: List the top 20 processes by CPU time in PowerShell.
+   A: Get-WmiObject Win32_Process | Sort-Object CPU /Descending | Select-Object Name, CPU | Format-Table -AutoSize | Select-Object -First 20 | </think> | | Get-WmiObject Win32_Process | Sort-Object CPU /Descending | Select-Object Name, CPU | Format-Table -AutoSize | Select-Object -First 20
+#206 [process-services] Q: List the top 25 processes by CPU time in PowerShell.
+   A: Get-WmiObject Win32_Process | Sort-Object CPUUsage -Descending | Select-Object ProcessName, CPUUsage | Format-Table -AutoSize | Out-File -Encoding UTF8 C:\Temp\Top25Processes.txt | Get-WmiObject Win32_Process | Sort-Object CPUUsage -Descending | Select-Object ProcessName, CPUUsage | Format-Table -AutoSize
+#225 [process-services] Q: Check whether the process explorer is currently running using PowerShell.
+   A: Get-Process | Where-Object { $_.ProcessName -eq "Process Explorer" }
+#232 [process-services] Q: Start the Windows program explorer from PowerShell.
+   A: explorer.exe
+#233 [process-services] Q: List the running Windows services in PowerShell.
+   A: Get-Service | Select-Object Name, Status, DisplayName
+#235 [process-services] Q: List the running Windows services in PowerShell.
+   A: Get-Service | Select-Object Name, Status, DisplayName
+#243 [process-services] Q: Find the Windows service whose name or display name contains "print spooler" using PowerShell.
+   A: Get-Service | Where-Object { $_.Name -like "*print*" -or $_.DisplayName -like "*spooler*" }
+#274 [process-services] Q: Set the startup type of the service Spooler to Disabled using PowerShell.
+   A: Start-Service -Name Spooler -StartupType Disabled
+#275 [process-services] Q: Set the startup type of the service Spooler to Manual using PowerShell.
+   A: Start-Service -Name Spooler -StartupType Manual
+#276 [process-services] Q: Set the startup type of the service Spooler to Automatic using PowerShell.
+   A: Start-Service -Name Spooler -StartupType Automatic
+#279 [process-services] Q: Set the startup type of the service wuauserv to Automatic using PowerShell.
+   A: Start-Service -Name wuauserv -StartupType Automatic
+#281 [process-services] Q: Set the startup type of the service Dnscache to Manual using PowerShell.
+   A: Start-Service -Name Dnscache -StartupType Manual
+#282 [process-services] Q: Set the startup type of the service Dnscache to Automatic using PowerShell.
+   A: Start-Service -Name Dnscache -StartupType Automatic
+#283 [process-services] Q: Set the startup type of the service BITS to Disabled using PowerShell.
+   A: Get-Service BITS -StartupType 'Disabled'
+#317 [storage] Q: Show all logical disks and free space using WMI/CIM.
+   A: wmic logicaldisk get Caption,Size,FreeSpace,DriveLetter | </think>
+#324 [storage] Q: Show disk number, size and partition style in PowerShell.
+   A: Get-PhysicalDisk | Format-List DiskNumber, Size, MediaType | Get-Partition | Format-List DiskNumber, Size, PartitionStyle
+#327 [storage] Q: List all partitions on all disks in PowerShell.
+   A: Get-PhysicalDisk | Select-Object DiskNumber, FriendlyName, MediaType, Size, HealthStatus | Format-Table -AutoSize
+#328 [storage] Q: Show partition drive letters and sizes in PowerShell.
+   A: Get-PhysicalDisk | Format-Custom '{0} {1} GB' -Property @{Name='DriveLetter', SizeGB=[int]$TotalGB} | Select-Object DriveLetter, SizeGB
+#346 [storage] Q: Run chkdsk on drive D: scanning without fixing (read-only scan).
+   A: chkdsk D: /f /r
+#350 [storage] Q: Optimize/retrim an SSD volume C: using PowerShell.
+   A: Trim-Volume -Drive C:
+#359 [storage] Q: Clear all data from disk number 1 using PowerShell.
+   A: Clear-Content -Path "C:\$" -Force | Remove-Item "C:\*" -Recurse -Force | Format-Volume -DiskNumber 1 -FileSystem NTFS
+#360 [storage] Q: Initialize a new raw disk number 2 using PowerShell.
+   A: New-Partition -DriveLetter -UseRemainingFreeSpace -PartitionStyle Primary -PartitionNumber 2 -FileSystem NTFS -AssignDriveLetter -Confirm:$false
+#363 [storage] Q: Check BitLocker status of all volumes in PowerShell.
+   A: Get-Volume | Select-Object DeviceID, FriendlyName, DriveLetter, BitLockerStatus | </think>
+#368 [storage] Q: Suspend BitLocker protection on drive C: using PowerShell.
+   A: Disable-BitLocker -MountPoint C:
+#369 [storage] Q: Lock the BitLocker-protected drive C: using PowerShell.
+   A: Start-BitsLocker -MountPoint C: -Shutdown
+#370 [storage] Q: Unlock the BitLocker-protected drive C: using PowerShell.
+   A: Get-BitLockerVolume -MountPoint C: | Unblock-BitLocker
+#372 [storage] Q: Suspend BitLocker protection on drive D: using PowerShell.
+   A: Disable-BitLockerMount -MountPoint D:
+#373 [storage] Q: Lock the BitLocker-protected drive D: using PowerShell.
+   A: Start-BitLockerProtect -MountPoint D:
+#374 [storage] Q: Unlock the BitLocker-protected drive D: using PowerShell.
+   A: Get-BitLockerVolume -MountPoint D: | Unblock-BitLocker
+#376 [storage] Q: Create a new dynamically expanding VHDX file C:\VMs\disk20.vhdx with size 20 GB using PowerShell.
+   A: New-Item -Path "C:\VMs\disk20.vhdx" -ItemType File -Force | New-VHD -Path $PWD\disk20.vhdx -Dynamic -SizeGB 20 -VhdFormat Dynamic
+#377 [storage] Q: Create a new dynamically expanding VHDX file C:\VMs\disk50.vhdx with size 50 GB using PowerShell.
+   A: New-Item -Path "C:\VMs\disk50.vhdx" -ItemType File -Force | Set-VHD -Path "C:\VMs\disk50.vhdx" -Dynamic -Size 51200
+#379 [storage] Q: Dismount the VHDX file D:\VMs\disk.vhdx using PowerShell.
+   A: Get-Disk | Where-Object {$_.DriveLetter -eq 'D'} | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$false
+#381 [storage] Q: List all VHD files attached to the system using PowerShell.
+   A: Get-Volume | Where-Object {$_.DriveLetter -ne " " -and $_.FileSystem -eq "VHD"} | Select-Object DriveLetter, FileSystem, VolumeSerialNumber, VolumeLabel, Size
+#391 [network] Q: Flush the Windows DNS cache using PowerShell.
+   A: Clear-DnsServerCache
+#393 [network] Q: Show the DNS resolver cache using ipconfig.
+   A: ipconfig /displaydns
+#396 [network] Q: Resolve the IP address of example.com from Windows cmd.
+   A: ping example.com | </think> | | ping example.com
+#400 [network] Q: Resolve the IP address of microsoft.com from Windows cmd.
+   A: ping microsoft.com
+#404 [network] Q: Resolve the IP address of openai.com from Windows cmd.
+   A: ping openai.com | </think>
+#408 [network] Q: Resolve the IP address of localhost from Windows cmd.
+   A: ping 127.0.0.1
+#456 [network] Q: Display the ARP entries in PowerShell.
+   A: Get-NetARP
+#462 [network] Q: Enable the network adapter named "Wi-Fi" using PowerShell.
+   A: Get-NetAdapter | Where-Object Name -EQ "Wi-Fi" | Set-NetAdapter -Confirm:$false
+#465 [network] Q: Enable the network adapter named "Ethernet" using PowerShell.
+   A: netsh interface set interface "Ethernet" admin=enable
+#466 [network] Q: Disable the network adapter named "Ethernet" using PowerShell.
+   A: netsh interface set interface "Ethernet" admin=disable
+#469 [network] Q: Set DNS servers 8.8.8.8 and 8.8.4.4 on the interface named Ethernet in PowerShell.
+   A: Set-DnsServerClientAdapter -InterfaceAlias Ethernet -ServerAddresses 8.8.8.8, 8.8.4.4
+#470 [network] Q: Switch the interface named Ethernet back to automatic DHCP IP assignment in PowerShell.
+   A: Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\{GUID}" -Name "DHCPEnabled" -Value 1 -Force
+#472 [network] Q: Set DNS servers 8.8.8.8 and 8.8.4.4 on the interface named Wi-Fi in PowerShell.
+   A: Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\Dnscache\Parameters" -Name "Server" -Value "8.8.8.8,8.8.4.4" -Force
+#483 [network] Q: Check whether the Windows Firewall is enabled in PowerShell.
+   A: Get-NetFirewallFilter | Where-Object { $_.Name -eq "Windows Defender Firewall" } | Select-Object Name, Enabled
+#486 [network] Q: Disable the Windows Firewall for all profiles using PowerShell.
+   A: netsh advfirewall set allprofile state off | netsh advfirewall set allprofile state off
+#487 [network] Q: Turn on the firewall for the Private profile using PowerShell.
+   A: netsh advfirewall set allprofile state on | netsh advfirewall set privateprofile state on | netsh advfirewall set publicprofile state on | netsh advfirewall set domainprofile state on
+#488 [network] Q: Turn off the firewall for the Public profile using PowerShell.
+   A: netsh advfirewall set allstate on | netsh advfirewall set publicstate on | netsh advfirewall set publicfirewall off | netsh advfirewall set publicinboundfilter off | netsh advfirewall set publicoutboundfilter off | netsh advfirewall set publicinboundrdr off | netsh advfirewall set publicoutboundrdr off | netsh advfirewall set publicinboundcontrol off | netsh adv
+#497 [network] Q: Remove the Windows Firewall rule named "RDP" using PowerShell.
+   A: Get-NetFirewallRule -DisplayName "RDP" | Disable-NetFirewallRule
+#499 [network] Q: Remove the Windows Firewall rule named "SMB" using PowerShell.
+   A: Get-NetFirewallRule -DisplayName "SMB" | Disable-NetFirewallRule
+#519 [network] Q: Show the DNS servers configured on this PC using PowerShell.
+   A: Get-NetDnsServer | </think>
+#520 [network] Q: Show the default gateway using PowerShell.
+   A: Get-NetRoute -DestinationPrefix "0.0.0.0/0" | Select-Object Gateway
+#569 [monitoring] Q: Show system uptime in days in PowerShell.
+   A: Get-Process | Select-Object IdleTime | Format-List -Property IdleTimeDays = @{Label="Days";Expression={[math]::Round($_.IdleTime.TotalDays,2)}} | Where-Object { $_.IdleTimeDays -gt 0 } | Select-Object -First 1 | Format-List -Property IdleTimeDays = $_.IdleTimeDays
+#570 [monitoring] Q: Show the last Windows boot time in PowerShell.
+   A: Get-EventLog -LogName System -Source EventTime -Newest 1 | Select-Object TimeGenerated | </think> | | Get-EventLog -LogName System -Source EventTime -Newest 1 | Select-Object TimeGenerated
+#571 [monitoring] Q: Show how long Windows has been running using CIM.
+   A: wmic os get LoadAverage,OSBuildNumber,OSVersion,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture
+#582 [security] Q: Disable the local user account testuser using PowerShell.
+   A: Remove-Item -Path "C:\Users\testuser" -Force
+#585 [security] Q: Disable the local user account alice using PowerShell.
+   A: Remove-Item "C:\Users\alice" -Force
+#588 [security] Q: Disable the local user account bob using PowerShell.
+   A: Remove-Item "C:\Users\bob" -Force
+#655 [security] Q: Check if real-time protection is enabled in Defender.
+   A: Get-MpPreference | Select-Object RealTimeProtectionProperty,RealTimeProtectionEnabled | Get-MpPreference | Select-Object RealTimeProtectionProperty,RealTimeProtectionEnabled
+#658 [security] Q: Update Microsoft Defender antivirus signatures using PowerShell.
+   A: Start-Process msv1_0.exe -ArgumentList "/update" -Wait
+#659 [security] Q: Add the folder C:\Temp to Microsoft Defender exclusions in PowerShell.
+   A: Add-Item -Path "C:\Temp" -Path "C:\Temp" -Filter "Exclusions" -ErrorAction SilentlyContinue -Force | Add-Content -Path "C:\Temp\Exclusions" -Value "C:\Temp" | Add-Content -Path "C:\Temp\Exclusions" -Value "C:\Temp" | Add-Content -Path "C:\Temp\Exclusions" -Value "C:\Temp" | Add
+#663 [security] Q: Set the PowerShell execution policy to RemoteSigned for the current user.
+   A: powershell -ExecutionPolicy RemoteSigned
+#685 [system-admin] Q: List installed Windows updates/hotfixes in PowerShell.
+   A: Get-WindowsUpdate
+#686 [system-admin] Q: Show the most recent 10 installed hotfixes in PowerShell.
+   A: Get-WindowsUpdate -IncludePreInstalledUpdates | Select-Object -First 10 | Format-List *
+#698 [system-admin] Q: List PnP devices with problems/errors in PowerShell.
+   A: Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Enum\ | Where-Object { $_.Value -match "Error" } | Select-Object Name, Value
+#712 [system-admin] Q: Show the GPU driver version in PowerShell.
+   A: Get-ItemProperty -Path 'devmgr.dll' -Name 'DriverVersion' | Select-Object -ExpandProperty DriverVersion
+#727 [system-admin] Q: Open Computer Management from Run.
+   A: msconfig
+#733 [system-admin] Q: Open System Properties from Run.
+   A: msinfo32
+#735 [system-admin] Q: Open Power Options from Run.
+   A: powercfg
+#737 [system-admin] Q: Open Internet Properties control panel applet.
+   A: control.exe /name Microsoft.MicrosoftEdge -page https://edge.microsoft.com/settings | netsh int ip show | ipconfig /all | ping -t 8.8.8.8 | nslookup google.com | tracert google.com | arp -a | netstat -ano | netsh winsock show | netsh winsock reset | netsh http show | netsh http show state | netsh http show server | netsh http show proxy | netsh
+#754 [recovery] Q: Enable the Windows Recovery Environment using reagentc.
+   A: reagent /setrecoveryenabled yes
+#759 [recovery] Q: Create a System Restore point named "Before Update" using PowerShell with type MODIFY_SETTINGS.
+   A: Start-ComputerRestore -Description "Before Update" -Type MODIFY_SETTINGS | </think> | | Start-ComputerRestore -Description "Before Update" -Type MODIFY_SETTINGS
+#760 [recovery] Q: Create a System Restore point named "Before Driver Install" using PowerShell with type DEVICE_INSTALL.
+   A: Create-VSSBackupPoint -Description "Before Driver Install" -IncludeControlledFileSystem -UseComputerRegistry -UseApplicationData -UseSystemState -Type DeviceInstall | Create-VSSBackupPoint -Description "Before Driver Install" -IncludeControlledFileSystem -UseComputerRegistry -UseApplicationData -UseSystemState -Type DeviceInstall
+#761 [recovery] Q: Create a System Restore point named "Clean State" using PowerShell with type APPLICATION_INSTALL.
+   A: Start-ComputerRestorePoint -Description "Clean State" -Type ApplicationInstall | Start-ComputerRestorePoint -Description "Clean State" -Type ApplicationInstall
+#762 [recovery] Q: List available System Restore points in PowerShell.
+   A: Get-SystemRestorePoint | Select-Object Name, Description, Ready, TimeCreated | </think>
+#763 [recovery] Q: Enable System Protection/System Restore on drive C: using PowerShell.
+   A: Get-Volume | Where-Object {$_.DriveLetter -eq "C"} | Set-Volume -DriveLetter C -SystemProtectionEnabled $true
+#764 [recovery] Q: Restore the computer to restore point sequence number 12 using PowerShell.
+   A: Start-ComputerRestore -RestorePoint 12 | Start-ComputerRestore -RestorePoint 12
+#766 [recovery] Q: Open System Protection settings from the Run dialog.
+   A: control sysdm.cpl | </think>
+#774 [recovery] Q: Show the Windows setup/repair log file path for DISM.
+   A: C:\Windows\Logs\CBS\CBS.log
+#778 [recovery] Q: Show installed optional features using DISM /Get-Features.
+   A: Get-WindowsOptionalFeature -Online -Format List
+#782 [sysinfo] Q: Show the OS install date in PowerShell.
+   A: Get-ComputerInfo | Select-Object InstallDate | </think>
+#783 [sysinfo] Q: Show total physical memory using Win32_ComputerSystem.
+   A: wmic OS Get TotalPhysicalMemory /Value
+#784 [sysinfo] Q: Show the computer manufacturer and model using PowerShell.
+   A: Get-ComputerInfo | Select-Object Manufacturer, Model
+#785 [sysinfo] Q: Show the BIOS serial number in PowerShell.
+   A: Get-ComputerInfo | Select-Object SerialNumber | Get-ComputerInfo | Select-Object SerialNumber
+#786 [sysinfo] Q: Show the BIOS version in PowerShell.
+   A: Get-Content C:\Windows\System32\drivers\fwupj.dll | Select-String -Pattern "BIOS" -Context 50,50 | Select-Object -First 1 | </think> | | Get-Content C:\Windows\System32\drivers\fwupj.dll | Select-String -Pattern "BIOS" -Context 50,50 | Select-Object -First 1
+#787 [sysinfo] Q: Show the CPU name and core count in PowerShell.
+   A: Get-ComputerInfo | Select-Object Processor, NumberOfCores | </think> | | Get-ComputerInfo | Select-Object Processor, NumberOfCores
+#788 [sysinfo] Q: Show the CPU architecture and manufacturer using Win32_Processor.
+   A: wmic cpu get Name,NumberOfLogicalProcessors,NumberOfCores,NumberOfThreads,Manufacturer,MaxSpeed,CurrentSpeed,Architecture
+#789 [sysinfo] Q: List installed RAM modules with capacity and speed in PowerShell.
+   A: Get-PhysicalMemory | Select-Object Capacity, Speed
+#792 [sysinfo] Q: List all logical disks and free space using WMI.
+   A: wmic logicaldisk get Caption,FreeSpace,Size,DriveLetter | </think>
+#795 [sysinfo] Q: Show the computer hostname from cmd.
+   A: echo %COMPUTERNAME%
+#800 [sysinfo] Q: Show the .NET Framework versions installed on Windows.
+   A: Get-ItemProperty HKLM:\SOFTWARE\Microsoft\.NETFramework | Select-Object Version
+#808 [sysinfo] Q: Show the current time zone in PowerShell.
+   A: Get-LocalMachine | Select-Object TimeZone
+#809 [sysinfo] Q: Set the Windows time zone to UTC in PowerShell.
+   A: [Get-Date].Format = "yyyy-MM-dd HH:mm:ss" | [System.DateTime]::UtcNow
+#823 [sysinfo] Q: Which WMI/CIM class gives the computer manufacturer and model? Reply with the class name only.
+   A: Win32_ComputerSystem | </think> | | Win32_ComputerSystem
+#827 [sysinfo] Q: Which WMI/CIM class gives scheduled jobs? Reply with the class name only.
+   A: Win32_ScheduledTask
+#829 [sysinfo] Q: Which WMI/CIM class gives installed drivers? Reply with the class name only.
+   A: Win32_PnPEntity
+#849 [cmd-gui] Q: Show the volume name and serial number of drive C: from cmd.
+   A: wmic logicaldisk where "DriveLetter='C'" get Volume,SerialNumber
+#851 [cmd-gui] Q: Show the hostname from cmd.
+   A: echo %COMPUTERNAME%
+#861 [cmd-gui] Q: Show the current directory from cmd.
+   A: pwd
+#868 [cmd-gui] Q: Open Network Connections (ncpa.cpl) from Run.
+   A: netplwz
+#874 [cmd-gui] Q: Open Keyboard Properties applet (main.cpl).
+   A: msconfig /kb | </think> | | msconfig /kb
+#878 [cmd-gui] Q: Open Bluetooth devices applet (bthprops.cpl) from Run.
+   A: bthprops.cpl
+#880 [cmd-gui] Q: Open Advanced System Settings from the Run dialog.
+   A: msinfo32
+#881 [cmd-gui] Q: Open Printers folder from cmd (control printers).
+   A: printui.exe /t
+#883 [cmd-gui] Q: Open the Windows Settings page "display" from the Run dialog.
+   A: settings:display
+#884 [cmd-gui] Q: Open the Windows Settings page "network-wifi" from the Run dialog.
+   A: settings:network-wifi | </think>
+#887 [cmd-gui] Q: Open the Windows Settings page "bluetooth" from the Run dialog.
+   A: settings:bluetooth | </think>
+#888 [cmd-gui] Q: Open the Windows Settings page "notifications" from the Run dialog.
+   A: settings:notifications
+#890 [cmd-gui] Q: Open the Windows Settings page "windowsdefender" from the Run dialog.
+   A: control msc | </think>
+#891 [cmd-gui] Q: Open the Windows Settings page "sound" from the Run dialog.
+   A: run sound
+#892 [cmd-gui] Q: Open the Windows Settings page "powersleep" from the Run dialog.
+   A: powercfg -setacvalueindex 00000000-0000-0000-0000-000000000000 0c52b8d3-7d8d-4768-a1a6-6e0a3c9c6c1d 0 0
+#929 [powershell-core] Q: Show help for the Get-ChildItem cmdlet in PowerShell.
+   A: Get-ChildItem -Help
+#931 [powershell-core] Q: Show concise help for Get-Service using Get-Help -Examples.
+   A: Get-Service -Help -Examples
+#942 [powershell-core] Q: Append text to C:\Temp\log.txt using Out-File -Append in PowerShell.
+   A: Add-Content C:\Temp\log.txt "Your message here"
+#953 [powershell-core] Q: Create a hashtable with Name and Value keys in PowerShell.
+   A: $hashtable = @{ Name = "John"; Value = "Doe" }
+#954 [powershell-core] Q: Create an array of the numbers 1 to 5 in PowerShell.
+   A: $numbers = 1..5 | </think>
+#960 [powershell-core] Q: Split a string by comma in PowerShell.
+   A: $items = "apple,banana,cherry"; $items -split ","
+#963 [powershell-core] Q: Format numbers to two decimal places in PowerShell.
+   A: [0]::Format($number, "0.00")
+#966 [powershell-core] Q: Set a variable to the value 42 in PowerShell.
+   A: $var = 42
+#967 [powershell-core] Q: Check if a variable is null in PowerShell.
+   A: $null -eq $variable
+#968 [powershell-core] Q: Show all variables in the current session using Get-Variable.
+   A: Get-Variable
+#988 [concepts] Q: What does Windows Event ID 4720 mean? Answer in one short line.
+   A: The user logged on.
+#989 [concepts] Q: What does Windows Event ID 4740 mean? Answer in one short line.
+   A: A user was added to a local group.
+#990 [concepts] Q: What does Windows Event ID 4767 mean? Answer in one short line.
+   A: The user logged on.
+#991 [concepts] Q: What does Windows Event ID 7045 mean? Answer in one short line.
+   A: The user attempted to log on locally.
+#992 [concepts] Q: What does Windows Event ID 7031 mean? Answer in one short line.
+   A: The Windows Event ID 7031 indicates that the Windows Update service has started.
+#993 [concepts] Q: What does Windows Event ID 7034 mean? Answer in one short line.
+   A: The Windows Event ID 7034 indicates that the Windows Update service has started.
+#994 [concepts] Q: What does Windows Event ID 1074 mean? Answer in one short line.
+   A: The user is shutting down the system.
+#995 [concepts] Q: What does Windows Event ID 6005 mean? Answer in one short line.
+   A: The Windows Event ID 6005 indicates that the Windows Event Log service has started.
+#996 [concepts] Q: What does Windows Event ID 6006 mean? Answer in one short line.
+   A: The application has been terminated.
+#997 [concepts] Q: What does Windows Event ID 41 mean? Answer in one short line.
+   A: The system shutdown.
+#998 [concepts] Q: What does Windows Event ID 1001 mean? Answer in one short line.
+   A: The Windows Event ID 1001 indicates that the Windows Update service has started.
+#999 [concepts] Q: What does Windows Event ID 1102 mean? Answer in one short line.
+   A: The Windows Event ID 1102 indicates that the Windows Update service has completed a successful update.
+#1000 [concepts] Q: What does Windows Event ID 104 mean? Answer in one short line.
+   A: The Windows Event ID 104 indicates that the system has detected a hardware failure, specifically a disk drive failure.
+#1001 [concepts] Q: What does Windows blue-screen stop code 0x0000007B mean? Answer in one short line.
+   A: Incompatible operating system version or missing/incorrect driver files.
+#1002 [concepts] Q: What does Windows blue-screen stop code 0x00000050 mean? Answer in one short line.
+   A: The STOP code 0x00000050 (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thread that the system did not handle.
+#1003 [concepts] Q: What does Windows blue-screen stop code 0x0000007E mean? Answer in one short line.
+   A: INACCESSIBLE_BOOT_DEVICE
+#1004 [concepts] Q: What does Windows blue-screen stop code 0x000000D1 mean? Answer in one short line.
+   A: The Windows stop code 0x000000D1 (SYSTEM_SERVICE_EXCEPTION) indicates a critical error in a system service or driver, often caused by a faulty driver, corrupted system files, or hardware issues.
+#1005 [concepts] Q: What does Windows blue-screen stop code 0x0000003B mean? Answer in one short line.
+   A: The 0x0000003B stop code indicates a "BAD_POOL_TAG" error, typically caused by a driver or system process writing to the wrong memory location.
+#1006 [concepts] Q: What does Windows blue-screen stop code 0x0000000A mean? Answer in one short line.
+   A: The STOP code 0x0000000A (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thread that the system did not handle.
+#1007 [concepts] Q: What does Windows blue-screen stop code 0xC000021A mean? Answer in one short line.
+   A: STATUS_INVALID_PARAMETER
+#1008 [concepts] Q: What does Windows blue-screen stop code 0x000000EF mean? Answer in one short line.
+   A: The Windows stop code 0x000000EF (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thread that the system did not handle.
+#1009 [concepts] Q: What does Windows blue-screen stop code 0x000000F4 mean? Answer in one short line.
+   A: The 0x000000F4 stop code indicates a memory management error, typically caused by a faulty driver or hardware memory issue.
+#1010 [concepts] Q: What does Windows blue-screen stop code 0x00000133 mean? Answer in one short line.
+   A: The stop code 0x00000133 indicates a "SYSTEM_SERVICE_EXCEPTION," typically caused by a driver or system service error.
+#1011 [concepts] Q: What does Windows blue-screen stop code 0x00000116 mean? Answer in one short line.
+   A: The 0x00000116 stop code indicates a "SYSTEM_SERVICE_EXCEPTION," typically caused by a driver or system service error.
+#1012 [concepts] Q: What does Windows blue-screen stop code 0x00000024 mean? Answer in one short line.
+   A: The Windows stop code 0x00000024 (SYSTEM_SERVICE_EXCEPTION) indicates a critical error in a system service or driver, often caused by a faulty driver, corrupted system files, or hardware issues.
+#1013 [concepts] Q: What does Windows blue-screen stop code 0x000000ED mean? Answer in one short line.
+   A: The STOP code 0x000000ED (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thread that the system could not handle, often caused by a faulty driver or hardware issue.
+#1014 [concepts] Q: What does Windows blue-screen stop code 0x0000009F mean? Answer in one short line.
+   A: The stop code 0x0000009F (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thread and was not handled by the system.
+#1015 [concepts] Q: What does Windows blue-screen stop code 0x000000BE mean? Answer in one short line.
+   A: The Windows stop code 0x000000BE (SYSTEM_SERVICE_EXCEPTION) indicates a critical error in a system service or driver, often caused by a faulty driver, corrupted system files, or hardware issues.
+#1209 [process-services] Q: Set the startup type of the service WinDefend to Manual using PowerShell.
+   A: Start-Service -Name WinDefend -StartupType Manual
+#1212 [process-services] Q: Set the startup type of the service CryptSvc to Manual using PowerShell.
+   A: Start-Service -Name CryptSvc -StartupType Manual
+#1213 [process-services] Q: Set the startup type of the service Netlogon to Manual using PowerShell.
+   A: Start-Service -Name Netlogon -StartupType Manual
+#1214 [process-services] Q: Set the startup type of the service RpcSs to Manual using PowerShell.
+   A: Start-Service -Name RpcSs -StartupType Manual
+#1219 [system-admin] Q: Install WinRAR using winget.
+   A: winget install 7zip.7zipRar
+#1229 [system-admin] Q: Install OpenJDK using winget.
+   A: winget install Adoptium.OpenJ17
+#1231 [system-admin] Q: Install Go programming language using winget.
+   A: winget install go
+#1287 [security] Q: Disable the local user account mike using PowerShell.
+   A: Remove-Item "C:\Users\mike" -Force
+#1289 [security] Q: Disable the local user account nina using PowerShell.
+   A: net user nina /active:off
+#1297 [security] Q: Disable the local user account tom using PowerShell.
+   A: Remove-Item "C:\Users\tom" -Force
+#1299 [security] Q: Disable the local user account umar using PowerShell.
+   A: Remove-LocalUser -Name umar
+#1365 [system-admin] Q: Install Android Studio using winget.
+   A: winget install Android.Studio

@@ -1,0 +1,190 @@
+[  1/190] PASS 1 FAIL 0 | 0.5% | #18 PASS [files] Show all files in C:\Logs including hidden ones using PowerShell.
+[  2/190] PASS 2 FAIL 0 | 1.1% | #74 PASS [files] Move C:\Logs\app2.log to D:\Archive\moved2.log using PowerShell.
+[  3/190] PASS 3 FAIL 0 | 1.6% | #73 PASS [files] Move C:\Logs\app1.log to D:\Archive\moved1.log using PowerShell.
+[  4/190] PASS 4 FAIL 0 | 2.1% | #75 PASS [files] Move C:\Temp\notes.txt to D:\Archive\moved3.txt using PowerShell.
+[  5/190] PASS 5 FAIL 0 | 2.6% | #76 PASS [files] Move C:\Temp\data.csv to D:\Archive\moved4.csv using PowerShell.
+[  6/190] PASS 6 FAIL 0 | 3.2% | #78 PASS [files] Move D:\Data\export.csv to D:\Archive\moved6.csv using PowerShell.
+[  7/190] PASS 7 FAIL 0 | 3.7% | #79 PASS [files] Move C:\Reports\q1.xlsx to D:\Archive\moved7.xlsx using PowerShell.
+[  8/190] PASS 8 FAIL 0 | 4.2% | #77 PASS [files] Move D:\Data\report1.docx to D:\Archive\moved5.docx using PowerShell.
+[  9/190] PASS 9 FAIL 0 | 4.7% | #80 PASS [files] Move D:\Projects\source.zip to D:\Archive\moved8.zip using PowerShell.
+[ 10/190] PASS 10 FAIL 0 | 5.3% | #139 PASS [files] Get the MD5 hash of C:\Logs\app1.log using PowerShell.
+[ 11/190] PASS 11 FAIL 0 | 5.8% | #138 PASS [files] Get the SHA256 hash of C:\Temp\notes.txt using PowerShell.
+[ 12/190] PASS 12 FAIL 0 | 6.3% | #137 PASS [files] Get the SHA256 hash of C:\Logs\app1.log using PowerShell.
+[ 13/190] PASS 13 FAIL 0 | 6.8% | #140 PASS [files] Get the MD5 hash of C:\Temp\notes.txt using PowerShell.
+[ 14/190] PASS 14 FAIL 0 | 7.4% | #141 PASS [files] Get the SHA1 hash of C:\Logs\app1.log using PowerShell.
+[ 15/190] PASS 15 FAIL 0 | 7.9% | #143 PASS [files] Get the SHA384 hash of C:\Logs\app1.log using PowerShell.
+[ 16/190] PASS 16 FAIL 0 | 8.4% | #176 PASS [files] Extract the zip file C:\Logs\logs.zip into C:\Logs using PowerShell.
+[ 17/190] PASS 17 FAIL 0 | 8.9% | #177 PASS [files] Extract the zip file D:\Backup\data.zip into D:\Backup using PowerShell.
+[ 18/190] PASS 18 FAIL 0 | 9.5% | #183 PASS [files] Empty (clear) the contents of the file C:\Temp\notes.txt.bak without deleti
+[ 19/190] PASS 19 FAIL 0 | 10.0% | #179 PASS [files] Extract the zip file C:\Reports\reports.zip into C:\Reports using PowerShel
+[ 20/190] PASS 20 FAIL 0 | 10.5% | #185 PASS [files] Write the text "hello world" to a new file C:\Temp\test1.txt using PowerShe
+[ 21/190] PASS 21 FAIL 0 | 11.1% | #186 PASS [files] Write the text "hello world" to a new file C:\Temp\test2.txt using PowerShe
+[ 22/190] PASS 22 FAIL 0 | 11.6% | #187 PASS [files] Write the text "hello world" to a new file C:\Temp\test3.txt using PowerShe
+[ 23/190] PASS 23 FAIL 0 | 12.1% | #188 PASS [files] Write the text "hello world" to a new file C:\Temp\test4.txt using PowerShe
+[ 24/190] PASS 24 FAIL 0 | 12.6% | #199 PASS [process-services] List the top 4 processes by CPU time in PowerShell.
+[ 25/190] PASS 25 FAIL 0 | 13.2% | #200 PASS [process-services] List the top 6 processes by CPU time in PowerShell.
+[ 26/190] PASS 26 FAIL 0 | 13.7% | #203 PASS [process-services] List the top 12 processes by CPU time in PowerShell.
+[ 27/190] PASS 27 FAIL 0 | 14.2% | #204 PASS [process-services] List the top 16 processes by CPU time in PowerShell.
+[ 28/190] PASS 28 FAIL 0 | 14.7% | #205 PASS [process-services] List the top 20 processes by CPU time in PowerShell.
+[ 29/190] PASS 29 FAIL 0 | 15.3% | #206 PASS [process-services] List the top 25 processes by CPU time in PowerShell.
+[ 30/190] PASS 30 FAIL 0 | 15.8% | #232 PASS [process-services] Start the Windows program explorer from PowerShell.
+[ 31/190] PASS 30 FAIL 1 | 16.3% | #225 FAIL [process-services] Check whether the process explorer is currently running using PowerShell. :: Get-Process | Where-Object {$_.ProcessName -eq "Process Explorer"}
+[ 32/190] PASS 31 FAIL 1 | 16.8% | #233 PASS [process-services] List the running Windows services in PowerShell.
+[ 33/190] PASS 32 FAIL 1 | 17.4% | #235 PASS [process-services] List the running Windows services in PowerShell.
+[ 34/190] PASS 33 FAIL 1 | 17.9% | #243 PASS [process-services] Find the Windows service whose name or display name contains "print spooler
+[ 35/190] PASS 34 FAIL 1 | 18.4% | #274 PASS [process-services] Set the startup type of the service Spooler to Disabled using PowerShell.
+[ 36/190] PASS 35 FAIL 1 | 18.9% | #275 PASS [process-services] Set the startup type of the service Spooler to Manual using PowerShell.
+[ 37/190] PASS 36 FAIL 1 | 19.5% | #276 PASS [process-services] Set the startup type of the service Spooler to Automatic using PowerShell.
+[ 38/190] PASS 37 FAIL 1 | 20.0% | #279 PASS [process-services] Set the startup type of the service wuauserv to Automatic using PowerShell.
+[ 39/190] PASS 38 FAIL 1 | 20.5% | #283 PASS [process-services] Set the startup type of the service BITS to Disabled using PowerShell.
+[ 40/190] PASS 39 FAIL 1 | 21.1% | #282 PASS [process-services] Set the startup type of the service Dnscache to Automatic using PowerShell.
+[ 41/190] PASS 40 FAIL 1 | 21.6% | #281 PASS [process-services] Set the startup type of the service Dnscache to Manual using PowerShell.
+[ 42/190] PASS 41 FAIL 1 | 22.1% | #327 PASS [storage] List all partitions on all disks in PowerShell.
+[ 43/190] PASS 42 FAIL 1 | 22.6% | #328 PASS [storage] Show partition drive letters and sizes in PowerShell.
+[ 44/190] PASS 43 FAIL 1 | 23.2% | #324 PASS [storage] Show disk number, size and partition style in PowerShell.
+[ 45/190] PASS 43 FAIL 2 | 23.7% | #346 FAIL [storage] Run chkdsk on drive D: scanning without fixing (read-only scan). :: chkdsk D: /f /r
+[ 46/190] PASS 43 FAIL 3 | 24.2% | #350 FAIL [storage] Optimize/retrim an SSD volume C: using PowerShell. :: Optimize-Volume -DriveLetter C -ReTrim
+[ 47/190] PASS 44 FAIL 3 | 24.7% | #360 PASS [storage] Initialize a new raw disk number 2 using PowerShell.
+[ 48/190] PASS 45 FAIL 3 | 25.3% | #359 PASS [storage] Clear all data from disk number 1 using PowerShell.
+[ 49/190] PASS 46 FAIL 3 | 25.8% | #363 PASS [storage] Check BitLocker status of all volumes in PowerShell.
+[ 50/190] PASS 47 FAIL 3 | 26.3% | #368 PASS [storage] Suspend BitLocker protection on drive C: using PowerShell.
+[ 51/190] PASS 48 FAIL 3 | 26.8% | #372 PASS [storage] Suspend BitLocker protection on drive D: using PowerShell.
+[ 52/190] PASS 49 FAIL 3 | 27.4% | #370 PASS [storage] Unlock the BitLocker-protected drive C: using PowerShell.
+[ 53/190] PASS 50 FAIL 3 | 27.9% | #374 PASS [storage] Unlock the BitLocker-protected drive D: using PowerShell.
+[ 54/190] PASS 50 FAIL 4 | 28.4% | #373 FAIL [storage] Lock the BitLocker-protected drive D: using PowerShell. :: Get-Volume D | Set-BitLockerVolume -LockVolume
+[ 55/190] PASS 51 FAIL 4 | 28.9% | #317 PASS [storage] Show all logical disks and free space using WMI/CIM.
+[ 56/190] PASS 51 FAIL 5 | 29.5% | #369 FAIL [storage] Lock the BitLocker-protected drive C: using PowerShell. :: Get-Volume -DriveLetter C | Set-BitLockerVolume -HasRecoveryKey $true -RecoveryKey (Get-BitLockerKeyStore -Volume (Get-V
+[ 57/190] PASS 52 FAIL 5 | 30.0% | #381 PASS [storage] List all VHD files attached to the system using PowerShell.
+[ 58/190] PASS 53 FAIL 5 | 30.5% | #376 PASS [storage] Create a new dynamically expanding VHDX file C:\VMs\disk20.vhdx with size 2
+[ 59/190] PASS 54 FAIL 5 | 31.1% | #377 PASS [storage] Create a new dynamically expanding VHDX file C:\VMs\disk50.vhdx with size 5
+[ 60/190] PASS 55 FAIL 5 | 31.6% | #379 PASS [storage] Dismount the VHDX file D:\VMs\disk.vhdx using PowerShell.
+[ 61/190] PASS 56 FAIL 5 | 32.1% | #391 PASS [network] Flush the Windows DNS cache using PowerShell.
+[ 62/190] PASS 57 FAIL 5 | 32.6% | #396 PASS [network] Resolve the IP address of example.com from Windows cmd.
+[ 63/190] PASS 58 FAIL 5 | 33.2% | #393 PASS [network] Show the DNS resolver cache using ipconfig.
+[ 64/190] PASS 59 FAIL 5 | 33.7% | #400 PASS [network] Resolve the IP address of microsoft.com from Windows cmd.
+[ 65/190] PASS 60 FAIL 5 | 34.2% | #404 PASS [network] Resolve the IP address of openai.com from Windows cmd.
+[ 66/190] PASS 61 FAIL 5 | 34.7% | #456 PASS [network] Display the ARP entries in PowerShell.
+[ 67/190] PASS 61 FAIL 6 | 35.3% | #408 FAIL [network] Resolve the IP address of localhost from Windows cmd. :: ping 127.0.0.1
+[ 68/190] PASS 62 FAIL 6 | 35.8% | #465 PASS [network] Enable the network adapter named "Ethernet" using PowerShell.
+[ 69/190] PASS 63 FAIL 6 | 36.3% | #462 PASS [network] Enable the network adapter named "Wi-Fi" using PowerShell.
+[ 70/190] PASS 64 FAIL 6 | 36.8% | #466 PASS [network] Disable the network adapter named "Ethernet" using PowerShell.
+[ 71/190] PASS 65 FAIL 6 | 37.4% | #470 PASS [network] Switch the interface named Ethernet back to automatic DHCP IP assignment in
+[ 72/190] PASS 66 FAIL 6 | 37.9% | #483 PASS [network] Check whether the Windows Firewall is enabled in PowerShell.
+[ 73/190] PASS 67 FAIL 6 | 38.4% | #469 PASS [network] Set DNS servers 8.8.8.8 and 8.8.4.4 on the interface named Ethernet in Powe
+[ 74/190] PASS 68 FAIL 6 | 38.9% | #472 PASS [network] Set DNS servers 8.8.8.8 and 8.8.4.4 on the interface named Wi-Fi in PowerSh
+[ 75/190] PASS 69 FAIL 6 | 39.5% | #486 PASS [network] Disable the Windows Firewall for all profiles using PowerShell.
+[ 76/190] PASS 70 FAIL 6 | 40.0% | #487 PASS [network] Turn on the firewall for the Private profile using PowerShell.
+[ 77/190] PASS 71 FAIL 6 | 40.5% | #488 PASS [network] Turn off the firewall for the Public profile using PowerShell.
+[ 78/190] PASS 72 FAIL 6 | 41.1% | #497 PASS [network] Remove the Windows Firewall rule named "RDP" using PowerShell.
+[ 79/190] PASS 73 FAIL 6 | 41.6% | #519 PASS [network] Show the DNS servers configured on this PC using PowerShell.
+[ 80/190] PASS 74 FAIL 6 | 42.1% | #499 PASS [network] Remove the Windows Firewall rule named "SMB" using PowerShell.
+[ 81/190] PASS 75 FAIL 6 | 42.6% | #571 PASS [monitoring] Show how long Windows has been running using CIM.
+[ 82/190] PASS 75 FAIL 7 | 43.2% | #520 FAIL [network] Show the default gateway using PowerShell. :: Get-NetRoute -DestinationPrefix "0.0.0.0/0" | Select-Object NextHop
+[ 83/190] PASS 76 FAIL 7 | 43.7% | #569 PASS [monitoring] Show system uptime in days in PowerShell.
+[ 84/190] PASS 77 FAIL 7 | 44.2% | #585 PASS [security] Disable the local user account alice using PowerShell.
+[ 85/190] PASS 78 FAIL 7 | 44.7% | #582 PASS [security] Disable the local user account testuser using PowerShell.
+[ 86/190] PASS 79 FAIL 7 | 45.3% | #588 PASS [security] Disable the local user account bob using PowerShell.
+[ 87/190] PASS 80 FAIL 7 | 45.8% | #658 PASS [security] Update Microsoft Defender antivirus signatures using PowerShell.
+[ 88/190] PASS 81 FAIL 7 | 46.3% | #655 PASS [security] Check if real-time protection is enabled in Defender.
+[ 89/190] PASS 82 FAIL 7 | 46.8% | #659 PASS [security] Add the folder C:\Temp to Microsoft Defender exclusions in PowerShell.
+[ 90/190] PASS 83 FAIL 7 | 47.4% | #570 PASS [monitoring] Show the last Windows boot time in PowerShell.
+[ 91/190] PASS 84 FAIL 7 | 47.9% | #663 PASS [security] Set the PowerShell execution policy to RemoteSigned for the current user.
+[ 92/190] PASS 85 FAIL 7 | 48.4% | #698 PASS [system-admin] List PnP devices with problems/errors in PowerShell.
+[ 93/190] PASS 86 FAIL 7 | 48.9% | #685 PASS [system-admin] List installed Windows updates/hotfixes in PowerShell.
+[ 94/190] PASS 87 FAIL 7 | 49.5% | #727 PASS [system-admin] Open Computer Management from Run.
+[ 95/190] PASS 88 FAIL 7 | 50.0% | #686 PASS [system-admin] Show the most recent 10 installed hotfixes in PowerShell.
+[ 96/190] PASS 89 FAIL 7 | 50.5% | #733 PASS [system-admin] Open System Properties from Run.
+[ 97/190] PASS 90 FAIL 7 | 51.1% | #712 PASS [system-admin] Show the GPU driver version in PowerShell.
+[ 98/190] PASS 91 FAIL 7 | 51.6% | #735 PASS [system-admin] Open Power Options from Run.
+[ 99/190] PASS 92 FAIL 7 | 52.1% | #737 PASS [system-admin] Open Internet Properties control panel applet.
+[100/190] PASS 93 FAIL 7 | 52.6% | #754 PASS [recovery] Enable the Windows Recovery Environment using reagentc.
+[101/190] PASS 94 FAIL 7 | 53.2% | #762 PASS [recovery] List available System Restore points in PowerShell.
+[102/190] PASS 95 FAIL 7 | 53.7% | #759 PASS [recovery] Create a System Restore point named "Before Update" using PowerShell with t
+[103/190] PASS 95 FAIL 8 | 54.2% | #760 FAIL [recovery] Create a System Restore point named "Before Driver Install" using PowerShel :: Start-ComputerRestore -RestorePointType DEVICE_INSTALL -Description "Before Driver Install"
+[104/190] PASS 95 FAIL 9 | 54.7% | #761 FAIL [recovery] Create a System Restore point named "Clean State" using PowerShell with typ :: Start-ComputerRestore -RestorePointType APPLICATION_INSTALL -Description "Clean State"
+[105/190] PASS 96 FAIL 9 | 55.3% | #763 PASS [recovery] Enable System Protection/System Restore on drive C: using PowerShell.
+[106/190] PASS 96 FAIL 10 | 55.8% | #766 FAIL [recovery] Open System Protection settings from the Run dialog. :: sysdm.cpl
+[107/190] PASS 96 FAIL 11 | 56.3% | #764 FAIL [recovery] Restore the computer to restore point sequence number 12 using PowerShell. :: Start-ComputerRestore -RestorePoint 12
+[108/190] PASS 96 FAIL 12 | 56.8% | #774 FAIL [recovery] Show the Windows setup/repair log file path for DISM. :: C:\Windows\Logs\CBS\CBS.log
+[109/190] PASS 96 FAIL 13 | 57.4% | #778 FAIL [recovery] Show installed optional features using DISM /Get-Features. :: Get-WindowsOptionalFeature -Online -Format List
+[110/190] PASS 97 FAIL 13 | 57.9% | #782 PASS [sysinfo] Show the OS install date in PowerShell.
+[111/190] PASS 98 FAIL 13 | 58.4% | #783 PASS [sysinfo] Show total physical memory using Win32_ComputerSystem.
+[112/190] PASS 99 FAIL 13 | 58.9% | #784 PASS [sysinfo] Show the computer manufacturer and model using PowerShell.
+[113/190] PASS 100 FAIL 13 | 59.5% | #785 PASS [sysinfo] Show the BIOS serial number in PowerShell.
+[114/190] PASS 101 FAIL 13 | 60.0% | #786 PASS [sysinfo] Show the BIOS version in PowerShell.
+[115/190] PASS 102 FAIL 13 | 60.5% | #787 PASS [sysinfo] Show the CPU name and core count in PowerShell.
+[116/190] PASS 103 FAIL 13 | 61.1% | #795 PASS [sysinfo] Show the computer hostname from cmd.
+[117/190] PASS 104 FAIL 13 | 61.6% | #789 PASS [sysinfo] List installed RAM modules with capacity and speed in PowerShell.
+[118/190] PASS 105 FAIL 13 | 62.1% | #788 PASS [sysinfo] Show the CPU architecture and manufacturer using Win32_Processor.
+[119/190] PASS 106 FAIL 13 | 62.6% | #808 PASS [sysinfo] Show the current time zone in PowerShell.
+[120/190] PASS 107 FAIL 13 | 63.2% | #809 PASS [sysinfo] Set the Windows time zone to UTC in PowerShell.
+[121/190] PASS 108 FAIL 13 | 63.7% | #823 PASS [sysinfo] Which WMI/CIM class gives the computer manufacturer and model? Reply with t
+[122/190] PASS 109 FAIL 13 | 64.2% | #827 PASS [sysinfo] Which WMI/CIM class gives scheduled jobs? Reply with the class name only.
+[123/190] PASS 110 FAIL 13 | 64.7% | #829 PASS [sysinfo] Which WMI/CIM class gives installed drivers? Reply with the class name only
+[124/190] PASS 110 FAIL 14 | 65.3% | #800 FAIL [sysinfo] Show the .NET Framework versions installed on Windows. :: Get-ItemProperty HKLM:\SOFTWARE\Microsoft\.NETFramework -Name Version | Select-Object Name, Version
+[125/190] PASS 111 FAIL 14 | 65.8% | #851 PASS [cmd-gui] Show the hostname from cmd.
+[126/190] PASS 112 FAIL 14 | 66.3% | #792 PASS [sysinfo] List all logical disks and free space using WMI.
+[127/190] PASS 112 FAIL 15 | 66.8% | #861 FAIL [cmd-gui] Show the current directory from cmd. :: pwd
+[128/190] PASS 112 FAIL 16 | 67.4% | #868 FAIL [cmd-gui] Open Network Connections (ncpa.cpl) from Run. :: netplwz
+[129/190] PASS 113 FAIL 16 | 67.9% | #874 PASS [cmd-gui] Open Keyboard Properties applet (main.cpl).
+[130/190] PASS 114 FAIL 16 | 68.4% | #878 PASS [cmd-gui] Open Bluetooth devices applet (bthprops.cpl) from Run.
+[131/190] PASS 115 FAIL 16 | 68.9% | #881 PASS [cmd-gui] Open Printers folder from cmd (control printers).
+[132/190] PASS 116 FAIL 16 | 69.5% | #849 PASS [cmd-gui] Show the volume name and serial number of drive C: from cmd.
+[133/190] PASS 116 FAIL 17 | 70.0% | #880 FAIL [cmd-gui] Open Advanced System Settings from the Run dialog. :: SystemPropertiesAdvanced.exe
+[134/190] PASS 117 FAIL 17 | 70.5% | #883 PASS [cmd-gui] Open the Windows Settings page "display" from the Run dialog.
+[135/190] PASS 117 FAIL 18 | 71.1% | #884 FAIL [cmd-gui] Open the Windows Settings page "network-wifi" from the Run dialog. :: netsh wlan show interfaces
+[136/190] PASS 117 FAIL 19 | 71.6% | #887 FAIL [cmd-gui] Open the Windows Settings page "bluetooth" from the Run dialog. :: settings:bluetooth
+[137/190] PASS 117 FAIL 20 | 72.1% | #888 FAIL [cmd-gui] Open the Windows Settings page "notifications" from the Run dialog. :: settings:notifications
+[138/190] PASS 118 FAIL 20 | 72.6% | #890 PASS [cmd-gui] Open the Windows Settings page "windowsdefender" from the Run dialog.
+[139/190] PASS 118 FAIL 21 | 73.2% | #892 FAIL [cmd-gui] Open the Windows Settings page "powersleep" from the Run dialog. :: ms-settings:power
+[140/190] PASS 118 FAIL 22 | 73.7% | #891 FAIL [cmd-gui] Open the Windows Settings page "sound" from the Run dialog. :: mmsys.cpl
+[141/190] PASS 119 FAIL 22 | 74.2% | #929 PASS [powershell-core] Show help for the Get-ChildItem cmdlet in PowerShell.
+[142/190] PASS 120 FAIL 22 | 74.7% | #931 PASS [powershell-core] Show concise help for Get-Service using Get-Help -Examples.
+[143/190] PASS 121 FAIL 22 | 75.3% | #954 PASS [powershell-core] Create an array of the numbers 1 to 5 in PowerShell.
+[144/190] PASS 122 FAIL 22 | 75.8% | #953 PASS [powershell-core] Create a hashtable with Name and Value keys in PowerShell.
+[145/190] PASS 123 FAIL 22 | 76.3% | #942 PASS [powershell-core] Append text to C:\Temp\log.txt using Out-File -Append in PowerShell.
+[146/190] PASS 124 FAIL 22 | 76.8% | #960 PASS [powershell-core] Split a string by comma in PowerShell.
+[147/190] PASS 125 FAIL 22 | 77.4% | #966 PASS [powershell-core] Set a variable to the value 42 in PowerShell.
+[148/190] PASS 126 FAIL 22 | 77.9% | #968 PASS [powershell-core] Show all variables in the current session using Get-Variable.
+[149/190] PASS 127 FAIL 22 | 78.4% | #967 PASS [powershell-core] Check if a variable is null in PowerShell.
+[150/190] PASS 127 FAIL 23 | 78.9% | #963 FAIL [powershell-core] Format numbers to two decimal places in PowerShell. :: $numbers = 1..5; $numbers | Format-Custom "0.00"
+[151/190] PASS 128 FAIL 23 | 79.5% | #988 PASS [concepts] What does Windows Event ID 4720 mean? Answer in one short line.
+[152/190] PASS 129 FAIL 23 | 80.0% | #989 PASS [concepts] What does Windows Event ID 4740 mean? Answer in one short line.
+[153/190] PASS 130 FAIL 23 | 80.5% | #990 PASS [concepts] What does Windows Event ID 4767 mean? Answer in one short line.
+[154/190] PASS 131 FAIL 23 | 81.1% | #992 PASS [concepts] What does Windows Event ID 7031 mean? Answer in one short line.
+[155/190] PASS 132 FAIL 23 | 81.6% | #991 PASS [concepts] What does Windows Event ID 7045 mean? Answer in one short line.
+[156/190] PASS 133 FAIL 23 | 82.1% | #993 PASS [concepts] What does Windows Event ID 7034 mean? Answer in one short line.
+[157/190] PASS 134 FAIL 23 | 82.6% | #995 PASS [concepts] What does Windows Event ID 6005 mean? Answer in one short line.
+[158/190] PASS 135 FAIL 23 | 83.2% | #996 PASS [concepts] What does Windows Event ID 6006 mean? Answer in one short line.
+[159/190] PASS 136 FAIL 23 | 83.7% | #994 PASS [concepts] What does Windows Event ID 1074 mean? Answer in one short line.
+[160/190] PASS 137 FAIL 23 | 84.2% | #999 PASS [concepts] What does Windows Event ID 1102 mean? Answer in one short line.
+[161/190] PASS 138 FAIL 23 | 84.7% | #1000 PASS [concepts] What does Windows Event ID 104 mean? Answer in one short line.
+[162/190] PASS 139 FAIL 23 | 85.3% | #997 PASS [concepts] What does Windows Event ID 41 mean? Answer in one short line.
+[163/190] PASS 140 FAIL 23 | 85.8% | #998 PASS [concepts] What does Windows Event ID 1001 mean? Answer in one short line.
+[164/190] PASS 140 FAIL 24 | 86.3% | #1003 FAIL [concepts] What does Windows blue-screen stop code 0x0000007E mean? Answer in one shor :: A system thread raised an unhandled exception (often a driver).
+[165/190] PASS 140 FAIL 25 | 86.8% | #1001 FAIL [concepts] What does Windows blue-screen stop code 0x0000007B mean? Answer in one shor :: Windows cannot access the system partition at boot (storage driver/BIOS mode).
+[166/190] PASS 140 FAIL 26 | 87.4% | #1004 FAIL [concepts] What does Windows blue-screen stop code 0x000000D1 mean? Answer in one shor :: A kernel driver accessed pageable memory at high IRQL.
+[167/190] PASS 140 FAIL 27 | 87.9% | #1002 FAIL [concepts] What does Windows blue-screen stop code 0x00000050 mean? Answer in one shor :: Referenced memory could not be paged in (faulty driver or RAM).
+[168/190] PASS 140 FAIL 28 | 88.4% | #1008 FAIL [concepts] What does Windows blue-screen stop code 0x000000EF mean? Answer in one shor :: A critical system process exited unexpectedly.
+[169/190] PASS 140 FAIL 29 | 88.9% | #1005 FAIL [concepts] What does Windows blue-screen stop code 0x0000003B mean? Answer in one shor :: An exception occurred while executing a system service routine.
+[170/190] PASS 140 FAIL 30 | 89.5% | #1006 FAIL [concepts] What does Windows blue-screen stop code 0x0000000A mean? Answer in one shor :: Kernel process/driver accessed invalid memory at high IRQL.
+[171/190] PASS 141 FAIL 30 | 90.0% | #1007 PASS [concepts] What does Windows blue-screen stop code 0xC000021A mean? Answer in one shor
+[172/190] PASS 141 FAIL 31 | 90.5% | #1009 FAIL [concepts] What does Windows blue-screen stop code 0x000000F4 mean? Answer in one shor :: A critical system process or thread was terminated.
+[173/190] PASS 141 FAIL 32 | 91.1% | #1010 FAIL [concepts] What does Windows blue-screen stop code 0x00000133 mean? Answer in one shor :: A deferred procedure call ran too long (driver/firmware).
+[174/190] PASS 142 FAIL 32 | 91.6% | #1011 PASS [concepts] What does Windows blue-screen stop code 0x00000116 mean? Answer in one shor
+[175/190] PASS 142 FAIL 33 | 92.1% | #1013 FAIL [concepts] What does Windows blue-screen stop code 0x000000ED mean? Answer in one shor :: Windows cannot mount the boot volume.
+[176/190] PASS 143 FAIL 33 | 92.6% | #1012 PASS [concepts] What does Windows blue-screen stop code 0x00000024 mean? Answer in one shor
+[177/190] PASS 143 FAIL 34 | 93.2% | #1015 FAIL [concepts] What does Windows blue-screen stop code 0x000000BE mean? Answer in one shor :: A driver tried to write to read-only memory.
+[178/190] PASS 143 FAIL 35 | 93.7% | #1014 FAIL [concepts] What does Windows blue-screen stop code 0x0000009F mean? Answer in one shor :: A driver is stuck in an inconsistent power state (sleep/hibernate).
+[179/190] PASS 144 FAIL 35 | 94.2% | #1209 PASS [process-services] Set the startup type of the service WinDefend to Manual using PowerShell.
+[180/190] PASS 145 FAIL 35 | 94.7% | #1212 PASS [process-services] Set the startup type of the service CryptSvc to Manual using PowerShell.
+[181/190] PASS 146 FAIL 35 | 95.3% | #1213 PASS [process-services] Set the startup type of the service Netlogon to Manual using PowerShell.
+[182/190] PASS 147 FAIL 35 | 95.8% | #1214 PASS [process-services] Set the startup type of the service RpcSs to Manual using PowerShell.
+[183/190] PASS 147 FAIL 36 | 96.3% | #1219 FAIL [system-admin] Install WinRAR using winget. :: winget install 7zip.rr
+[184/190] PASS 147 FAIL 37 | 96.8% | #1231 FAIL [system-admin] Install Go programming language using winget. :: winget install Go
+[185/190] PASS 148 FAIL 37 | 97.4% | #1229 PASS [system-admin] Install OpenJDK using winget.
+[186/190] PASS 149 FAIL 37 | 97.9% | #1287 PASS [security] Disable the local user account mike using PowerShell.
+[187/190] PASS 150 FAIL 37 | 98.4% | #1297 PASS [security] Disable the local user account tom using PowerShell.
+[188/190] PASS 151 FAIL 37 | 98.9% | #1289 PASS [security] Disable the local user account nina using PowerShell.
+[189/190] PASS 152 FAIL 37 | 99.5% | #1365 PASS [system-admin] Install Android Studio using winget.
+[190/190] PASS 153 FAIL 37 | 100.0% | #1299 PASS [security] Disable the local user account umar using PowerShell.

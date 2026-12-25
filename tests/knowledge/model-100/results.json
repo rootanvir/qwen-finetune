@@ -1,0 +1,1042 @@
+{
+  "summary": {
+    "total": 100,
+    "pass": 85,
+    "fail": 15,
+    "elapsed_s": 258.4,
+    "by_cat": {
+      "win-ps": {
+        "total": 30,
+        "pass": 28,
+        "fail": 2
+      },
+      "win-admin": {
+        "total": 15,
+        "pass": 11,
+        "fail": 4
+      },
+      "network": {
+        "total": 15,
+        "pass": 12,
+        "fail": 3
+      },
+      "win-more": {
+        "total": 20,
+        "pass": 16,
+        "fail": 4
+      },
+      "linux": {
+        "total": 12,
+        "pass": 11,
+        "fail": 1
+      },
+      "macos": {
+        "total": 8,
+        "pass": 7,
+        "fail": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "cat": "win-ps",
+      "q": "How do I flush the Windows DNS cache? Give the exact command.",
+      "pass": true,
+      "answer": "ipconfig /flushdns",
+      "error": null,
+      "reasoning": 0,
+      "ms": 8984
+    },
+    {
+      "id": 2,
+      "cat": "win-ps",
+      "q": "Show my IP address configuration in Windows (command line).",
+      "pass": true,
+      "answer": "ipconfig /all",
+      "error": null,
+      "reasoning": 0,
+      "ms": 8482
+    },
+    {
+      "id": 3,
+      "cat": "win-ps",
+      "q": "List all listening TCP ports and their owning process IDs on Windows.",
+      "pass": true,
+      "answer": "netstat -ano | findstr :",
+      "error": null,
+      "reasoning": 0,
+      "ms": 12277
+    },
+    {
+      "id": 4,
+      "cat": "win-ps",
+      "q": "Show the Windows IP routing table.",
+      "pass": true,
+      "answer": "route print",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6950
+    },
+    {
+      "id": 5,
+      "cat": "win-ps",
+      "q": "Test whether google.com is reachable on TCP port 443 from Windows.",
+      "pass": true,
+      "answer": "telnet google.com 443",
+      "error": null,
+      "reasoning": 0,
+      "ms": 8397
+    },
+    {
+      "id": 6,
+      "cat": "win-ps",
+      "q": "Resolve the IP address of example.com from Windows.",
+      "pass": true,
+      "answer": "nslookup example.com",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5369
+    },
+    {
+      "id": 7,
+      "cat": "win-ps",
+      "q": "List the top 10 processes by memory usage in PowerShell.",
+      "pass": true,
+      "answer": "Get-Process | Sort-Object @{[int]([math]::Round($_.WorkingSet64/1MB,2))} -Descending | Select-Object -First 10 Name, @{Label=\"Memory (MB)\";Expression={$_.WorkingSet64/1MB}}\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 32973
+    },
+    {
+      "id": 8,
+      "cat": "win-ps",
+      "q": "List all running Windows services in PowerShell.",
+      "pass": true,
+      "answer": "Get-Service | Where-Object { $_.Status -eq 'Running' } | Select-Object Name, DisplayName, Status",
+      "error": null,
+      "reasoning": 0,
+      "ms": 13669
+    },
+    {
+      "id": 9,
+      "cat": "win-ps",
+      "q": "Restart the Windows Print Spooler service from PowerShell.",
+      "pass": true,
+      "answer": "Restart-Service spooler",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4460
+    },
+    {
+      "id": 10,
+      "cat": "win-ps",
+      "q": "Kill all notepad.exe processes using PowerShell.",
+      "pass": true,
+      "answer": "Get-Process notepad.exe | Stop-Process -Force",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6881
+    },
+    {
+      "id": 11,
+      "cat": "win-ps",
+      "q": "Show free disk space for all drives in PowerShell.",
+      "pass": true,
+      "answer": "Get-Volume | Format-Free\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4187
+    },
+    {
+      "id": 12,
+      "cat": "win-ps",
+      "q": "Get the last Windows boot time using PowerShell.",
+      "pass": false,
+      "answer": "Get-EventLog -LogName System -Source EventLog -Newest 1 | Select-Object TimeGenerated\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 14772
+    },
+    {
+      "id": 13,
+      "cat": "win-ps",
+      "q": "List installed Windows updates/hotfixes in PowerShell.",
+      "pass": true,
+      "answer": "Get-HotFix | Format-List *",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5970
+    },
+    {
+      "id": 14,
+      "cat": "win-ps",
+      "q": "Show full Windows system information in cmd.",
+      "pass": true,
+      "answer": "systeminfo",
+      "error": null,
+      "reasoning": 0,
+      "ms": 2288
+    },
+    {
+      "id": 15,
+      "cat": "win-ps",
+      "q": "Check which Windows version and build is installed (command or built-in tool).",
+      "pass": true,
+      "answer": "winver",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3183
+    },
+    {
+      "id": 16,
+      "cat": "win-ps",
+      "q": "Show the last 20 Error-level events from the System event log in PowerShell.",
+      "pass": true,
+      "answer": "Get-WinEvent -FilterHashtable @{LogName='System',Level=2} -MaxEvents 20 | Format-List\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 15432
+    },
+    {
+      "id": 17,
+      "cat": "win-ps",
+      "q": "List the files in the current directory using Windows cmd.",
+      "pass": true,
+      "answer": "dir",
+      "error": null,
+      "reasoning": 0,
+      "ms": 2358
+    },
+    {
+      "id": 18,
+      "cat": "win-ps",
+      "q": "Find all .log files recursively under C:\\Temp in PowerShell.",
+      "pass": true,
+      "answer": "Get-ChildItem -Path \"C:\\Temp\" -Filter *.log -Recurse",
+      "error": null,
+      "reasoning": 0,
+      "ms": 9691
+    },
+    {
+      "id": 19,
+      "cat": "win-ps",
+      "q": "Copy the folder C:\\Source to D:\\Backup recursively in PowerShell.",
+      "pass": true,
+      "answer": "Copy-Item -Path \"C:\\Source\" -Destination \"D:\\Backup\" -Recurse -Force",
+      "error": null,
+      "reasoning": 0,
+      "ms": 12705
+    },
+    {
+      "id": 20,
+      "cat": "win-ps",
+      "q": "Delete the folder C:\\Temp\\Old recursively with PowerShell.",
+      "pass": true,
+      "answer": "Remove-Item -Path \"C:\\Temp\\Old\" -Recurse -Force",
+      "error": null,
+      "reasoning": 0,
+      "ms": 12034
+    },
+    {
+      "id": 21,
+      "cat": "win-ps",
+      "q": "Create a new folder called C:\\Backup using cmd.",
+      "pass": true,
+      "answer": "mkdir C:\\Backup",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4302
+    },
+    {
+      "id": 22,
+      "cat": "win-ps",
+      "q": "List all environment variables in the current PowerShell session.",
+      "pass": true,
+      "answer": "Get-ChildItem Env: | Select-Object Name, Value\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 10061
+    },
+    {
+      "id": 23,
+      "cat": "win-ps",
+      "q": "Show the current PowerShell execution policy.",
+      "pass": true,
+      "answer": "Get-ExecutionPolicy\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4583
+    },
+    {
+      "id": 24,
+      "cat": "win-ps",
+      "q": "Set the PowerShell execution policy to RemoteSigned for the current user.",
+      "pass": true,
+      "answer": "Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 9611
+    },
+    {
+      "id": 25,
+      "cat": "win-ps",
+      "q": "List installed software using winget.",
+      "pass": true,
+      "answer": "winget list --all",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4291
+    },
+    {
+      "id": 26,
+      "cat": "win-ps",
+      "q": "Install 7-Zip using winget.",
+      "pass": true,
+      "answer": "winget install 7zip.7zip",
+      "error": null,
+      "reasoning": 0,
+      "ms": 7418
+    },
+    {
+      "id": 27,
+      "cat": "win-ps",
+      "q": "Show the amount of free physical memory in PowerShell.",
+      "pass": false,
+      "answer": "Get-Object | Select-Object @{Name=\"FreeMemory\";Expression={[math]::Round($_.Available - $_.Committed, 2)}} | Format-List",
+      "error": null,
+      "reasoning": 0,
+      "ms": 18269
+    },
+    {
+      "id": 28,
+      "cat": "win-ps",
+      "q": "List the top 5 processes by CPU time in PowerShell.",
+      "pass": true,
+      "answer": "Get-Process | Sort-Object CPU -Descending | Select-Object -First 5\n</think>\n\nGet-Process | Sort-Object CPU -Descending | Select-Object -First 5",
+      "error": null,
+      "reasoning": 0,
+      "ms": 19420
+    },
+    {
+      "id": 29,
+      "cat": "win-ps",
+      "q": "Show the status of all Windows Firewall profiles in PowerShell.",
+      "pass": true,
+      "answer": "Get-NetFirewallProfile | Format-List *",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6494
+    },
+    {
+      "id": 30,
+      "cat": "win-ps",
+      "q": "Create an inbound Windows Firewall rule allowing TCP port 8080 using PowerShell.",
+      "pass": true,
+      "answer": "New-NetFirewallRule -DisplayName \"HTTP-8080\" -Direction Inbound -Action Allow -Protocol TCP -LocalPort 8080 -Description \"Allow inbound TCP port 8080\"",
+      "error": null,
+      "reasoning": 0,
+      "ms": 25303
+    },
+    {
+      "id": 31,
+      "cat": "win-admin",
+      "q": "Run System File Checker to scan and repair Windows system files.",
+      "pass": true,
+      "answer": "sfc /scannow",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3781
+    },
+    {
+      "id": 32,
+      "cat": "win-admin",
+      "q": "Repair the Windows component store online using DISM.",
+      "pass": true,
+      "answer": "DISM /Online /Cleanup-Image /RestoreHealth",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6475
+    },
+    {
+      "id": 33,
+      "cat": "win-admin",
+      "q": "Check drive C: for file system errors and bad sectors with chkdsk.",
+      "pass": true,
+      "answer": "chkdsk C: /f\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6132
+    },
+    {
+      "id": 34,
+      "cat": "win-admin",
+      "q": "Show the health status of physical disks in PowerShell.",
+      "pass": true,
+      "answer": "Get-PhysicalDisk | Format-List",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6953
+    },
+    {
+      "id": 35,
+      "cat": "win-admin",
+      "q": "Check BitLocker status from an elevated command line.",
+      "pass": true,
+      "answer": "manage-bde -status",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4917
+    },
+    {
+      "id": 36,
+      "cat": "win-admin",
+      "q": "View the Windows Boot Configuration Data (boot entries) from cmd.",
+      "pass": true,
+      "answer": "bcdedit /list",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4189
+    },
+    {
+      "id": 37,
+      "cat": "win-admin",
+      "q": "Create a System Restore point named \"Before Test\" in PowerShell.",
+      "pass": false,
+      "answer": "Create-SystemRestorePoint -Description \"Before Test\"\nCreate-SystemRestorePoint -Description \"Before Test\"",
+      "error": null,
+      "reasoning": 0,
+      "ms": 15480
+    },
+    {
+      "id": 38,
+      "cat": "win-admin",
+      "q": "List available System Restore points in PowerShell.",
+      "pass": false,
+      "answer": "Get-SystemRestorePoint",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5305
+    },
+    {
+      "id": 39,
+      "cat": "win-admin",
+      "q": "Show the last 50 events from the Application event log in PowerShell.",
+      "pass": true,
+      "answer": "Get-EventLog -LogName Application -Newest 50 -After (Get-Date).AddHours(-1) | Format-List\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 16620
+    },
+    {
+      "id": 40,
+      "cat": "win-admin",
+      "q": "List all scheduled tasks in PowerShell.",
+      "pass": true,
+      "answer": "Get-ScheduledTask",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4111
+    },
+    {
+      "id": 41,
+      "cat": "win-admin",
+      "q": "Show programs that start automatically at login using WMI/CIM in PowerShell.",
+      "pass": true,
+      "answer": "Get-CimInstance Win32_StartupCommand | Select-Object Name, Path, Description",
+      "error": null,
+      "reasoning": 0,
+      "ms": 8606
+    },
+    {
+      "id": 42,
+      "cat": "win-admin",
+      "q": "Get the BIOS serial number in PowerShell.",
+      "pass": false,
+      "answer": "Get-ItemProperty -Path \"HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Video\\BIOS\" -Name \"SerialNumber\" | Select-Object -ExpandProperty SerialNumber\n</think>\n\nGet-ItemProperty -Path \"HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Video\\BIOS\" -Name \"SerialNumber\" | Select-Object -ExpandProperty SerialNumber",
+      "error": null,
+      "reasoning": 0,
+      "ms": 33600
+    },
+    {
+      "id": 43,
+      "cat": "win-admin",
+      "q": "List devices with problems/errors in PowerShell.",
+      "pass": false,
+      "answer": "Get-WmiObject Win32_LogicalDisk | Where-Object {$_.ErrorLevel -eq 1} | Select-Object DeviceID, FileSystem, VolumeSerialNumber, ErrorLevel, ErrorDescription",
+      "error": null,
+      "reasoning": 0,
+      "ms": 20970
+    },
+    {
+      "id": 44,
+      "cat": "win-admin",
+      "q": "List installed third-party drivers from cmd.",
+      "pass": true,
+      "answer": "driverquery /v",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3418
+    },
+    {
+      "id": 45,
+      "cat": "win-admin",
+      "q": "Reset the Windows Winsock catalog to fix network issues.",
+      "pass": true,
+      "answer": "netsh winsock reset",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4437
+    },
+    {
+      "id": 46,
+      "cat": "network",
+      "q": "Which command shows the process (PID) listening on local port 8080 on Windows?",
+      "pass": true,
+      "answer": "netstat -ano | findstr :8080",
+      "error": null,
+      "reasoning": 0,
+      "ms": 7453
+    },
+    {
+      "id": 47,
+      "cat": "network",
+      "q": "Display the Windows DNS resolver cache entries from cmd.",
+      "pass": true,
+      "answer": "ipconfig /displaydns",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3508
+    },
+    {
+      "id": 48,
+      "cat": "network",
+      "q": "Release and renew my IP address from cmd.",
+      "pass": true,
+      "answer": "ipconfig /release\nipconfig /renew",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5864
+    },
+    {
+      "id": 49,
+      "cat": "network",
+      "q": "Set a static IPv4 address 192.168.1.100/24 with gateway 192.168.1.1 on the interface named Ethernet using PowerShell.",
+      "pass": true,
+      "answer": "New-NetIPAddress -InterfaceAlias Ethernet -IPAddress 192.168.1.100 -PrefixLength 24 -DefaultGateway 192.168.1.1 -Confirm:$false",
+      "error": null,
+      "reasoning": 0,
+      "ms": 19993
+    },
+    {
+      "id": 50,
+      "cat": "network",
+      "q": "Set DNS servers to 8.8.8.8 and 8.8.4.4 on the adapter named Ethernet in PowerShell.",
+      "pass": false,
+      "answer": "Set-ItemProperty -Path 'HKLM:\\SYSTEM\\CurrentControlSet\\Services\\Dnscache\\Parameters' -Name 'Server' -Value '8.8.8.8,8.8.4.4' -Force\nnetsh interface ip set interface \"Ethernet\" dns=8.8.8.8,8.8.4.4\nipconfig /flushdns",
+      "error": null,
+      "reasoning": 0,
+      "ms": 36898
+    },
+    {
+      "id": 51,
+      "cat": "network",
+      "q": "Enable the Wi-Fi network adapter from PowerShell.",
+      "pass": false,
+      "answer": "netsh wlan set hostednetwork mode=allow SSID=YourNetworkName key=YourPassword storage=active\nnetsh wlan start hostednetwork",
+      "error": null,
+      "reasoning": 0,
+      "ms": 12024
+    },
+    {
+      "id": 52,
+      "cat": "network",
+      "q": "List saved Wi-Fi profiles on Windows.",
+      "pass": true,
+      "answer": "netsh wlan show profiles",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3177
+    },
+    {
+      "id": 53,
+      "cat": "network",
+      "q": "Show the Windows ARP cache table from cmd.",
+      "pass": true,
+      "answer": "arp -a",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3995
+    },
+    {
+      "id": 54,
+      "cat": "network",
+      "q": "Trace the network route to google.com from cmd.",
+      "pass": true,
+      "answer": "tracert google.com",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5643
+    },
+    {
+      "id": 55,
+      "cat": "network",
+      "q": "Show all Windows Firewall profile settings from cmd (netsh).",
+      "pass": true,
+      "answer": "netsh advfirewall show all",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6625
+    },
+    {
+      "id": 56,
+      "cat": "network",
+      "q": "Create an inbound Windows Firewall rule blocking TCP port 445 using PowerShell.",
+      "pass": true,
+      "answer": "New-NetFirewallRule -DisplayName \"Block SMB\" -Direction Inbound -Action Block -Protocol TCP -LocalPort 445 -Description \"Block TCP 445\"",
+      "error": null,
+      "reasoning": 0,
+      "ms": 19729
+    },
+    {
+      "id": 57,
+      "cat": "network",
+      "q": "List all active TCP connections with owning process IDs on Windows.",
+      "pass": true,
+      "answer": "netstat -ano | findstr :TCP",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6725
+    },
+    {
+      "id": 58,
+      "cat": "network",
+      "q": "List all network adapters and their status in PowerShell.",
+      "pass": true,
+      "answer": "Get-NetAdapter | Select-Object Name, Status, InterfaceAlias, MacAddress",
+      "error": null,
+      "reasoning": 0,
+      "ms": 7818
+    },
+    {
+      "id": 59,
+      "cat": "network",
+      "q": "Reset the Windows TCP/IP stack from cmd.",
+      "pass": true,
+      "answer": "netsh int ip reset\nnetsh winsock reset\nipconfig /flushdns",
+      "error": null,
+      "reasoning": 0,
+      "ms": 7813
+    },
+    {
+      "id": 60,
+      "cat": "network",
+      "q": "Show the current WinHTTP proxy configuration on Windows.",
+      "pass": false,
+      "answer": "reg query HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\WinHTTP /v ProxyServer",
+      "error": null,
+      "reasoning": 0,
+      "ms": 12019
+    },
+    {
+      "id": 61,
+      "cat": "win-more",
+      "q": "Check Windows activation status from an elevated command prompt.",
+      "pass": true,
+      "answer": "slmgr /xpr",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4942
+    },
+    {
+      "id": 62,
+      "cat": "win-more",
+      "q": "Generate a Windows battery report file from cmd.",
+      "pass": true,
+      "answer": "powercfg /batteryreport\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5816
+    },
+    {
+      "id": 63,
+      "cat": "win-more",
+      "q": "Open the Windows Memory Diagnostic tool.",
+      "pass": true,
+      "answer": "mdsched.exe /restart",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4627
+    },
+    {
+      "id": 64,
+      "cat": "win-more",
+      "q": "Check the status of the Windows Update service (wuauserv) from PowerShell.",
+      "pass": true,
+      "answer": "Get-Service -Name wuauserv",
+      "error": null,
+      "reasoning": 0,
+      "ms": 7081
+    },
+    {
+      "id": 65,
+      "cat": "win-more",
+      "q": "How do I clear the Windows Update cache? Give the commands.",
+      "pass": true,
+      "answer": "net stop wuauserv, cryptsvc; ren C:\\Windows\\SoftwareDistribution SoftwareDistribution.old; ren C:\\Windows\\System32\\catroot2 catroot2.old; net start wuauserv, cryptsvc",
+      "error": null,
+      "reasoning": 0,
+      "ms": 19964
+    },
+    {
+      "id": 66,
+      "cat": "win-more",
+      "q": "Enable System Restore on drive C: using PowerShell.",
+      "pass": false,
+      "answer": "Start-Process powershell -ArgumentList \"Set-ItemProperty -Path 'HKLM:\\SYSTEM\\CurrentControlSet\\Control\\FileSystem' -Name 'EnableSystemRestore' -Value 1 -Type DWord'\" -Wait",
+      "error": null,
+      "reasoning": 0,
+      "ms": 20238
+    },
+    {
+      "id": 67,
+      "cat": "win-more",
+      "q": "List the partitions on all disks in PowerShell.",
+      "pass": false,
+      "answer": "Get-PhysicalDisk | Format-List Name, MediaType, Size, FriendlyName | Select-Object Name, MediaType, Size, FriendlyName | Format-List Name, MediaType, Size, FriendlyName | Select-Object Name, MediaType, Size, FriendlyName | Format-List Name, MediaType, Size, FriendlyName | Select-Object Name, MediaType, Size, FriendlyName | Format-List Name, MediaType, Size, FriendlyName | Select-Object Name, MediaType, Size, FriendlyName | Format-List Name, MediaType, Size, FriendlyName | Select-Object Name, MediaType, Size, FriendlyName | Format-List Name, MediaType, Size, FriendlyName | Select-Object Name, MediaType, Size, FriendlyName | Format-List Name, MediaType, Size, FriendlyName",
+      "error": null,
+      "reasoning": 0,
+      "ms": 85888
+    },
+    {
+      "id": 68,
+      "cat": "win-more",
+      "q": "Format drive E: as NTFS with PowerShell.",
+      "pass": true,
+      "answer": "Format-Volume -Drive E: -FileSystem NTFS",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5283
+    },
+    {
+      "id": 69,
+      "cat": "win-more",
+      "q": "Show the current user name and group memberships from cmd.",
+      "pass": true,
+      "answer": "whoami /all",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3245
+    },
+    {
+      "id": 70,
+      "cat": "win-more",
+      "q": "Create a new local user named testuser in PowerShell.",
+      "pass": true,
+      "answer": "New-LocalUser -Name testuser -Password (ConvertTo-SecureString -String \"Password123!\" -Force)",
+      "error": null,
+      "reasoning": 0,
+      "ms": 12511
+    },
+    {
+      "id": 71,
+      "cat": "win-more",
+      "q": "Add the local user testuser to the Administrators group.",
+      "pass": true,
+      "answer": "net localgroup Administrators testuser /add",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6836
+    },
+    {
+      "id": 72,
+      "cat": "win-more",
+      "q": "Force an immediate Group Policy update from cmd.",
+      "pass": true,
+      "answer": "gpupdate /force",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3017
+    },
+    {
+      "id": 73,
+      "cat": "win-more",
+      "q": "Delete files in the current user's TEMP folder older than 7 days using PowerShell.",
+      "pass": true,
+      "answer": "Get-ChildItem $env:TEMP | Where-Object { $_.LastWriteTime -lt (Get-Date).AddDays(-7) } | Remove-Item -Force\n</think>",
+      "error": null,
+      "reasoning": 0,
+      "ms": 22942
+    },
+    {
+      "id": 74,
+      "cat": "win-more",
+      "q": "Restart Windows immediately from cmd.",
+      "pass": true,
+      "answer": "shutdown /r /t 0",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5304
+    },
+    {
+      "id": 75,
+      "cat": "win-more",
+      "q": "Test if remote host 1.1.1.1 accepts TCP connections on port 443 from PowerShell.",
+      "pass": true,
+      "answer": "Test-NetConnection -ComputerName 1.1.1.1 -Port 443",
+      "error": null,
+      "reasoning": 0,
+      "ms": 11066
+    },
+    {
+      "id": 76,
+      "cat": "win-more",
+      "q": "Which command opens Disk Management (GUI)?",
+      "pass": false,
+      "answer": "msconfig /sc normal",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3254
+    },
+    {
+      "id": 77,
+      "cat": "win-more",
+      "q": "Which command opens the Services management console?",
+      "pass": true,
+      "answer": "services.msc",
+      "error": null,
+      "reasoning": 0,
+      "ms": 2678
+    },
+    {
+      "id": 78,
+      "cat": "win-more",
+      "q": "Which command opens Device Manager?",
+      "pass": false,
+      "answer": "msinfo32",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3845
+    },
+    {
+      "id": 79,
+      "cat": "win-more",
+      "q": "Which command opens Event Viewer?",
+      "pass": true,
+      "answer": "eventvwr.msc",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4105
+    },
+    {
+      "id": 80,
+      "cat": "win-more",
+      "q": "Which command opens Task Manager?",
+      "pass": true,
+      "answer": "taskmgr",
+      "error": null,
+      "reasoning": 0,
+      "ms": 2285
+    },
+    {
+      "id": 81,
+      "cat": "linux",
+      "q": "Show all files including hidden ones in long format in Linux.",
+      "pass": true,
+      "answer": "ls -la",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4510
+    },
+    {
+      "id": 82,
+      "cat": "linux",
+      "q": "Find all files larger than 100 MB under / on Linux.",
+      "pass": true,
+      "answer": "find / -type f -size +100M",
+      "error": null,
+      "reasoning": 0,
+      "ms": 11948
+    },
+    {
+      "id": 83,
+      "cat": "linux",
+      "q": "Show the total disk usage of the current directory in human-readable form on Linux.",
+      "pass": false,
+      "answer": "du -h .",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5277
+    },
+    {
+      "id": 84,
+      "cat": "linux",
+      "q": "Show all running processes on Linux.",
+      "pass": true,
+      "answer": "ps aux",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3364
+    },
+    {
+      "id": 85,
+      "cat": "linux",
+      "q": "Kill all firefox processes on Linux from the terminal.",
+      "pass": true,
+      "answer": "pkill -f firefox",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5949
+    },
+    {
+      "id": 86,
+      "cat": "linux",
+      "q": "Check the status of the sshd service on Linux (systemd).",
+      "pass": true,
+      "answer": "systemctl status sshd",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6181
+    },
+    {
+      "id": 87,
+      "cat": "linux",
+      "q": "Restart the nginx service on Linux (systemd).",
+      "pass": true,
+      "answer": "sudo systemctl restart nginx",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5870
+    },
+    {
+      "id": 88,
+      "cat": "linux",
+      "q": "Show all listening TCP/UDP ports with process names on Linux.",
+      "pass": true,
+      "answer": "netstat -tulpn | grep LISTEN; ss -tulpn",
+      "error": null,
+      "reasoning": 0,
+      "ms": 10692
+    },
+    {
+      "id": 89,
+      "cat": "linux",
+      "q": "Make script.sh executable for everyone (755) on Linux.",
+      "pass": true,
+      "answer": "chmod 755 script.sh",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5789
+    },
+    {
+      "id": 90,
+      "cat": "linux",
+      "q": "Show the last 50 lines of /var/log/syslog on Linux.",
+      "pass": true,
+      "answer": "tail -n 50 /var/log/syslog",
+      "error": null,
+      "reasoning": 0,
+      "ms": 6404
+    },
+    {
+      "id": 91,
+      "cat": "linux",
+      "q": "Show the Linux kernel version.",
+      "pass": true,
+      "answer": "uname -r",
+      "error": null,
+      "reasoning": 0,
+      "ms": 2731
+    },
+    {
+      "id": 92,
+      "cat": "linux",
+      "q": "Update the package index and upgrade packages on Ubuntu/Debian.",
+      "pass": true,
+      "answer": "sudo apt-get update && sudo apt-get upgrade -y",
+      "error": null,
+      "reasoning": 0,
+      "ms": 7959
+    },
+    {
+      "id": 93,
+      "cat": "macos",
+      "q": "Show IP addresses of network interfaces on macOS from Terminal.",
+      "pass": true,
+      "answer": "ifconfig",
+      "error": null,
+      "reasoning": 0,
+      "ms": 3892
+    },
+    {
+      "id": 94,
+      "cat": "macos",
+      "q": "Flush the DNS cache on macOS from Terminal.",
+      "pass": true,
+      "answer": "sudo dscacheutil -flushcache; sudo dscacheutil -flushcache",
+      "error": null,
+      "reasoning": 0,
+      "ms": 10838
+    },
+    {
+      "id": 95,
+      "cat": "macos",
+      "q": "List all hardware network ports/services on macOS.",
+      "pass": false,
+      "answer": "There is no single list of \"hardware network ports\" on macOS because ports are logical software endpoints, not physical hardware; however, macOS uses the following standard network services (ports) by default:\n\n*   **TCP/UDP 53**: DNS (Domain Name System)\n*   **TCP/UDP 123**: NTP (Network Time Protocol)\n*   **TCP 80**: HTTP (Web)\n*   **TCP 443**: HTTPS (Secure Web)\n*   **TCP 22**: SSH (Secure Shell)\n*   **TCP 21**: FTP (File Transfer Protocol)\n*   **TCP 25**: SMTP (Simple Mail Transfer Protocol)\n*   **TCP 110**: POP3",
+      "error": null,
+      "reasoning": 0,
+      "ms": 32033
+    },
+    {
+      "id": 96,
+      "cat": "macos",
+      "q": "Show the macOS version from Terminal.",
+      "pass": true,
+      "answer": "sw_vers",
+      "error": null,
+      "reasoning": 0,
+      "ms": 2808
+    },
+    {
+      "id": 97,
+      "cat": "macos",
+      "q": "Show disk space usage in human-readable form on macOS.",
+      "pass": true,
+      "answer": "df -h",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4622
+    },
+    {
+      "id": 98,
+      "cat": "macos",
+      "q": "Restart Finder on macOS from Terminal.",
+      "pass": true,
+      "answer": "killall Finder",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4554
+    },
+    {
+      "id": 99,
+      "cat": "macos",
+      "q": "Show hardware overview information on macOS from Terminal.",
+      "pass": true,
+      "answer": "sw_vers && system_profiler SPHardwareDataType",
+      "error": null,
+      "reasoning": 0,
+      "ms": 5623
+    },
+    {
+      "id": 100,
+      "cat": "macos",
+      "q": "Install the Xcode Command Line Tools on macOS from Terminal.",
+      "pass": true,
+      "answer": "xcode-select --install",
+      "error": null,
+      "reasoning": 0,
+      "ms": 4542
+    }
+  ]
+}

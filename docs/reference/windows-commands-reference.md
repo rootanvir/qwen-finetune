@@ -1,5 +1,5 @@
 # Windows Commands Reference (PowerShell 5.1 first, cmd where useful)
-Master command reference for the `windows-cmd` MCP tools and the LM Studio Windows repair assistant.
+Master command reference for the `system-cmd` MCP tools and the LM Studio Windows repair assistant.
 All commands target Windows 10/11 with Windows PowerShell 5.1 and `cmd.exe`.
 
 ## Conventions

@@ -1,0 +1,1400 @@
+[   1/1400] 0.1% | PASS 1 FAIL 0 | 11s | #6 PASS [files] List the files in D:\Backup using Windows cmd.
+[   2/1400] 0.1% | PASS 2 FAIL 0 | 11s | #4 PASS [files] List the files in C:\Logs using Windows cmd.
+[   3/1400] 0.2% | PASS 3 FAIL 0 | 11s | #8 PASS [files] List the files in D:\Projects using Windows cmd.
+[   4/1400] 0.3% | PASS 4 FAIL 0 | 11s | #2 PASS [files] List the files in C:\Temp using Windows cmd.
+[   5/1400] 0.4% | PASS 5 FAIL 0 | 16s | #1 PASS [files] List the files in C:\Temp using PowerShell.
+[   6/1400] 0.4% | PASS 6 FAIL 0 | 16s | #7 PASS [files] List the files in D:\Projects using PowerShell.
+[   7/1400] 0.5% | PASS 7 FAIL 0 | 16s | #3 PASS [files] List the files in C:\Logs using PowerShell.
+[   8/1400] 0.6% | PASS 8 FAIL 0 | 16s | #5 PASS [files] List the files in D:\Backup using PowerShell.
+[   9/1400] 0.6% | PASS 9 FAIL 0 | 21s | #10 PASS [files] List the files in C:\Reports using Windows cmd.
+[  10/1400] 0.7% | PASS 10 FAIL 0 | 21s | #12 PASS [files] List the files in D:\Data using Windows cmd.
+[  11/1400] 0.8% | PASS 11 FAIL 0 | 24s | #16 PASS [files] List the files in D:\Archive using Windows cmd.
+[  12/1400] 0.9% | PASS 12 FAIL 0 | 24s | #9 PASS [files] List the files in C:\Reports using PowerShell.
+[  13/1400] 0.9% | PASS 13 FAIL 0 | 24s | #11 PASS [files] List the files in D:\Data using PowerShell.
+[  14/1400] 1.0% | PASS 14 FAIL 0 | 28s | #15 PASS [files] List the files in D:\Archive using PowerShell.
+[  15/1400] 1.1% | PASS 15 FAIL 0 | 29s | #14 PASS [files] List the files in C:\Users\Public using Windows cmd.
+[  16/1400] 1.1% | PASS 16 FAIL 0 | 31s | #13 PASS [files] List the files in C:\Users\Public using PowerShell.
+[  17/1400] 1.2% | PASS 17 FAIL 0 | 41s | #21 PASS [files] Show all files in C:\Reports including hidden ones using PowerShell.
+[  18/1400] 1.3% | PASS 17 FAIL 1 | 42s | #18 FAIL [files] Show all files in C:\Logs including hidden ones using PowerShell. :: got: Get-ChildItem C:\Logs -Include * -Recurse | Format-List
+[  19/1400] 1.4% | PASS 18 FAIL 1 | 46s | #20 PASS [files] Show all files in D:\Projects including hidden ones using PowerShell.
+[  20/1400] 1.4% | PASS 19 FAIL 1 | 46s | #19 PASS [files] Show all files in D:\Backup including hidden ones using PowerShell.
+[  21/1400] 1.5% | PASS 20 FAIL 1 | 47s | #22 PASS [files] Show all files in D:\Data including hidden ones using PowerShell.
+[  22/1400] 1.6% | PASS 21 FAIL 1 | 52s | #24 PASS [files] Show all files in D:\Archive including hidden ones using PowerShell.
+[  23/1400] 1.6% | PASS 22 FAIL 1 | 52s | #23 PASS [files] Show all files in C:\Users\Public including hidden ones using PowerShe
+[  24/1400] 1.7% | PASS 23 FAIL 1 | 54s | #17 PASS [files] Show all files in C:\Temp including hidden ones using PowerShell.
+[  25/1400] 1.8% | PASS 24 FAIL 1 | 64s | #26 PASS [files] Find all files matching *.txt recursively under C:\Temp using PowerShe
+[  26/1400] 1.9% | PASS 25 FAIL 1 | 67s | #29 PASS [files] Find all files matching *.log recursively under C:\Logs using PowerShe
+[  27/1400] 1.9% | PASS 26 FAIL 1 | 67s | #28 PASS [files] Find all files matching *.old recursively under C:\Temp using PowerShe
+[  28/1400] 2.0% | PASS 27 FAIL 1 | 67s | #25 PASS [files] Find all files matching *.log recursively under C:\Temp using PowerShe
+[  29/1400] 2.1% | PASS 28 FAIL 1 | 71s | #27 PASS [files] Find all files matching report*.docx recursively under C:\Temp using P
+[  30/1400] 2.1% | PASS 29 FAIL 1 | 74s | #30 PASS [files] Find all files matching *.txt recursively under C:\Logs using PowerShe
+[  31/1400] 2.2% | PASS 30 FAIL 1 | 76s | #32 PASS [files] Find all files matching *.old recursively under C:\Logs using PowerShe
+[  32/1400] 2.3% | PASS 31 FAIL 1 | 77s | #31 PASS [files] Find all files matching report*.docx recursively under C:\Logs using P
+[  33/1400] 2.4% | PASS 32 FAIL 1 | 87s | #33 PASS [files] Find all files matching *.log recursively under D:\Backup using PowerS
+[  34/1400] 2.4% | PASS 33 FAIL 1 | 90s | #34 PASS [files] Find all files matching *.txt recursively under D:\Backup using PowerS
+[  35/1400] 2.5% | PASS 34 FAIL 1 | 90s | #36 PASS [files] Find all files matching *.old recursively under D:\Backup using PowerS
+[  36/1400] 2.6% | PASS 35 FAIL 1 | 93s | #37 PASS [files] Find all files matching *.log recursively under D:\Projects using Powe
+[  37/1400] 2.6% | PASS 36 FAIL 1 | 93s | #35 PASS [files] Find all files matching report*.docx recursively under D:\Backup using
+[  38/1400] 2.7% | PASS 37 FAIL 1 | 96s | #38 PASS [files] Find all files matching *.txt recursively under D:\Projects using Powe
+[  39/1400] 2.8% | PASS 38 FAIL 1 | 99s | #40 PASS [files] Find all files matching *.old recursively under D:\Projects using Powe
+[  40/1400] 2.9% | PASS 39 FAIL 1 | 102s | #39 PASS [files] Find all files matching report*.docx recursively under D:\Projects usi
+[  41/1400] 2.9% | PASS 40 FAIL 1 | 109s | #41 PASS [files] Find all files matching *.log recursively under C:\Reports using Power
+[  42/1400] 3.0% | PASS 41 FAIL 1 | 113s | #42 PASS [files] Find all files matching *.txt recursively under C:\Reports using Power
+[  43/1400] 3.1% | PASS 42 FAIL 1 | 116s | #43 PASS [files] Find all files matching report*.docx recursively under C:\Reports usin
+[  44/1400] 3.1% | PASS 43 FAIL 1 | 116s | #44 PASS [files] Find all files matching *.old recursively under C:\Reports using Power
+[  45/1400] 3.2% | PASS 44 FAIL 1 | 119s | #46 PASS [files] Find all files matching *.txt recursively under D:\Data using PowerShe
+[  46/1400] 3.3% | PASS 45 FAIL 1 | 122s | #45 PASS [files] Find all files matching *.log recursively under D:\Data using PowerShe
+[  47/1400] 3.4% | PASS 46 FAIL 1 | 123s | #48 PASS [files] Find all files matching *.old recursively under D:\Data using PowerShe
+[  48/1400] 3.4% | PASS 47 FAIL 1 | 125s | #47 PASS [files] Find all files matching report*.docx recursively under D:\Data using P
+[  49/1400] 3.5% | PASS 48 FAIL 1 | 133s | #49 PASS [files] Find all files matching *.log recursively under C:\Users\Public using 
+[  50/1400] 3.6% | PASS 49 FAIL 1 | 137s | #50 PASS [files] Find all files matching *.txt recursively under C:\Users\Public using 
+[  51/1400] 3.6% | PASS 50 FAIL 1 | 141s | #53 PASS [files] Find all files matching *.log recursively under D:\Archive using Power
+[  52/1400] 3.7% | PASS 51 FAIL 1 | 141s | #52 PASS [files] Find all files matching *.old recursively under C:\Users\Public using 
+[  53/1400] 3.8% | PASS 52 FAIL 1 | 144s | #51 PASS [files] Find all files matching report*.docx recursively under C:\Users\Public
+[  54/1400] 3.9% | PASS 53 FAIL 1 | 145s | #54 PASS [files] Find all files matching *.txt recursively under D:\Archive using Power
+[  55/1400] 3.9% | PASS 54 FAIL 1 | 148s | #56 PASS [files] Find all files matching *.old recursively under D:\Archive using Power
+[  56/1400] 4.0% | PASS 55 FAIL 1 | 148s | #55 PASS [files] Find all files matching report*.docx recursively under D:\Archive usin
+[  57/1400] 4.1% | PASS 56 FAIL 1 | 158s | #57 PASS [files] Copy C:\Logs\app1.log to D:\Backup\copy1.log using PowerShell.
+[  58/1400] 4.1% | PASS 57 FAIL 1 | 160s | #60 PASS [files] Copy C:\Temp\data.csv to D:\Backup\copy4.csv using PowerShell.
+[  59/1400] 4.2% | PASS 58 FAIL 1 | 164s | #58 PASS [files] Copy C:\Logs\app2.log to D:\Backup\copy2.log using PowerShell.
+[  60/1400] 4.3% | PASS 59 FAIL 1 | 164s | #62 PASS [files] Copy D:\Data\export.csv to D:\Backup\copy6.csv using PowerShell.
+[  61/1400] 4.4% | PASS 60 FAIL 1 | 168s | #59 PASS [files] Copy C:\Temp\notes.txt to D:\Backup\copy3.txt using PowerShell.
+[  62/1400] 4.4% | PASS 61 FAIL 1 | 172s | #61 PASS [files] Copy D:\Data\report1.docx to D:\Backup\copy5.docx using PowerShell.
+[  63/1400] 4.5% | PASS 62 FAIL 1 | 173s | #63 PASS [files] Copy C:\Reports\q1.xlsx to D:\Backup\copy7.xlsx using PowerShell.
+[  64/1400] 4.6% | PASS 63 FAIL 1 | 175s | #64 PASS [files] Copy D:\Projects\source.zip to D:\Backup\copy8.zip using PowerShell.
+[  65/1400] 4.6% | PASS 64 FAIL 1 | 186s | #65 PASS [files] Copy the folder C:\Temp to D:\Backup\folder1 recursively using PowerSh
+[  66/1400] 4.7% | PASS 65 FAIL 1 | 189s | #66 PASS [files] Copy the folder C:\Logs to D:\Backup\folder2 recursively using PowerSh
+[  67/1400] 4.8% | PASS 66 FAIL 1 | 193s | #68 PASS [files] Copy the folder D:\Projects to D:\Backup\folder4 recursively using Pow
+[  68/1400] 4.9% | PASS 67 FAIL 1 | 193s | #67 PASS [files] Copy the folder D:\Backup to D:\Backup\folder3 recursively using Power
+[  69/1400] 4.9% | PASS 68 FAIL 1 | 199s | #69 PASS [files] Copy the folder C:\Reports to D:\Backup\folder5 recursively using Powe
+[  70/1400] 5.0% | PASS 69 FAIL 1 | 203s | #70 PASS [files] Copy the folder D:\Data to D:\Backup\folder6 recursively using PowerSh
+[  71/1400] 5.1% | PASS 70 FAIL 1 | 205s | #71 PASS [files] Copy the folder C:\Users\Public to D:\Backup\folder7 recursively using
+[  72/1400] 5.1% | PASS 71 FAIL 1 | 205s | #72 PASS [files] Copy the folder D:\Archive to D:\Backup\folder8 recursively using Powe
+[  73/1400] 5.2% | PASS 71 FAIL 2 | 218s | #73 FAIL [files] Move C:\Logs\app1.log to D:\Archive\moved1.log using PowerShell. :: got: Copy-Item -Path "C:\Logs\app1.log" -Destination "D:\Archive\moved1.log" -Force
+[  74/1400] 5.3% | PASS 71 FAIL 3 | 218s | #76 FAIL [files] Move C:\Temp\data.csv to D:\Archive\moved4.csv using PowerShell. :: got: Copy-Item -Path "C:\Temp\data.csv" -Destination "D:\Archive\moved4.csv"
+[  75/1400] 5.4% | PASS 71 FAIL 4 | 220s | #74 FAIL [files] Move C:\Logs\app2.log to D:\Archive\moved2.log using PowerShell. :: got: Copy-Item -Path "C:\Logs\app2.log" -Destination "D:\Archive\moved2.log" -Force
+[  76/1400] 5.4% | PASS 71 FAIL 5 | 223s | #78 FAIL [files] Move D:\Data\export.csv to D:\Archive\moved6.csv using PowerShell. :: got: Copy-Item D:\Data\export.csv -Destination D:\Archive\moved6.csv
+[  77/1400] 5.5% | PASS 71 FAIL 6 | 223s | #75 FAIL [files] Move C:\Temp\notes.txt to D:\Archive\moved3.txt using PowerShell. :: got: Copy-Item -Path "C:\Temp\notes.txt" -Destination "D:\Archive\moved3.txt" -Force
+[  78/1400] 5.6% | PASS 71 FAIL 7 | 230s | #77 FAIL [files] Move D:\Data\report1.docx to D:\Archive\moved5.docx using PowerShell. :: got: Copy-Item -Path "D:\Data\report1.docx" -Destination "D:\Archive\moved5.docx" -Force
+[  79/1400] 5.6% | PASS 71 FAIL 8 | 233s | #80 FAIL [files] Move D:\Projects\source.zip to D:\Archive\moved8.zip using PowerShell. :: got: Copy-Item -Path "D:\Projects\source.zip" -Destination "D:\Archive\moved8.zip" -Force
+[  80/1400] 5.7% | PASS 71 FAIL 9 | 234s | #79 FAIL [files] Move C:\Reports\q1.xlsx to D:\Archive\moved7.xlsx using PowerShell. :: got: Copy-Item -Path "C:\Reports\q1.xlsx" -Destination "D:\Archive\moved7.xlsx" -Force
+[  81/1400] 5.8% | PASS 72 FAIL 9 | 244s | #81 PASS [files] Rename C:\Logs\app1.log to renamed1.log using PowerShell.
+[  82/1400] 5.9% | PASS 73 FAIL 9 | 244s | #82 PASS [files] Rename C:\Logs\app2.log to renamed2.log using PowerShell.
+[  83/1400] 5.9% | PASS 74 FAIL 9 | 244s | #83 PASS [files] Rename C:\Temp\notes.txt to renamed3.txt using PowerShell.
+[  84/1400] 6.0% | PASS 75 FAIL 9 | 247s | #84 PASS [files] Rename C:\Temp\data.csv to renamed4.csv using PowerShell.
+[  85/1400] 6.1% | PASS 76 FAIL 9 | 252s | #85 PASS [files] Rename D:\Data\report1.docx to renamed5.docx using PowerShell.
+[  86/1400] 6.1% | PASS 77 FAIL 9 | 256s | #86 PASS [files] Rename D:\Data\export.csv to renamed6.csv using PowerShell.
+[  87/1400] 6.2% | PASS 78 FAIL 9 | 259s | #88 PASS [files] Rename D:\Projects\source.zip to renamed8.zip using PowerShell.
+[  88/1400] 6.3% | PASS 79 FAIL 9 | 259s | #87 PASS [files] Rename C:\Reports\q1.xlsx to renamed7.xlsx using PowerShell.
+[  89/1400] 6.4% | PASS 80 FAIL 9 | 267s | #90 PASS [files] Create the folder C:\Logs\newfolder using PowerShell.
+[  90/1400] 6.4% | PASS 81 FAIL 9 | 267s | #91 PASS [files] Create the folder D:\Backup\newfolder using PowerShell.
+[  91/1400] 6.5% | PASS 82 FAIL 9 | 267s | #89 PASS [files] Create the folder C:\Temp\newfolder using PowerShell.
+[  92/1400] 6.6% | PASS 83 FAIL 9 | 270s | #92 PASS [files] Create the folder D:\Projects\newfolder using PowerShell.
+[  93/1400] 6.6% | PASS 84 FAIL 9 | 274s | #93 PASS [files] Create the folder C:\Reports\newfolder using PowerShell.
+[  94/1400] 6.7% | PASS 85 FAIL 9 | 278s | #94 PASS [files] Create the folder D:\Data\newfolder using PowerShell.
+[  95/1400] 6.8% | PASS 86 FAIL 9 | 281s | #96 PASS [files] Create the folder D:\Archive\newfolder using PowerShell.
+[  96/1400] 6.9% | PASS 87 FAIL 9 | 283s | #95 PASS [files] Create the folder C:\Users\Public\newfolder using PowerShell.
+[  97/1400] 6.9% | PASS 88 FAIL 9 | 289s | #99 PASS [files] Create an empty file named D:\Backup\empty.txt using PowerShell.
+[  98/1400] 7.0% | PASS 89 FAIL 9 | 291s | #100 PASS [files] Create an empty file named D:\Projects\empty.txt using PowerShell.
+[  99/1400] 7.1% | PASS 90 FAIL 9 | 291s | #97 PASS [files] Create an empty file named C:\Temp\empty.txt using PowerShell.
+[ 100/1400] 7.1% | PASS 91 FAIL 9 | 291s | #98 PASS [files] Create an empty file named C:\Logs\empty.txt using PowerShell.
+[ 101/1400] 7.2% | PASS 92 FAIL 9 | 298s | #101 PASS [files] Create an empty file named C:\Reports\empty.txt using PowerShell.
+[ 102/1400] 7.3% | PASS 93 FAIL 9 | 301s | #102 PASS [files] Create an empty file named D:\Data\empty.txt using PowerShell.
+[ 103/1400] 7.4% | PASS 94 FAIL 9 | 306s | #104 PASS [files] Create an empty file named D:\Archive\empty.txt using PowerShell.
+[ 104/1400] 7.4% | PASS 95 FAIL 9 | 306s | #105 PASS [files] Delete the file C:\Logs\app1.log using PowerShell.
+[ 105/1400] 7.5% | PASS 96 FAIL 9 | 306s | #108 PASS [files] Delete the file C:\Temp\data.csv using PowerShell.
+[ 106/1400] 7.6% | PASS 97 FAIL 9 | 306s | #107 PASS [files] Delete the file C:\Temp\notes.txt using PowerShell.
+[ 107/1400] 7.6% | PASS 98 FAIL 9 | 310s | #106 PASS [files] Delete the file C:\Logs\app2.log using PowerShell.
+[ 108/1400] 7.7% | PASS 99 FAIL 9 | 310s | #103 PASS [files] Create an empty file named C:\Users\Public\empty.txt using PowerShell.
+[ 109/1400] 7.8% | PASS 100 FAIL 9 | 317s | #109 PASS [files] Delete the file D:\Data\report1.docx using PowerShell.
+[ 110/1400] 7.9% | PASS 101 FAIL 9 | 317s | #110 PASS [files] Delete the file D:\Data\export.csv using PowerShell.
+[ 111/1400] 7.9% | PASS 102 FAIL 9 | 323s | #111 PASS [files] Delete the file C:\Reports\q1.xlsx using PowerShell.
+[ 112/1400] 8.0% | PASS 103 FAIL 9 | 323s | #112 PASS [files] Delete the file D:\Projects\source.zip using PowerShell.
+[ 113/1400] 8.1% | PASS 104 FAIL 9 | 327s | #114 PASS [files] Delete the folder C:\Logs and everything inside it using PowerShell.
+[ 114/1400] 8.1% | PASS 105 FAIL 9 | 328s | #113 PASS [files] Delete the folder C:\Temp and everything inside it using PowerShell.
+[ 115/1400] 8.2% | PASS 106 FAIL 9 | 330s | #116 PASS [files] Delete the folder D:\Projects and everything inside it using PowerShel
+[ 116/1400] 8.3% | PASS 107 FAIL 9 | 330s | #115 PASS [files] Delete the folder D:\Backup and everything inside it using PowerShell.
+[ 117/1400] 8.4% | PASS 108 FAIL 9 | 337s | #117 PASS [files] Delete the folder C:\Reports and everything inside it using PowerShell
+[ 118/1400] 8.4% | PASS 109 FAIL 9 | 337s | #118 PASS [files] Delete the folder D:\Data and everything inside it using PowerShell.
+[ 119/1400] 8.5% | PASS 110 FAIL 9 | 343s | #120 PASS [files] Delete the folder D:\Archive and everything inside it using PowerShell
+[ 120/1400] 8.6% | PASS 111 FAIL 9 | 346s | #119 PASS [files] Delete the folder C:\Users\Public and everything inside it using Power
+[ 121/1400] 8.6% | PASS 112 FAIL 9 | 357s | #123 PASS [files] Count how many files are in D:\Backup (not subfolders) using PowerShel
+[ 122/1400] 8.7% | PASS 113 FAIL 9 | 357s | #124 PASS [files] Count how many files are in D:\Projects (not subfolders) using PowerSh
+[ 123/1400] 8.8% | PASS 114 FAIL 9 | 360s | #121 PASS [files] Count how many files are in C:\Temp (not subfolders) using PowerShell.
+[ 124/1400] 8.9% | PASS 115 FAIL 9 | 364s | #122 PASS [files] Count how many files are in C:\Logs (not subfolders) using PowerShell.
+[ 125/1400] 8.9% | PASS 116 FAIL 9 | 365s | #126 PASS [files] Count how many files are in D:\Data (not subfolders) using PowerShell.
+[ 126/1400] 9.0% | PASS 117 FAIL 9 | 371s | #125 PASS [files] Count how many files are in C:\Reports (not subfolders) using PowerShe
+[ 127/1400] 9.1% | PASS 118 FAIL 9 | 373s | #128 PASS [files] Count how many files are in D:\Archive (not subfolders) using PowerShe
+[ 128/1400] 9.1% | PASS 119 FAIL 9 | 381s | #127 PASS [files] Count how many files are in C:\Users\Public (not subfolders) using Pow
+[ 129/1400] 9.2% | PASS 120 FAIL 9 | 385s | #133 PASS [files] Show the size of the file D:\Data\report1.docx in PowerShell.
+[ 130/1400] 9.3% | PASS 121 FAIL 9 | 392s | #135 PASS [files] Show the size of the file C:\Reports\q1.xlsx in PowerShell.
+[ 131/1400] 9.4% | PASS 122 FAIL 9 | 393s | #130 PASS [files] Show the size of the file C:\Logs\app2.log in PowerShell.
+[ 132/1400] 9.4% | PASS 123 FAIL 9 | 393s | #131 PASS [files] Show the size of the file C:\Temp\notes.txt in PowerShell.
+[ 133/1400] 9.5% | PASS 124 FAIL 9 | 393s | #129 PASS [files] Show the size of the file C:\Logs\app1.log in PowerShell.
+[ 134/1400] 9.6% | PASS 125 FAIL 9 | 399s | #132 PASS [files] Show the size of the file C:\Temp\data.csv in PowerShell.
+[ 135/1400] 9.6% | PASS 126 FAIL 9 | 403s | #136 PASS [files] Show the size of the file D:\Projects\source.zip in PowerShell.
+[ 136/1400] 9.7% | PASS 127 FAIL 9 | 408s | #134 PASS [files] Show the size of the file D:\Data\export.csv in PowerShell.
+[ 137/1400] 9.8% | PASS 127 FAIL 10 | 412s | #137 FAIL [files] Get the SHA256 hash of C:\Logs\app1.log using PowerShell. :: got: Get-FileHash -Path "C:\Logs\app1.log" | Select-Object Hash
+[ 138/1400] 9.9% | PASS 127 FAIL 11 | 418s | #138 FAIL [files] Get the SHA256 hash of C:\Temp\notes.txt using PowerShell. :: got: Get-FileHash -Path "C:\Temp\notes.txt" | Select-Object Hash
+[ 139/1400] 9.9% | PASS 127 FAIL 12 | 420s | #140 FAIL [files] Get the MD5 hash of C:\Temp\notes.txt using PowerShell. :: got: Get-FileHash -Path "C:\Temp\notes.txt" | Select-Object -ExpandProperty Hash
+[ 140/1400] 10.0% | PASS 127 FAIL 13 | 423s | #141 FAIL [files] Get the SHA1 hash of C:\Logs\app1.log using PowerShell. :: got: Get-FileHash -Path "C:\Logs\app1.log" | Select-Object Hash -Property Hash
+[ 141/1400] 10.1% | PASS 127 FAIL 14 | 429s | #139 FAIL [files] Get the MD5 hash of C:\Logs\app1.log using PowerShell. :: got: Get-Content "C:\Logs\app1.log" | Measure-Object -Hash MD5 | Select-Object -ExpandProperty Hash </think>
+[ 142/1400] 10.1% | PASS 128 FAIL 14 | 431s | #144 PASS [files] Get the SHA384 hash of C:\Temp\notes.txt using PowerShell.
+[ 143/1400] 10.2% | PASS 129 FAIL 14 | 432s | #145 PASS [files] Read the first 10 lines of C:\Logs\app1.log in PowerShell.
+[ 144/1400] 10.3% | PASS 130 FAIL 14 | 438s | #142 PASS [files] Get the SHA1 hash of C:\Temp\notes.txt using PowerShell.
+[ 145/1400] 10.4% | PASS 131 FAIL 14 | 442s | #146 PASS [files] Read the first 10 lines of C:\Logs\app2.log in PowerShell.
+[ 146/1400] 10.4% | PASS 132 FAIL 14 | 442s | #148 PASS [files] Read the first 10 lines of C:\Temp\data.csv in PowerShell.
+[ 147/1400] 10.5% | PASS 132 FAIL 15 | 442s | #143 FAIL [files] Get the SHA384 hash of C:\Logs\app1.log using PowerShell. :: got: Get-Content "C:\Logs\app1.log" | Measure-Object -HashAlgorithm SHA384 | Select-Object -ExpandProperty Hash </think>
+[ 148/1400] 10.6% | PASS 133 FAIL 15 | 442s | #147 PASS [files] Read the first 10 lines of C:\Temp\notes.txt in PowerShell.
+[ 149/1400] 10.6% | PASS 134 FAIL 15 | 452s | #150 PASS [files] Read the first 10 lines of D:\Data\export.csv in PowerShell.
+[ 150/1400] 10.7% | PASS 135 FAIL 15 | 456s | #151 PASS [files] Read the first 10 lines of C:\Reports\q1.xlsx in PowerShell.
+[ 151/1400] 10.8% | PASS 136 FAIL 15 | 459s | #152 PASS [files] Read the first 10 lines of D:\Projects\source.zip in PowerShell.
+[ 152/1400] 10.9% | PASS 137 FAIL 15 | 459s | #156 PASS [files] Show the last 20 lines of C:\Temp\data.csv in PowerShell.
+[ 153/1400] 10.9% | PASS 138 FAIL 15 | 459s | #155 PASS [files] Show the last 20 lines of C:\Temp\notes.txt in PowerShell.
+[ 154/1400] 11.0% | PASS 139 FAIL 15 | 464s | #153 PASS [files] Show the last 20 lines of C:\Logs\app1.log in PowerShell.
+[ 155/1400] 11.1% | PASS 140 FAIL 15 | 467s | #154 PASS [files] Show the last 20 lines of C:\Logs\app2.log in PowerShell.
+[ 156/1400] 11.1% | PASS 141 FAIL 15 | 474s | #158 PASS [files] Show the last 20 lines of D:\Data\export.csv in PowerShell.
+[ 157/1400] 11.2% | PASS 142 FAIL 15 | 476s | #157 PASS [files] Show the last 20 lines of D:\Data\report1.docx in PowerShell.
+[ 158/1400] 11.3% | PASS 143 FAIL 15 | 480s | #160 PASS [files] Show the last 20 lines of D:\Projects\source.zip in PowerShell.
+[ 159/1400] 11.4% | PASS 144 FAIL 15 | 489s | #161 PASS [files] Search for the text "error" inside all files under C:\Temp using Power
+[ 160/1400] 11.4% | PASS 145 FAIL 15 | 493s | #162 PASS [files] Search for the text "error" inside all files under C:\Logs using Power
+[ 161/1400] 11.5% | PASS 146 FAIL 15 | 496s | #164 PASS [files] Search for the text "error" inside all files under D:\Projects using P
+[ 162/1400] 11.6% | PASS 147 FAIL 15 | 498s | #163 PASS [files] Search for the text "error" inside all files under D:\Backup using Pow
+[ 163/1400] 11.6% | PASS 148 FAIL 15 | 501s | #159 PASS [files] Show the last 20 lines of C:\Reports\q1.xlsx in PowerShell.
+[ 164/1400] 11.7% | PASS 149 FAIL 15 | 506s | #165 PASS [files] Search for the text "error" inside all files under C:\Reports using Po
+[ 165/1400] 11.8% | PASS 150 FAIL 15 | 510s | #166 PASS [files] Search for the text "error" inside all files under D:\Data using Power
+[ 166/1400] 11.9% | PASS 151 FAIL 15 | 518s | #169 PASS [files] Create a zip archive C:\Temp\archive.zip of the folder C:\Temp using P
+[ 167/1400] 11.9% | PASS 152 FAIL 15 | 521s | #170 PASS [files] Create a zip archive C:\Logs\archive.zip of the folder C:\Logs using P
+[ 168/1400] 12.0% | PASS 153 FAIL 15 | 523s | #171 PASS [files] Create a zip archive D:\Data\archive.zip of the folder D:\Data using P
+[ 169/1400] 12.1% | PASS 154 FAIL 15 | 526s | #167 PASS [files] Search for the text "error" inside all files under C:\Users\Public usi
+[ 170/1400] 12.1% | PASS 155 FAIL 15 | 528s | #168 PASS [files] Search for the text "error" inside all files under D:\Archive using Po
+[ 171/1400] 12.2% | PASS 156 FAIL 15 | 529s | #172 PASS [files] Create a zip archive D:\Projects\archive.zip of the folder D:\Projects
+[ 172/1400] 12.3% | PASS 157 FAIL 15 | 536s | #173 PASS [files] Create a zip archive C:\Reports\archive.zip of the folder C:\Reports u
+[ 173/1400] 12.4% | PASS 158 FAIL 15 | 536s | #149 PASS [files] Read the first 10 lines of D:\Data\report1.docx in PowerShell.
+[ 174/1400] 12.4% | PASS 159 FAIL 15 | 548s | #174 PASS [files] Create a zip archive C:\Users\Public\archive.zip of the folder C:\User
+[ 175/1400] 12.5% | PASS 159 FAIL 16 | 548s | #176 FAIL [files] Extract the zip file C:\Logs\logs.zip into C:\Logs using PowerShell. :: got: Expand-Certificate -Path "C:\Logs\logs.zip" -DestinationPath "C:\Logs"
+[ 176/1400] 12.6% | PASS 160 FAIL 16 | 548s | #181 PASS [files] Empty (clear) the contents of the file C:\Logs\app1.log.bak without de
+[ 177/1400] 12.6% | PASS 160 FAIL 17 | 554s | #177 FAIL [files] Extract the zip file D:\Backup\data.zip into D:\Backup using PowerShel :: got: Expand-CompressedArchive -Path "D:\Backup\data.zip" -DestinationPath "D:\Backup"
+[ 178/1400] 12.7% | PASS 161 FAIL 17 | 554s | #178 PASS [files] Extract the zip file D:\Projects\src.zip into D:\Projects using PowerS
+[ 179/1400] 12.8% | PASS 161 FAIL 18 | 554s | #179 FAIL [files] Extract the zip file C:\Reports\reports.zip into C:\Reports using Powe :: got: Expand-Certificate -Path "C:\Reports\reports.zip" -DestinationPath "C:\Reports"
+[ 180/1400] 12.9% | PASS 162 FAIL 18 | 561s | #180 PASS [files] Extract the zip file D:\Archive\old.zip into D:\Archive using PowerShe
+[ 181/1400] 12.9% | PASS 163 FAIL 18 | 564s | #184 PASS [files] Empty (clear) the contents of the file C:\Temp\data.csv.bak without de
+[ 182/1400] 13.0% | PASS 164 FAIL 18 | 566s | #182 PASS [files] Empty (clear) the contents of the file C:\Logs\app2.log.bak without de
+[ 183/1400] 13.1% | PASS 164 FAIL 19 | 571s | #183 FAIL [files] Empty (clear) the contents of the file C:\Temp\notes.txt.bak without d :: got: Remove-Item -Path "C:\Temp\notes.txt.bak" -Force
+[ 184/1400] 13.1% | PASS 165 FAIL 19 | 575s | #175 PASS [files] Extract the zip file C:\Temp\archive.zip into C:\Temp using PowerShell
+[ 185/1400] 13.2% | PASS 165 FAIL 20 | 582s | #185 FAIL [files] Write the text "hello world" to a new file C:\Temp\test1.txt using Pow :: got: New-Item -Path "C:\Temp\test1.txt" -ItemType File -Value "hello world"
+[ 186/1400] 13.3% | PASS 165 FAIL 21 | 582s | #187 FAIL [files] Write the text "hello world" to a new file C:\Temp\test3.txt using Pow :: got: New-Item -Path "C:\Temp\test3.txt" -ItemType File -Value "hello world"
+[ 187/1400] 13.4% | PASS 165 FAIL 22 | 582s | #186 FAIL [files] Write the text "hello world" to a new file C:\Temp\test2.txt using Pow :: got: New-Item -Path "C:\Temp\test2.txt" -ItemType File -Value "hello world"
+[ 188/1400] 13.4% | PASS 165 FAIL 23 | 589s | #188 FAIL [files] Write the text "hello world" to a new file C:\Temp\test4.txt using Pow :: got: New-Item -Path "C:\Temp\test4.txt" -ItemType File -Value "hello world"
+[ 189/1400] 13.5% | PASS 166 FAIL 23 | 593s | #189 PASS [process-services] List the top 1 processes by memory usage in PowerShell.
+[ 190/1400] 13.6% | PASS 167 FAIL 23 | 595s | #190 PASS [process-services] List the top 3 processes by memory usage in PowerShell.
+[ 191/1400] 13.6% | PASS 168 FAIL 23 | 600s | #191 PASS [process-services] List the top 5 processes by memory usage in PowerShell.
+[ 192/1400] 13.7% | PASS 169 FAIL 23 | 603s | #192 PASS [process-services] List the top 8 processes by memory usage in PowerShell.
+[ 193/1400] 13.8% | PASS 170 FAIL 23 | 626s | #193 PASS [process-services] List the top 10 processes by memory usage in PowerShell.
+[ 194/1400] 13.9% | PASS 170 FAIL 24 | 626s | #200 FAIL [process-services] List the top 6 processes by CPU time in PowerShell. :: got: Get-WmiObject Win32_Process | Sort-Object CPU -Descending | Select-Object -First 6 Name, CPU
+[ 195/1400] 13.9% | PASS 171 FAIL 24 | 628s | #194 PASS [process-services] List the top 15 processes by memory usage in PowerShell.
+[ 196/1400] 14.0% | PASS 172 FAIL 24 | 628s | #195 PASS [process-services] List the top 20 processes by memory usage in PowerShell.
+[ 197/1400] 14.1% | PASS 172 FAIL 25 | 629s | #199 FAIL [process-services] List the top 4 processes by CPU time in PowerShell. :: got: Get-WmiObject Win32_Process | Sort-Object CPU /Descending | Select-Object Name, CPU | Select-Object -First 4 </thin
+[ 198/1400] 14.1% | PASS 173 FAIL 25 | 633s | #198 PASS [process-services] List the top 2 processes by CPU time in PowerShell.
+[ 199/1400] 14.2% | PASS 174 FAIL 25 | 643s | #196 PASS [process-services] List the top 25 processes by memory usage in PowerShell.
+[ 200/1400] 14.3% | PASS 175 FAIL 25 | 645s | #197 PASS [process-services] List the top 30 processes by memory usage in PowerShell.
+[ 201/1400] 14.4% | PASS 176 FAIL 25 | 653s | #201 PASS [process-services] List the top 7 processes by CPU time in PowerShell.
+[ 202/1400] 14.4% | PASS 177 FAIL 25 | 653s | #202 PASS [process-services] List the top 9 processes by CPU time in PowerShell.
+[ 203/1400] 14.5% | PASS 178 FAIL 25 | 660s | #207 PASS [process-services] Kill all notepad processes using PowerShell.
+[ 204/1400] 14.6% | PASS 179 FAIL 25 | 660s | #208 PASS [process-services] Kill all chrome processes using PowerShell.
+[ 205/1400] 14.6% | PASS 180 FAIL 25 | 669s | #209 PASS [process-services] Kill all firefox processes using PowerShell.
+[ 206/1400] 14.7% | PASS 181 FAIL 25 | 670s | #210 PASS [process-services] Kill all msedge processes using PowerShell.
+[ 207/1400] 14.8% | PASS 182 FAIL 25 | 675s | #211 PASS [process-services] Kill all excel processes using PowerShell.
+[ 208/1400] 14.9% | PASS 183 FAIL 25 | 677s | #212 PASS [process-services] Kill all winword processes using PowerShell.
+[ 209/1400] 14.9% | PASS 184 FAIL 25 | 683s | #213 PASS [process-services] Kill all explorer processes using PowerShell.
+[ 210/1400] 15.0% | PASS 185 FAIL 25 | 683s | #214 PASS [process-services] Kill all cmd processes using PowerShell.
+[ 211/1400] 15.1% | PASS 186 FAIL 25 | 697s | #217 PASS [process-services] Kill all Code processes using PowerShell.
+[ 212/1400] 15.1% | PASS 187 FAIL 25 | 701s | #215 PASS [process-services] Kill all powershell processes using PowerShell.
+[ 213/1400] 15.2% | PASS 188 FAIL 25 | 704s | #216 PASS [process-services] Kill all Teams processes using PowerShell.
+[ 214/1400] 15.3% | PASS 188 FAIL 26 | 707s | #203 FAIL [process-services] List the top 12 processes by CPU time in PowerShell. :: got: Get-WmiObject Win32_Process | Sort-Object CPU -Descending | Select-Object Name, CPU | Format-Table -AutoSize | Sele
+[ 215/1400] 15.4% | PASS 188 FAIL 27 | 707s | #205 FAIL [process-services] List the top 20 processes by CPU time in PowerShell. :: got: Get-WmiObject Win32_Process | Sort-Object CPU /Descending | Select-Object Name, CPU | Format-Table -AutoSize | Sele
+[ 216/1400] 15.4% | PASS 188 FAIL 28 | 714s | #204 FAIL [process-services] List the top 16 processes by CPU time in PowerShell. :: got: Get-WmiObject Win32_Process | Sort-Object CPUUsage -Descending | Select-Object ProcessName, CPUUsage | Format-Table
+[ 217/1400] 15.5% | PASS 189 FAIL 28 | 718s | #219 PASS [process-services] Check whether the process notepad is currently running using PowerShel
+[ 218/1400] 15.6% | PASS 189 FAIL 29 | 721s | #206 FAIL [process-services] List the top 25 processes by CPU time in PowerShell. :: got: Get-WmiObject Win32_Process | Sort-Object CPUUsage -Descending | Select-Object ProcessName, CPUUsage | Format-Table
+[ 219/1400] 15.6% | PASS 190 FAIL 29 | 729s | #226 PASS [process-services] Check whether the process cmd is currently running using PowerShell.
+[ 220/1400] 15.7% | PASS 191 FAIL 29 | 731s | #220 PASS [process-services] Check whether the process chrome is currently running using PowerShell
+[ 221/1400] 15.8% | PASS 192 FAIL 29 | 733s | #224 PASS [process-services] Check whether the process winword is currently running using PowerShel
+[ 222/1400] 15.9% | PASS 193 FAIL 29 | 737s | #218 PASS [process-services] Kill all OUTLOOK processes using PowerShell.
+[ 223/1400] 15.9% | PASS 194 FAIL 29 | 738s | #221 PASS [process-services] Check whether the process firefox is currently running using PowerShel
+[ 224/1400] 16.0% | PASS 195 FAIL 29 | 742s | #227 PASS [process-services] Start the Windows program notepad from PowerShell.
+[ 225/1400] 16.1% | PASS 196 FAIL 29 | 743s | #222 PASS [process-services] Check whether the process msedge is currently running using PowerShell
+[ 226/1400] 16.1% | PASS 196 FAIL 30 | 743s | #225 FAIL [process-services] Check whether the process explorer is currently running using PowerShe :: got: Get-Process | Where-Object { $_.ProcessName -eq "Process Explorer" }
+[ 227/1400] 16.2% | PASS 197 FAIL 30 | 745s | #228 PASS [process-services] Start the Windows program calc from PowerShell.
+[ 228/1400] 16.3% | PASS 198 FAIL 30 | 748s | #230 PASS [process-services] Start the Windows program cmd from PowerShell.
+[ 229/1400] 16.4% | PASS 199 FAIL 30 | 748s | #231 PASS [process-services] Start the Windows program powershell from PowerShell.
+[ 230/1400] 16.4% | PASS 199 FAIL 31 | 750s | #232 FAIL [process-services] Start the Windows program explorer from PowerShell. :: got: explorer.exe
+[ 231/1400] 16.5% | PASS 200 FAIL 31 | 750s | #229 PASS [process-services] Start the Windows program mspaint from PowerShell.
+[ 232/1400] 16.6% | PASS 200 FAIL 32 | 760s | #233 FAIL [process-services] List the running Windows services in PowerShell. :: got: Get-Service | Select-Object Name, Status, DisplayName
+[ 233/1400] 16.6% | PASS 200 FAIL 33 | 762s | #235 FAIL [process-services] List the running Windows services in PowerShell. :: got: Get-Service | Select-Object Name, Status, DisplayName
+[ 234/1400] 16.7% | PASS 201 FAIL 33 | 768s | #223 PASS [process-services] Check whether the process excel is currently running using PowerShell.
+[ 235/1400] 16.8% | PASS 202 FAIL 33 | 773s | #234 PASS [process-services] List the stopped Windows services in PowerShell.
+[ 236/1400] 16.9% | PASS 203 FAIL 33 | 774s | #237 PASS [process-services] List all Windows services with their status in PowerShell.
+[ 237/1400] 16.9% | PASS 204 FAIL 33 | 779s | #236 PASS [process-services] List the stopped Windows services in PowerShell.
+[ 238/1400] 17.0% | PASS 205 FAIL 33 | 784s | #240 PASS [process-services] Find the Windows service whose name or display name contains "event lo
+[ 239/1400] 17.1% | PASS 206 FAIL 33 | 787s | #239 PASS [process-services] Find the Windows service whose name or display name contains "windows 
+[ 240/1400] 17.1% | PASS 207 FAIL 33 | 789s | #238 PASS [process-services] Find the Windows service whose name or display name contains "spooler"
+[ 241/1400] 17.2% | PASS 208 FAIL 33 | 794s | #242 PASS [process-services] Find the Windows service whose name or display name contains "task sch
+[ 242/1400] 17.3% | PASS 209 FAIL 33 | 795s | #241 PASS [process-services] Find the Windows service whose name or display name contains "dns clie
+[ 243/1400] 17.4% | PASS 210 FAIL 33 | 799s | #246 PASS [process-services] Restart the Windows service named Spooler using PowerShell.
+[ 244/1400] 17.4% | PASS 211 FAIL 33 | 802s | #247 PASS [process-services] Restart the Windows service named W32Time using PowerShell.
+[ 245/1400] 17.5% | PASS 212 FAIL 33 | 804s | #248 PASS [process-services] Restart the Windows service named Dnscache using PowerShell.
+[ 246/1400] 17.6% | PASS 213 FAIL 33 | 808s | #249 PASS [process-services] Restart the Windows service named Winmgmt using PowerShell.
+[ 247/1400] 17.6% | PASS 214 FAIL 33 | 809s | #250 PASS [process-services] Restart the Windows service named wuauserv using PowerShell.
+[ 248/1400] 17.7% | PASS 215 FAIL 33 | 810s | #251 PASS [process-services] Restart the Windows service named BITS using PowerShell.
+[ 249/1400] 17.8% | PASS 216 FAIL 33 | 813s | #244 PASS [process-services] Find the Windows service whose name or display name contains "backgrou
+[ 250/1400] 17.9% | PASS 216 FAIL 34 | 813s | #243 FAIL [process-services] Find the Windows service whose name or display name contains "print sp :: got: Get-Service | Where-Object { $_.Name -like "*print*" -or $_.DisplayName -like "*spooler*" }
+[ 251/1400] 17.9% | PASS 217 FAIL 34 | 814s | #252 PASS [process-services] Restart the Windows service named EventLog using PowerShell.
+[ 252/1400] 18.0% | PASS 218 FAIL 34 | 819s | #245 PASS [process-services] Find the Windows service whose name or display name contains "windows 
+[ 253/1400] 18.1% | PASS 219 FAIL 34 | 819s | #253 PASS [process-services] Restart the Windows service named LanmanServer using PowerShell.
+[ 254/1400] 18.1% | PASS 220 FAIL 34 | 823s | #255 PASS [process-services] Restart the Windows service named TermService using PowerShell.
+[ 255/1400] 18.2% | PASS 221 FAIL 34 | 824s | #254 PASS [process-services] Restart the Windows service named LanmanWorkstation using PowerShell.
+[ 256/1400] 18.3% | PASS 222 FAIL 34 | 824s | #256 PASS [process-services] Restart the Windows service named Dhcp using PowerShell.
+[ 257/1400] 18.4% | PASS 223 FAIL 34 | 826s | #258 PASS [process-services] Start the Windows service named Spooler using PowerShell.
+[ 258/1400] 18.4% | PASS 224 FAIL 34 | 827s | #257 PASS [process-services] Restart the Windows service named Themes using PowerShell.
+[ 259/1400] 18.5% | PASS 225 FAIL 34 | 830s | #259 PASS [process-services] Start the Windows service named W32Time using PowerShell.
+[ 260/1400] 18.6% | PASS 226 FAIL 34 | 831s | #261 PASS [process-services] Start the Windows service named Winmgmt using PowerShell.
+[ 261/1400] 18.6% | PASS 227 FAIL 34 | 835s | #260 PASS [process-services] Start the Windows service named Dnscache using PowerShell.
+[ 262/1400] 18.7% | PASS 228 FAIL 34 | 836s | #263 PASS [process-services] Start the Windows service named BITS using PowerShell.
+[ 263/1400] 18.8% | PASS 229 FAIL 34 | 836s | #264 PASS [process-services] Start the Windows service named EventLog using PowerShell.
+[ 264/1400] 18.9% | PASS 230 FAIL 34 | 838s | #265 PASS [process-services] Start the Windows service named Themes using PowerShell.
+[ 265/1400] 18.9% | PASS 231 FAIL 34 | 840s | #262 PASS [process-services] Start the Windows service named wuauserv using PowerShell.
+[ 266/1400] 19.0% | PASS 232 FAIL 34 | 840s | #266 PASS [process-services] Stop the Windows service named Spooler using PowerShell.
+[ 267/1400] 19.1% | PASS 233 FAIL 34 | 848s | #268 PASS [process-services] Stop the Windows service named Dnscache using PowerShell.
+[ 268/1400] 19.1% | PASS 234 FAIL 34 | 849s | #267 PASS [process-services] Stop the Windows service named W32Time using PowerShell.
+[ 269/1400] 19.2% | PASS 235 FAIL 34 | 849s | #269 PASS [process-services] Stop the Windows service named Winmgmt using PowerShell.
+[ 270/1400] 19.3% | PASS 236 FAIL 34 | 852s | #271 PASS [process-services] Stop the Windows service named BITS using PowerShell.
+[ 271/1400] 19.4% | PASS 237 FAIL 34 | 853s | #273 PASS [process-services] Stop the Windows service named Themes using PowerShell.
+[ 272/1400] 19.4% | PASS 238 FAIL 34 | 855s | #272 PASS [process-services] Stop the Windows service named TermService using PowerShell.
+[ 273/1400] 19.5% | PASS 239 FAIL 34 | 855s | #270 PASS [process-services] Stop the Windows service named wuauserv using PowerShell.
+[ 274/1400] 19.6% | PASS 239 FAIL 35 | 862s | #274 FAIL [process-services] Set the startup type of the service Spooler to Disabled using PowerShe :: got: Start-Service -Name Spooler -StartupType Disabled
+[ 275/1400] 19.6% | PASS 239 FAIL 36 | 867s | #275 FAIL [process-services] Set the startup type of the service Spooler to Manual using PowerShell :: got: Start-Service -Name Spooler -StartupType Manual
+[ 276/1400] 19.7% | PASS 239 FAIL 37 | 867s | #276 FAIL [process-services] Set the startup type of the service Spooler to Automatic using PowerSh :: got: Start-Service -Name Spooler -StartupType Automatic
+[ 277/1400] 19.8% | PASS 240 FAIL 37 | 868s | #277 PASS [process-services] Set the startup type of the service wuauserv to Disabled using PowerSh
+[ 278/1400] 19.9% | PASS 241 FAIL 37 | 871s | #278 PASS [process-services] Set the startup type of the service wuauserv to Manual using PowerShel
+[ 279/1400] 19.9% | PASS 242 FAIL 37 | 872s | #280 PASS [process-services] Set the startup type of the service Dnscache to Disabled using PowerSh
+[ 280/1400] 20.0% | PASS 242 FAIL 38 | 872s | #281 FAIL [process-services] Set the startup type of the service Dnscache to Manual using PowerShel :: got: Start-Service -Name Dnscache -StartupType Manual
+[ 281/1400] 20.1% | PASS 242 FAIL 39 | 872s | #279 FAIL [process-services] Set the startup type of the service wuauserv to Automatic using PowerS :: got: Start-Service -Name wuauserv -StartupType Automatic
+[ 282/1400] 20.1% | PASS 243 FAIL 39 | 880s | #286 PASS [process-services] List all scheduled tasks in PowerShell.
+[ 283/1400] 20.2% | PASS 243 FAIL 40 | 880s | #282 FAIL [process-services] Set the startup type of the service Dnscache to Automatic using PowerS :: got: Start-Service -Name Dnscache -StartupType Automatic
+[ 284/1400] 20.3% | PASS 243 FAIL 41 | 886s | #283 FAIL [process-services] Set the startup type of the service BITS to Disabled using PowerShell. :: got: Get-Service BITS -StartupType 'Disabled'
+[ 285/1400] 20.4% | PASS 244 FAIL 41 | 886s | #285 PASS [process-services] Set the startup type of the service BITS to Automatic using PowerShell
+[ 286/1400] 20.4% | PASS 245 FAIL 41 | 886s | #284 PASS [process-services] Set the startup type of the service BITS to Manual using PowerShell.
+[ 287/1400] 20.5% | PASS 246 FAIL 41 | 900s | #294 PASS [process-services] Show the full executable path of the process chrome using PowerShell.
+[ 288/1400] 20.6% | PASS 247 FAIL 41 | 901s | #293 PASS [process-services] Show the PID of the process notepad using PowerShell.
+[ 289/1400] 20.6% | PASS 248 FAIL 41 | 904s | #292 PASS [process-services] Show the full executable path of the process notepad using PowerShell.
+[ 290/1400] 20.7% | PASS 249 FAIL 41 | 905s | #287 PASS [process-services] List scheduled tasks in the root \ folder in PowerShell.
+[ 291/1400] 20.8% | PASS 250 FAIL 41 | 907s | #290 PASS [process-services] List programs that start automatically at login using WMI/CIM in Power
+[ 292/1400] 20.9% | PASS 251 FAIL 41 | 907s | #288 PASS [process-services] List scheduled tasks under the path \Microsoft\Windows in PowerShell.
+[ 293/1400] 20.9% | PASS 252 FAIL 41 | 913s | #289 PASS [process-services] List only disabled scheduled tasks in PowerShell.
+[ 294/1400] 21.0% | PASS 253 FAIL 41 | 920s | #295 PASS [process-services] Show the PID of the process chrome using PowerShell.
+[ 295/1400] 21.1% | PASS 254 FAIL 41 | 927s | #301 PASS [process-services] Show detailed configuration (start type, status) of the service Dnscac
+[ 296/1400] 21.1% | PASS 255 FAIL 41 | 932s | #296 PASS [process-services] Show the full executable path of the process explorer using PowerShell
+[ 297/1400] 21.2% | PASS 256 FAIL 41 | 936s | #297 PASS [process-services] Show the PID of the process explorer using PowerShell.
+[ 298/1400] 21.3% | PASS 257 FAIL 41 | 936s | #299 PASS [process-services] Show the PID of the process powershell using PowerShell.
+[ 299/1400] 21.4% | PASS 258 FAIL 41 | 939s | #298 PASS [process-services] Show the full executable path of the process powershell using PowerShe
+[ 300/1400] 21.4% | PASS 259 FAIL 41 | 943s | #302 PASS [process-services] Show detailed configuration (start type, status) of the service wuause
+[ 301/1400] 21.5% | PASS 260 FAIL 41 | 943s | #300 PASS [process-services] Show detailed configuration (start type, status) of the service Spoole
+[ 302/1400] 21.6% | PASS 261 FAIL 41 | 948s | #303 PASS [process-services] Show detailed configuration (start type, status) of the service Winmgm
+[ 303/1400] 21.6% | PASS 262 FAIL 41 | 949s | #304 PASS [process-services] Show detailed configuration (start type, status) of the service EventL
+[ 304/1400] 21.7% | PASS 263 FAIL 41 | 956s | #306 PASS [process-services] Count how many processes are currently running using PowerShell.
+[ 305/1400] 21.8% | PASS 264 FAIL 41 | 959s | #305 PASS [process-services] Show detailed configuration (start type, status) of the service BITS u
+[ 306/1400] 21.9% | PASS 265 FAIL 41 | 970s | #312 PASS [storage] Show the free disk space of drive D: in PowerShell.
+[ 307/1400] 21.9% | PASS 266 FAIL 41 | 970s | #311 PASS [storage] Show the free disk space of drive C: in PowerShell.
+[ 308/1400] 22.0% | PASS 267 FAIL 41 | 975s | #313 PASS [storage] Show the free disk space of drive E: in PowerShell.
+[ 309/1400] 22.1% | PASS 268 FAIL 41 | 979s | #307 PASS [process-services] Show memory usage (MB) of the process notepad using PowerShell.
+[ 310/1400] 22.1% | PASS 269 FAIL 41 | 979s | #308 PASS [process-services] Show memory usage (MB) of the process chrome using PowerShell.
+[ 311/1400] 22.2% | PASS 270 FAIL 41 | 985s | #310 PASS [process-services] Show memory usage (MB) of the process Teams using PowerShell.
+[ 312/1400] 22.3% | PASS 271 FAIL 41 | 988s | #291 PASS [process-services] Show the Run registry keys startup programs from PowerShell.
+[ 313/1400] 22.4% | PASS 272 FAIL 41 | 991s | #309 PASS [process-services] Show memory usage (MB) of the process explorer using PowerShell.
+[ 314/1400] 22.4% | PASS 273 FAIL 41 | 991s | #315 PASS [storage] Show free disk space for all drives in PowerShell.
+[ 315/1400] 22.5% | PASS 274 FAIL 41 | 995s | #314 PASS [storage] Show the free disk space of drive F: in PowerShell.
+[ 316/1400] 22.6% | PASS 275 FAIL 41 | 999s | #321 PASS [storage] Check the operational status of physical disks in PowerShell.
+[ 317/1400] 22.6% | PASS 276 FAIL 41 | 999s | #322 PASS [storage] List physical disks with Get-PhysicalDisk.
+[ 318/1400] 22.7% | PASS 277 FAIL 41 | 999s | #319 PASS [storage] Show the health status of all physical disks in PowerShell.
+[ 319/1400] 22.8% | PASS 277 FAIL 42 | 1000s | #317 FAIL [storage] Show all logical disks and free space using WMI/CIM. :: got: wmic logicaldisk get Caption,Size,FreeSpace,DriveLetter </think>
+[ 320/1400] 22.9% | PASS 278 FAIL 42 | 1002s | #323 PASS [storage] List all disks with Get-Disk in PowerShell.
+[ 321/1400] 22.9% | PASS 279 FAIL 42 | 1007s | #320 PASS [storage] Show physical disk model, size and health using PowerShell.
+[ 322/1400] 23.0% | PASS 280 FAIL 42 | 1007s | #318 PASS [storage] Show disk usage summary with Get-PSDrive in PowerShell.
+[ 323/1400] 23.1% | PASS 281 FAIL 42 | 1013s | #330 PASS [storage] Show volumes and drive letters using Get-Volume in PowerShell.
+[ 324/1400] 23.1% | PASS 282 FAIL 42 | 1018s | #325 PASS [storage] List disks and their health status using Get-Disk.
+[ 325/1400] 23.2% | PASS 282 FAIL 43 | 1027s | #327 FAIL [storage] List all partitions on all disks in PowerShell. :: got: Get-PhysicalDisk | Select-Object DiskNumber, FriendlyName, MediaType, Size, HealthStatus | Format-Table -AutoSize
+[ 326/1400] 23.3% | PASS 283 FAIL 43 | 1027s | #326 PASS [storage] Show all disks including offline ones in PowerShell.
+[ 327/1400] 23.4% | PASS 284 FAIL 43 | 1029s | #329 PASS [storage] List partitions of disk 0 in PowerShell.
+[ 328/1400] 23.4% | PASS 284 FAIL 44 | 1030s | #324 FAIL [storage] Show disk number, size and partition style in PowerShell. :: got: Get-PhysicalDisk | Format-List DiskNumber, Size, MediaType Get-Partition | Format-List DiskNumber, Size, PartitionS
+[ 329/1400] 23.5% | PASS 285 FAIL 44 | 1039s | #316 PASS [storage] List all volumes with size and free space in PowerShell.
+[ 330/1400] 23.6% | PASS 286 FAIL 44 | 1042s | #331 PASS [storage] Show free space on volume C: using Get-Volume.
+[ 331/1400] 23.6% | PASS 286 FAIL 45 | 1045s | #328 FAIL [storage] Show partition drive letters and sizes in PowerShell. :: got: Get-PhysicalDisk | Format-Custom '{0} {1} GB' -Property @{Name='DriveLetter', SizeGB=[int]$TotalGB} | Select-Object
+[ 332/1400] 23.7% | PASS 287 FAIL 45 | 1045s | #336 PASS [storage] Format drive E: with the file system exFAT using PowerShell.
+[ 333/1400] 23.8% | PASS 288 FAIL 45 | 1051s | #334 PASS [storage] Show remaining size of volume D: in PowerShell.
+[ 334/1400] 23.9% | PASS 289 FAIL 45 | 1057s | #337 PASS [storage] Format drive F: with the file system NTFS using PowerShell.
+[ 335/1400] 23.9% | PASS 290 FAIL 45 | 1057s | #333 PASS [storage] List volumes with file system type in PowerShell.
+[ 336/1400] 24.0% | PASS 291 FAIL 45 | 1059s | #332 PASS [storage] Show volume health status for all volumes in PowerShell.
+[ 337/1400] 24.1% | PASS 292 FAIL 45 | 1059s | #335 PASS [storage] Format drive E: with the file system NTFS using PowerShell.
+[ 338/1400] 24.1% | PASS 293 FAIL 45 | 1064s | #341 PASS [storage] Check drive C: for file system errors using chkdsk with the /f option.
+[ 339/1400] 24.2% | PASS 294 FAIL 45 | 1065s | #338 PASS [storage] Format drive F: with the file system FAT32 using PowerShell.
+[ 340/1400] 24.3% | PASS 295 FAIL 45 | 1067s | #340 PASS [storage] Format drive E: with the file system FAT32 using PowerShell.
+[ 341/1400] 24.4% | PASS 296 FAIL 45 | 1073s | #342 PASS [storage] Check drive C: for file system errors using chkdsk with the /r option.
+[ 342/1400] 24.4% | PASS 297 FAIL 45 | 1073s | #343 PASS [storage] Check drive D: for file system errors using chkdsk with the /f option.
+[ 343/1400] 24.5% | PASS 298 FAIL 45 | 1076s | #344 PASS [storage] Check drive E: for file system errors using chkdsk with the /r option.
+[ 344/1400] 24.6% | PASS 299 FAIL 45 | 1078s | #345 PASS [storage] Run chkdsk on drive C: with both /f and /r options.
+[ 345/1400] 24.6% | PASS 300 FAIL 45 | 1079s | #339 PASS [storage] Format drive D: with the file system NTFS using PowerShell.
+[ 346/1400] 24.7% | PASS 300 FAIL 46 | 1081s | #346 FAIL [storage] Run chkdsk on drive D: scanning without fixing (read-only scan). :: got: chkdsk D: /f /r
+[ 347/1400] 24.8% | PASS 301 FAIL 46 | 1085s | #347 PASS [storage] Check and repair file system errors on C: from cmd.
+[ 348/1400] 24.9% | PASS 302 FAIL 46 | 1085s | #348 PASS [storage] Schedule a chkdsk scan on drive C: at next reboot.
+[ 349/1400] 24.9% | PASS 302 FAIL 47 | 1085s | #350 FAIL [storage] Optimize/retrim an SSD volume C: using PowerShell. :: got: Trim-Volume -Drive C:
+[ 350/1400] 25.0% | PASS 303 FAIL 47 | 1090s | #351 PASS [storage] Defragment drive D: using the Optimize-Volume cmdlet.
+[ 351/1400] 25.1% | PASS 304 FAIL 47 | 1099s | #349 PASS [storage] Run disk defragmentation on drive C: using PowerShell.
+[ 352/1400] 25.1% | PASS 305 FAIL 47 | 1099s | #353 PASS [storage] Check the SMART / reliability health of physical disks in PowerShell.
+[ 353/1400] 25.2% | PASS 306 FAIL 47 | 1107s | #355 PASS [storage] Check disk SMART status with Get-PhysicalDisk in PowerShell.
+[ 354/1400] 25.3% | PASS 307 FAIL 47 | 1111s | #354 PASS [storage] Show storage reliability counters for physical disks in PowerShell.
+[ 355/1400] 25.4% | PASS 308 FAIL 47 | 1118s | #361 PASS [storage] Remove partition with drive letter E: using PowerShell.
+[ 356/1400] 25.4% | PASS 309 FAIL 47 | 1118s | #357 PASS [storage] Create a new partition on drive F using PowerShell.
+[ 357/1400] 25.5% | PASS 310 FAIL 47 | 1126s | #364 PASS [storage] Show BitLocker encryption status using manage-bde.
+[ 358/1400] 25.6% | PASS 311 FAIL 47 | 1127s | #362 PASS [storage] Take disk number 1 offline using PowerShell.
+[ 359/1400] 25.6% | PASS 312 FAIL 47 | 1132s | #358 PASS [storage] Create a new partition on drive E using PowerShell.
+[ 360/1400] 25.7% | PASS 312 FAIL 48 | 1137s | #360 FAIL [storage] Initialize a new raw disk number 2 using PowerShell. :: got: New-Partition -DriveLetter -UseRemainingFreeSpace -PartitionStyle Primary -PartitionNumber 2 -FileSystem NTFS -Assi
+[ 361/1400] 25.8% | PASS 313 FAIL 48 | 1139s | #365 PASS [storage] Check if drive C: is encrypted with BitLocker.
+[ 362/1400] 25.9% | PASS 313 FAIL 49 | 1142s | #359 FAIL [storage] Clear all data from disk number 1 using PowerShell. :: got: Clear-Content -Path "C:\$" -Force Remove-Item "C:\*" -Recurse -Force Format-Volume -DiskNumber 1 -FileSystem NTFS
+[ 363/1400] 25.9% | PASS 313 FAIL 50 | 1142s | #363 FAIL [storage] Check BitLocker status of all volumes in PowerShell. :: got: Get-Volume | Select-Object DeviceID, FriendlyName, DriveLetter, BitLockerStatus </think>
+[ 364/1400] 26.0% | PASS 314 FAIL 50 | 1154s | #367 PASS [storage] Enable BitLocker on drive C: using PowerShell.
+[ 365/1400] 26.1% | PASS 315 FAIL 50 | 1156s | #356 PASS [storage] Create a new partition on drive E using PowerShell.
+[ 366/1400] 26.1% | PASS 315 FAIL 51 | 1160s | #368 FAIL [storage] Suspend BitLocker protection on drive C: using PowerShell. :: got: Disable-BitLocker -MountPoint C:
+[ 367/1400] 26.2% | PASS 315 FAIL 52 | 1165s | #369 FAIL [storage] Lock the BitLocker-protected drive C: using PowerShell. :: got: Start-BitsLocker -MountPoint C: -Shutdown
+[ 368/1400] 26.3% | PASS 316 FAIL 52 | 1165s | #371 PASS [storage] Enable BitLocker on drive D: using PowerShell.
+[ 369/1400] 26.4% | PASS 316 FAIL 53 | 1177s | #372 FAIL [storage] Suspend BitLocker protection on drive D: using PowerShell. :: got: Disable-BitLockerMount -MountPoint D:
+[ 370/1400] 26.4% | PASS 316 FAIL 54 | 1180s | #373 FAIL [storage] Lock the BitLocker-protected drive D: using PowerShell. :: got: Start-BitLockerProtect -MountPoint D:
+[ 371/1400] 26.5% | PASS 316 FAIL 55 | 1181s | #370 FAIL [storage] Unlock the BitLocker-protected drive C: using PowerShell. :: got: Get-BitLockerVolume -MountPoint C: | Unblock-BitLocker
+[ 372/1400] 26.6% | PASS 316 FAIL 56 | 1189s | #374 FAIL [storage] Unlock the BitLocker-protected drive D: using PowerShell. :: got: Get-BitLockerVolume -MountPoint D: | Unblock-BitLocker
+[ 373/1400] 26.6% | PASS 317 FAIL 56 | 1198s | #352 PASS [storage] Optimize volume D: using Optimize-Volume.
+[ 374/1400] 26.7% | PASS 318 FAIL 56 | 1205s | #380 PASS [storage] Show information about the VHD file C:\VMs\disk.vhdx in PowerShell.
+[ 375/1400] 26.8% | PASS 319 FAIL 56 | 1206s | #375 PASS [storage] Create a new dynamically expanding VHDX file C:\VMs\disk10.vhdx with s
+[ 376/1400] 26.9% | PASS 320 FAIL 56 | 1213s | #383 PASS [storage] Run Disk Cleanup (cleanmgr) from the command line.
+[ 377/1400] 26.9% | PASS 321 FAIL 56 | 1221s | #384 PASS [storage] Run Disk Cleanup for drive C: automatically using cleanmgr /sagerun.
+[ 378/1400] 27.0% | PASS 321 FAIL 57 | 1227s | #376 FAIL [storage] Create a new dynamically expanding VHDX file C:\VMs\disk20.vhdx with s :: got: New-Item -Path "C:\VMs\disk20.vhdx" -ItemType File -Force | New-VHD -Path $PWD\disk20.vhdx -Dynamic -SizeGB 20 -Vhd
+[ 379/1400] 27.1% | PASS 322 FAIL 57 | 1229s | #385 PASS [storage] Open Disk Cleanup with drive selection using cleanmgr /d C:.
+[ 380/1400] 27.1% | PASS 322 FAIL 58 | 1231s | #377 FAIL [storage] Create a new dynamically expanding VHDX file C:\VMs\disk50.vhdx with s :: got: New-Item -Path "C:\VMs\disk50.vhdx" -ItemType File -Force Set-VHD -Path "C:\VMs\disk50.vhdx" -Dynamic -Size 51200
+[ 381/1400] 27.2% | PASS 323 FAIL 58 | 1236s | #382 PASS [storage] List all storage pools in PowerShell.
+[ 382/1400] 27.3% | PASS 324 FAIL 58 | 1236s | #386 PASS [network] Show my IP address configuration using Windows cmd.
+[ 383/1400] 27.4% | PASS 325 FAIL 58 | 1236s | #387 PASS [network] Show all network adapters and IP addresses using ipconfig.
+[ 384/1400] 27.4% | PASS 325 FAIL 59 | 1244s | #381 FAIL [storage] List all VHD files attached to the system using PowerShell. :: got: Get-Volume | Where-Object {$_.DriveLetter -ne " " -and $_.FileSystem -eq "VHD"} | Select-Object DriveLetter, FileSy
+[ 385/1400] 27.5% | PASS 326 FAIL 59 | 1245s | #390 PASS [network] Flush the Windows DNS cache from cmd.
+[ 386/1400] 27.6% | PASS 326 FAIL 60 | 1245s | #391 FAIL [network] Flush the Windows DNS cache using PowerShell. :: got: Clear-DnsServerCache
+[ 387/1400] 27.6% | PASS 327 FAIL 60 | 1246s | #366 PASS [storage] List BitLocker volumes and protection status in PowerShell.
+[ 388/1400] 27.7% | PASS 328 FAIL 60 | 1254s | #388 PASS [network] Show IP addresses for all network interfaces in PowerShell.
+[ 389/1400] 27.8% | PASS 328 FAIL 61 | 1257s | #393 FAIL [network] Show the DNS resolver cache using ipconfig. :: got: ipconfig /displaydns
+[ 390/1400] 27.9% | PASS 329 FAIL 61 | 1259s | #392 PASS [network] Clear the client DNS cache using the Clear-DnsClientCache cmdlet.
+[ 391/1400] 27.9% | PASS 330 FAIL 61 | 1259s | #395 PASS [network] Ping google.com 4 times from cmd.
+[ 392/1400] 28.0% | PASS 330 FAIL 62 | 1265s | #396 FAIL [network] Resolve the IP address of example.com from Windows cmd. :: got: ping example.com </think> ping example.com
+[ 393/1400] 28.1% | PASS 331 FAIL 62 | 1266s | #397 PASS [network] Ping example.com 4 times from cmd.
+[ 394/1400] 28.1% | PASS 332 FAIL 62 | 1268s | #398 PASS [network] Resolve the IP address of github.com from Windows cmd.
+[ 395/1400] 28.2% | PASS 333 FAIL 62 | 1269s | #378 PASS [storage] Mount the VHDX file C:\VMs\disk10.vhdx using PowerShell.
+[ 396/1400] 28.3% | PASS 334 FAIL 62 | 1269s | #399 PASS [network] Ping github.com 4 times from cmd.
+[ 397/1400] 28.4% | PASS 334 FAIL 63 | 1273s | #400 FAIL [network] Resolve the IP address of microsoft.com from Windows cmd. :: got: ping microsoft.com
+[ 398/1400] 28.4% | PASS 335 FAIL 63 | 1273s | #389 PASS [network] Show my IPv4 address using Get-NetIPAddress in PowerShell.
+[ 399/1400] 28.5% | PASS 335 FAIL 64 | 1279s | #404 FAIL [network] Resolve the IP address of openai.com from Windows cmd. :: got: ping openai.com </think>
+[ 400/1400] 28.6% | PASS 336 FAIL 64 | 1279s | #402 PASS [network] Resolve the IP address of cloudflare.com from Windows cmd.
+[ 401/1400] 28.6% | PASS 337 FAIL 64 | 1279s | #401 PASS [network] Ping microsoft.com 4 times from cmd.
+[ 402/1400] 28.7% | PASS 338 FAIL 64 | 1282s | #403 PASS [network] Ping cloudflare.com 4 times from cmd.
+[ 403/1400] 28.8% | PASS 338 FAIL 65 | 1286s | #379 FAIL [storage] Dismount the VHDX file D:\VMs\disk.vhdx using PowerShell. :: got: Get-Disk | Where-Object {$_.DriveLetter -eq 'D'} | Remove-Partition -Confirm:$false | Remove-Partition -Confirm:$fa
+[ 404/1400] 28.9% | PASS 339 FAIL 65 | 1289s | #405 PASS [network] Ping openai.com 4 times from cmd.
+[ 405/1400] 28.9% | PASS 340 FAIL 65 | 1292s | #409 PASS [network] Ping localhost 4 times from cmd.
+[ 406/1400] 29.0% | PASS 341 FAIL 65 | 1292s | #407 PASS [network] Ping akij.net 4 times from cmd.
+[ 407/1400] 29.1% | PASS 342 FAIL 65 | 1293s | #410 PASS [network] Trace the network route to google.com from cmd.
+[ 408/1400] 29.1% | PASS 343 FAIL 65 | 1298s | #411 PASS [network] Trace the network route to example.com from cmd.
+[ 409/1400] 29.2% | PASS 343 FAIL 66 | 1298s | #408 FAIL [network] Resolve the IP address of localhost from Windows cmd. :: got: ping 127.0.0.1
+[ 410/1400] 29.3% | PASS 344 FAIL 66 | 1302s | #412 PASS [network] Trace the network route to github.com from cmd.
+[ 411/1400] 29.4% | PASS 345 FAIL 66 | 1305s | #413 PASS [network] Trace the network route to microsoft.com from cmd.
+[ 412/1400] 29.4% | PASS 346 FAIL 66 | 1306s | #415 PASS [network] Trace the network route to openai.com from cmd.
+[ 413/1400] 29.5% | PASS 347 FAIL 66 | 1306s | #414 PASS [network] Trace the network route to cloudflare.com from cmd.
+[ 414/1400] 29.6% | PASS 348 FAIL 66 | 1313s | #406 PASS [network] Resolve the IP address of akij.net from Windows cmd.
+[ 415/1400] 29.6% | PASS 349 FAIL 66 | 1316s | #417 PASS [network] Test whether example.com accepts TCP connections on port 80 from Power
+[ 416/1400] 29.7% | PASS 350 FAIL 66 | 1323s | #421 PASS [network] Test whether localhost accepts TCP connections on port 3306 from Power
+[ 417/1400] 29.8% | PASS 351 FAIL 66 | 1325s | #420 PASS [network] Test whether microsoft.com accepts TCP connections on port 443 from Po
+[ 418/1400] 29.9% | PASS 352 FAIL 66 | 1325s | #419 PASS [network] Test whether github.com accepts TCP connections on port 443 from Power
+[ 419/1400] 29.9% | PASS 353 FAIL 66 | 1328s | #418 PASS [network] Test whether 1.1.1.1 accepts TCP connections on port 53 from PowerShel
+[ 420/1400] 30.0% | PASS 354 FAIL 66 | 1333s | #416 PASS [network] Test whether google.com accepts TCP connections on port 443 from Power
+[ 421/1400] 30.1% | PASS 355 FAIL 66 | 1337s | #422 PASS [network] Test whether 192.168.1.1 accepts TCP connections on port 80 from Power
+[ 422/1400] 30.1% | PASS 356 FAIL 66 | 1339s | #426 PASS [network] Show all listening ports using netstat.
+[ 423/1400] 30.2% | PASS 357 FAIL 66 | 1342s | #424 PASS [network] List all listening TCP ports and owning process IDs from cmd.
+[ 424/1400] 30.3% | PASS 358 FAIL 66 | 1344s | #423 PASS [network] Test whether 8.8.8.8 accepts TCP connections on port 53 from PowerShel
+[ 425/1400] 30.4% | PASS 359 FAIL 66 | 1348s | #428 PASS [network] Find which process is listening on TCP port 80 on Windows.
+[ 426/1400] 30.4% | PASS 360 FAIL 66 | 1353s | #429 PASS [network] Find which process is listening on TCP port 443 on Windows.
+[ 427/1400] 30.5% | PASS 361 FAIL 66 | 1356s | #430 PASS [network] Find which process is listening on TCP port 8080 on Windows.
+[ 428/1400] 30.6% | PASS 362 FAIL 66 | 1358s | #431 PASS [network] Find which process is listening on TCP port 3389 on Windows.
+[ 429/1400] 30.6% | PASS 363 FAIL 66 | 1359s | #432 PASS [network] Find which process is listening on TCP port 445 on Windows.
+[ 430/1400] 30.7% | PASS 364 FAIL 66 | 1361s | #394 PASS [network] Resolve the IP address of google.com from Windows cmd.
+[ 431/1400] 30.8% | PASS 365 FAIL 66 | 1362s | #433 PASS [network] Find which process is listening on TCP port 53 on Windows.
+[ 432/1400] 30.9% | PASS 366 FAIL 66 | 1369s | #434 PASS [network] Find which process is listening on TCP port 22 on Windows.
+[ 433/1400] 30.9% | PASS 367 FAIL 66 | 1372s | #435 PASS [network] Find which process is listening on TCP port 25 on Windows.
+[ 434/1400] 31.0% | PASS 368 FAIL 66 | 1375s | #436 PASS [network] Find which process is listening on TCP port 110 on Windows.
+[ 435/1400] 31.1% | PASS 369 FAIL 66 | 1375s | #437 PASS [network] Find which process is listening on TCP port 143 on Windows.
+[ 436/1400] 31.1% | PASS 370 FAIL 66 | 1379s | #438 PASS [network] Find which process is listening on TCP port 3306 on Windows.
+[ 437/1400] 31.2% | PASS 371 FAIL 66 | 1379s | #439 PASS [network] Find which process is listening on TCP port 5432 on Windows.
+[ 438/1400] 31.3% | PASS 372 FAIL 66 | 1387s | #440 PASS [network] Find which process is listening on TCP port 6379 on Windows.
+[ 439/1400] 31.4% | PASS 373 FAIL 66 | 1388s | #441 PASS [network] Find which process is listening on TCP port 8000 on Windows.
+[ 440/1400] 31.4% | PASS 374 FAIL 66 | 1392s | #443 PASS [network] Find which process is listening on TCP port 9000 on Windows.
+[ 441/1400] 31.5% | PASS 375 FAIL 66 | 1392s | #442 PASS [network] Find which process is listening on TCP port 8443 on Windows.
+[ 442/1400] 31.6% | PASS 376 FAIL 66 | 1395s | #444 PASS [network] Find which process is listening on TCP port 123 on Windows.
+[ 443/1400] 31.6% | PASS 377 FAIL 66 | 1396s | #445 PASS [network] Find which process is listening on TCP port 161 on Windows.
+[ 444/1400] 31.7% | PASS 378 FAIL 66 | 1403s | #446 PASS [network] Find which process is listening on TCP port 389 on Windows.
+[ 445/1400] 31.8% | PASS 379 FAIL 66 | 1404s | #447 PASS [network] Find which process is listening on TCP port 636 on Windows.
+[ 446/1400] 31.9% | PASS 380 FAIL 66 | 1404s | #450 PASS [network] List all UDP endpoints in PowerShell.
+[ 447/1400] 31.9% | PASS 381 FAIL 66 | 1407s | #427 PASS [network] Show listening TCP endpoints with PID in PowerShell.
+[ 448/1400] 32.0% | PASS 382 FAIL 66 | 1408s | #448 PASS [network] Show all active TCP connections with owning process IDs on Windows.
+[ 449/1400] 32.1% | PASS 383 FAIL 66 | 1408s | #451 PASS [network] Show TCP connections in LISTEN state using Get-NetTCPConnection.
+[ 450/1400] 32.1% | PASS 384 FAIL 66 | 1411s | #452 PASS [network] Show the Windows IP routing table from cmd.
+[ 451/1400] 32.2% | PASS 385 FAIL 66 | 1414s | #453 PASS [network] Show the routing table using Get-NetRoute in PowerShell.
+[ 452/1400] 32.3% | PASS 386 FAIL 66 | 1417s | #455 PASS [network] Show the ARP cache table from cmd.
+[ 453/1400] 32.4% | PASS 387 FAIL 66 | 1417s | #457 PASS [network] Show the neighbor cache using Get-NetNeighbor.
+[ 454/1400] 32.4% | PASS 387 FAIL 67 | 1417s | #456 FAIL [network] Display the ARP entries in PowerShell. :: got: Get-NetARP
+[ 455/1400] 32.5% | PASS 388 FAIL 67 | 1426s | #425 PASS [network] List listening TCP ports with process names using Get-NetTCPConnection
+[ 456/1400] 32.6% | PASS 389 FAIL 67 | 1427s | #449 PASS [network] List established TCP connections in PowerShell.
+[ 457/1400] 32.6% | PASS 390 FAIL 67 | 1433s | #458 PASS [network] List all network adapters and their status in PowerShell.
+[ 458/1400] 32.7% | PASS 391 FAIL 67 | 1436s | #459 PASS [network] Show network adapter names and link speed in PowerShell.
+[ 459/1400] 32.8% | PASS 392 FAIL 67 | 1439s | #460 PASS [network] Show disabled network adapters in PowerShell.
+[ 460/1400] 32.9% | PASS 392 FAIL 68 | 1445s | #462 FAIL [network] Enable the network adapter named "Wi-Fi" using PowerShell. :: got: Get-NetAdapter | Where-Object Name -EQ "Wi-Fi" | Set-NetAdapter -Confirm:$false
+[ 461/1400] 32.9% | PASS 393 FAIL 68 | 1445s | #454 PASS [network] List all IPv4 routes in PowerShell.
+[ 462/1400] 33.0% | PASS 393 FAIL 69 | 1451s | #465 FAIL [network] Enable the network adapter named "Ethernet" using PowerShell. :: got: netsh interface set interface "Ethernet" admin=enable
+[ 463/1400] 33.1% | PASS 393 FAIL 70 | 1453s | #466 FAIL [network] Disable the network adapter named "Ethernet" using PowerShell. :: got: netsh interface set interface "Ethernet" admin=disable
+[ 464/1400] 33.1% | PASS 394 FAIL 70 | 1454s | #463 PASS [network] Disable the network adapter named "Wi-Fi" using PowerShell.
+[ 465/1400] 33.2% | PASS 395 FAIL 70 | 1462s | #461 PASS [network] Show the status of the Wi-Fi adapter using Get-NetAdapter.
+[ 466/1400] 33.3% | PASS 396 FAIL 70 | 1466s | #467 PASS [network] Show IP configuration of the network interface named Ethernet using Po
+[ 467/1400] 33.4% | PASS 397 FAIL 70 | 1476s | #473 PASS [network] Switch the interface named Wi-Fi back to automatic DHCP IP assignment 
+[ 468/1400] 33.4% | PASS 398 FAIL 70 | 1479s | #464 PASS [network] Show IP configuration of the network interface named Wi-Fi using Power
+[ 469/1400] 33.5% | PASS 398 FAIL 71 | 1480s | #469 FAIL [network] Set DNS servers 8.8.8.8 and 8.8.4.4 on the interface named Ethernet in :: got: Set-DnsServerClientAdapter -InterfaceAlias Ethernet -ServerAddresses 8.8.8.8, 8.8.4.4
+[ 470/1400] 33.6% | PASS 399 FAIL 71 | 1487s | #476 PASS [network] Show the current Wi-Fi connection details using netsh.
+[ 471/1400] 33.6% | PASS 399 FAIL 72 | 1494s | #470 FAIL [network] Switch the interface named Ethernet back to automatic DHCP IP assignme :: got: Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\{GUID}" -Name "DHCPEnab
+[ 472/1400] 33.7% | PASS 400 FAIL 72 | 1497s | #475 PASS [network] Show the saved Wi-Fi profiles and their names using netsh.
+[ 473/1400] 33.8% | PASS 401 FAIL 72 | 1502s | #478 PASS [network] Show the saved Wi-Fi profile HomeWiFi including the clear-text passwor
+[ 474/1400] 33.9% | PASS 401 FAIL 73 | 1504s | #472 FAIL [network] Set DNS servers 8.8.8.8 and 8.8.4.4 on the interface named Wi-Fi in Po :: got: Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\Dnscache\Parameters" -Name "Server" -Value "8.8.8.8
+[ 475/1400] 33.9% | PASS 402 FAIL 73 | 1507s | #471 PASS [network] Set a static IPv4 address 192.168.0.50 with prefix length 24 and gatew
+[ 476/1400] 34.0% | PASS 403 FAIL 73 | 1510s | #479 PASS [network] Show the saved Wi-Fi profile OfficeNet including the clear-text passwo
+[ 477/1400] 34.1% | PASS 404 FAIL 73 | 1514s | #480 PASS [network] Show the saved Wi-Fi profile GuestNet including the clear-text passwor
+[ 478/1400] 34.1% | PASS 405 FAIL 73 | 1517s | #482 PASS [network] Show the Windows Firewall status for all profiles from cmd with netsh.
+[ 479/1400] 34.2% | PASS 406 FAIL 73 | 1526s | #484 PASS [network] Show the domain, private and public firewall profiles status in PowerS
+[ 480/1400] 34.3% | PASS 407 FAIL 73 | 1533s | #481 PASS [network] Show all Windows Firewall profile settings using PowerShell.
+[ 481/1400] 34.4% | PASS 407 FAIL 74 | 1537s | #483 FAIL [network] Check whether the Windows Firewall is enabled in PowerShell. :: got: Get-NetFirewallFilter | Where-Object { $_.Name -eq "Windows Defender Firewall" } | Select-Object Name, Enabled
+[ 482/1400] 34.4% | PASS 408 FAIL 74 | 1543s | #468 PASS [network] Set a static IPv4 address 192.168.1.100 with prefix length 24 and gate
+[ 483/1400] 34.5% | PASS 408 FAIL 75 | 1543s | #486 FAIL [network] Disable the Windows Firewall for all profiles using PowerShell. :: got: netsh advfirewall set allprofile state off netsh advfirewall set allprofile state off
+[ 484/1400] 34.6% | PASS 409 FAIL 75 | 1556s | #474 PASS [network] List all saved Wi-Fi profiles on Windows.
+[ 485/1400] 34.6% | PASS 410 FAIL 75 | 1565s | #485 PASS [network] Enable the Windows Firewall for all profiles using PowerShell.
+[ 486/1400] 34.7% | PASS 410 FAIL 76 | 1566s | #487 FAIL [network] Turn on the firewall for the Private profile using PowerShell. :: got: netsh advfirewall set allprofile state on netsh advfirewall set privateprofile state on netsh advfirewall set publi
+[ 487/1400] 34.8% | PASS 411 FAIL 76 | 1573s | #477 PASS [network] Disconnect the current Wi-Fi connection using netsh.
+[ 488/1400] 34.9% | PASS 412 FAIL 76 | 1573s | #489 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8080 named "
+[ 489/1400] 34.9% | PASS 413 FAIL 76 | 1580s | #491 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 445 named "S
+[ 490/1400] 35.0% | PASS 414 FAIL 76 | 1581s | #490 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 3389 named "
+[ 491/1400] 35.1% | PASS 414 FAIL 77 | 1598s | #497 FAIL [network] Remove the Windows Firewall rule named "RDP" using PowerShell. :: got: Get-NetFirewallRule -DisplayName "RDP" | Disable-NetFirewallRule
+[ 492/1400] 35.1% | PASS 415 FAIL 77 | 1600s | #493 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8443 named "
+[ 493/1400] 35.2% | PASS 416 FAIL 77 | 1604s | #494 PASS [network] Create an inbound Windows Firewall rule blocking TCP port 445 using Po
+[ 494/1400] 35.3% | PASS 417 FAIL 77 | 1610s | #495 PASS [network] Create an inbound Windows Firewall rule blocking TCP port 135 using Po
+[ 495/1400] 35.4% | PASS 418 FAIL 77 | 1610s | #496 PASS [network] Create an inbound Windows Firewall rule blocking TCP port 139 using Po
+[ 496/1400] 35.4% | PASS 419 FAIL 77 | 1617s | #498 PASS [network] Show the Windows Firewall rule named "RDP" using PowerShell.
+[ 497/1400] 35.5% | PASS 419 FAIL 78 | 1621s | #499 FAIL [network] Remove the Windows Firewall rule named "SMB" using PowerShell. :: got: Get-NetFirewallRule -DisplayName "SMB" | Disable-NetFirewallRule
+[ 498/1400] 35.6% | PASS 419 FAIL 79 | 1626s | #488 FAIL [network] Turn off the firewall for the Public profile using PowerShell. :: got: netsh advfirewall set allstate on netsh advfirewall set publicstate on netsh advfirewall set publicfirewall off net
+[ 499/1400] 35.6% | PASS 420 FAIL 79 | 1626s | #501 PASS [network] Remove the Windows Firewall rule named "App" using PowerShell.
+[ 500/1400] 35.7% | PASS 421 FAIL 79 | 1631s | #492 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 21 named "FT
+[ 501/1400] 35.8% | PASS 422 FAIL 79 | 1636s | #503 PASS [network] Remove the Windows Firewall rule named "Web8080" using PowerShell.
+[ 502/1400] 35.9% | PASS 423 FAIL 79 | 1636s | #504 PASS [network] Show the Windows Firewall rule named "Web8080" using PowerShell.
+[ 503/1400] 35.9% | PASS 424 FAIL 79 | 1637s | #507 PASS [network] Reset the WinHTTP proxy settings to direct access using netsh.
+[ 504/1400] 36.0% | PASS 425 FAIL 79 | 1645s | #500 PASS [network] Show the Windows Firewall rule named "SMB" using PowerShell.
+[ 505/1400] 36.1% | PASS 426 FAIL 79 | 1650s | #506 PASS [network] Set the WinHTTP proxy to proxy.akij.net:8080 using netsh.
+[ 506/1400] 36.1% | PASS 427 FAIL 79 | 1650s | #502 PASS [network] Show the Windows Firewall rule named "App" using PowerShell.
+[ 507/1400] 36.2% | PASS 428 FAIL 79 | 1652s | #512 PASS [network] Reset the Windows Winsock catalog from cmd.
+[ 508/1400] 36.3% | PASS 429 FAIL 79 | 1657s | #509 PASS [network] Open the Windows hosts file in Notepad.
+[ 509/1400] 36.4% | PASS 430 FAIL 79 | 1661s | #515 PASS [network] Register the DNS names of this computer from cmd.
+[ 510/1400] 36.4% | PASS 431 FAIL 79 | 1661s | #510 PASS [network] Show the contents of the Windows hosts file in PowerShell.
+[ 511/1400] 36.5% | PASS 432 FAIL 79 | 1664s | #514 PASS [network] Release and renew the IP address from cmd.
+[ 512/1400] 36.6% | PASS 433 FAIL 79 | 1665s | #505 PASS [network] Show the current WinHTTP proxy configuration on Windows.
+[ 513/1400] 36.6% | PASS 434 FAIL 79 | 1669s | #518 PASS [network] Show network configuration details with ipconfig /all.
+[ 514/1400] 36.7% | PASS 435 FAIL 79 | 1670s | #517 PASS [network] Show DNS client cache using Get-DnsClientCache.
+[ 515/1400] 36.8% | PASS 436 FAIL 79 | 1675s | #511 PASS [network] Add the entry 10.0.0.5 intranet.local to the Windows hosts file path.
+[ 516/1400] 36.9% | PASS 436 FAIL 80 | 1678s | #519 FAIL [network] Show the DNS servers configured on this PC using PowerShell. :: got: Get-NetDnsServer </think>
+[ 517/1400] 36.9% | PASS 437 FAIL 80 | 1683s | #508 PASS [network] Show the current user WinINET proxy registry values in PowerShell.
+[ 518/1400] 37.0% | PASS 438 FAIL 80 | 1683s | #516 PASS [network] Query the MX records for example.com using nslookup.
+[ 519/1400] 37.1% | PASS 439 FAIL 80 | 1685s | #513 PASS [network] Reset the Windows TCP/IP stack from cmd.
+[ 520/1400] 37.1% | PASS 440 FAIL 80 | 1686s | #521 PASS [network] Show the MAC address of the Ethernet adapter using PowerShell.
+[ 521/1400] 37.2% | PASS 441 FAIL 80 | 1686s | #523 PASS [network] Ping google.com only 1 time from cmd.
+[ 522/1400] 37.3% | PASS 442 FAIL 80 | 1691s | #522 PASS [network] Ping 127.0.0.1 continuously until stopped from cmd.
+[ 523/1400] 37.4% | PASS 442 FAIL 81 | 1696s | #520 FAIL [network] Show the default gateway using PowerShell. :: got: Get-NetRoute -DestinationPrefix "0.0.0.0/0" | Select-Object Gateway
+[ 524/1400] 37.4% | PASS 443 FAIL 81 | 1696s | #524 PASS [network] Show the path MTU to google.com using ping.
+[ 525/1400] 37.5% | PASS 444 FAIL 81 | 1701s | #525 PASS [network] Test connectivity to 8.8.8.8 using ping.
+[ 526/1400] 37.6% | PASS 445 FAIL 81 | 1713s | #532 PASS [monitoring] Show the last 5 events from the System event log in PowerShell.
+[ 527/1400] 37.6% | PASS 446 FAIL 81 | 1716s | #526 PASS [monitoring] Show the last 5 Error-level events from the System event log in PowerS
+[ 528/1400] 37.7% | PASS 447 FAIL 81 | 1720s | #527 PASS [monitoring] Show the last 10 Error-level events from the System event log in Power
+[ 529/1400] 37.8% | PASS 448 FAIL 81 | 1720s | #529 PASS [monitoring] Show the last 25 Error-level events from the System event log in Power
+[ 530/1400] 37.9% | PASS 449 FAIL 81 | 1720s | #528 PASS [monitoring] Show the last 20 Error-level events from the System event log in Power
+[ 531/1400] 37.9% | PASS 450 FAIL 81 | 1724s | #530 PASS [monitoring] Show the last 50 Error-level events from the System event log in Power
+[ 532/1400] 38.0% | PASS 451 FAIL 81 | 1741s | #534 PASS [monitoring] Show the last 10 events from the System event log in PowerShell.
+[ 533/1400] 38.1% | PASS 452 FAIL 81 | 1741s | #537 PASS [monitoring] Show System/Application events with Event ID 41 in PowerShell.
+[ 534/1400] 38.1% | PASS 453 FAIL 81 | 1748s | #536 PASS [monitoring] Show the last 20 events from the System event log in PowerShell.
+[ 535/1400] 38.2% | PASS 454 FAIL 81 | 1753s | #538 PASS [monitoring] Show System/Application events with Event ID 6005 in PowerShell.
+[ 536/1400] 38.3% | PASS 455 FAIL 81 | 1756s | #531 PASS [monitoring] Show the last 5 Error-level events from the Application event log in P
+[ 537/1400] 38.4% | PASS 456 FAIL 81 | 1759s | #533 PASS [monitoring] Show the last 10 Error-level events from the Application event log in 
+[ 538/1400] 38.4% | PASS 457 FAIL 81 | 1759s | #539 PASS [monitoring] Show System/Application events with Event ID 6006 in PowerShell.
+[ 539/1400] 38.5% | PASS 458 FAIL 81 | 1776s | #540 PASS [monitoring] Show System/Application events with Event ID 1074 in PowerShell.
+[ 540/1400] 38.6% | PASS 459 FAIL 81 | 1776s | #541 PASS [monitoring] Show System/Application events with Event ID 7031 in PowerShell.
+[ 541/1400] 38.6% | PASS 460 FAIL 81 | 1781s | #535 PASS [monitoring] Show the last 20 Error-level events from the Application event log in 
+[ 542/1400] 38.7% | PASS 461 FAIL 81 | 1782s | #544 PASS [monitoring] Show System/Application events with Event ID 7000 in PowerShell.
+[ 543/1400] 38.8% | PASS 462 FAIL 81 | 1784s | #542 PASS [monitoring] Show System/Application events with Event ID 7034 in PowerShell.
+[ 544/1400] 38.9% | PASS 463 FAIL 81 | 1787s | #545 PASS [monitoring] Show System/Application events with Event ID 7009 in PowerShell.
+[ 545/1400] 38.9% | PASS 464 FAIL 81 | 1790s | #543 PASS [monitoring] Show System/Application events with Event ID 7045 in PowerShell.
+[ 546/1400] 39.0% | PASS 465 FAIL 81 | 1795s | #546 PASS [monitoring] Show System/Application events with Event ID 7026 in PowerShell.
+[ 547/1400] 39.1% | PASS 466 FAIL 81 | 1804s | #547 PASS [monitoring] Show System/Application events with Event ID 1001 in PowerShell.
+[ 548/1400] 39.1% | PASS 467 FAIL 81 | 1804s | #548 PASS [monitoring] Show System/Application events with Event ID 1000 in PowerShell.
+[ 549/1400] 39.2% | PASS 468 FAIL 81 | 1814s | #550 PASS [monitoring] Show System/Application events with Event ID 104 in PowerShell.
+[ 550/1400] 39.3% | PASS 469 FAIL 81 | 1815s | #549 PASS [monitoring] Show System/Application events with Event ID 1026 in PowerShell.
+[ 551/1400] 39.4% | PASS 470 FAIL 81 | 1818s | #551 PASS [monitoring] Show System/Application events with Event ID 1102 in PowerShell.
+[ 552/1400] 39.4% | PASS 471 FAIL 81 | 1821s | #552 PASS [monitoring] Show System/Application events with Event ID 4624 in PowerShell.
+[ 553/1400] 39.5% | PASS 472 FAIL 81 | 1822s | #553 PASS [monitoring] Show System/Application events with Event ID 4625 in PowerShell.
+[ 554/1400] 39.6% | PASS 473 FAIL 81 | 1830s | #554 PASS [monitoring] Show System/Application events with Event ID 4688 in PowerShell.
+[ 555/1400] 39.6% | PASS 474 FAIL 81 | 1830s | #556 PASS [monitoring] Show System/Application events with Event ID 4740 in PowerShell.
+[ 556/1400] 39.7% | PASS 475 FAIL 81 | 1830s | #555 PASS [monitoring] Show System/Application events with Event ID 4720 in PowerShell.
+[ 557/1400] 39.8% | PASS 476 FAIL 81 | 1838s | #564 PASS [monitoring] Clear the System event log using wevtutil.
+[ 558/1400] 39.9% | PASS 477 FAIL 81 | 1846s | #562 PASS [monitoring] Show Security event log entries in PowerShell.
+[ 559/1400] 39.9% | PASS 478 FAIL 81 | 1850s | #560 PASS [monitoring] Count the number of Error events in the System log in PowerShell.
+[ 560/1400] 40.0% | PASS 479 FAIL 81 | 1857s | #561 PASS [monitoring] Show Setup event log errors in PowerShell.
+[ 561/1400] 40.1% | PASS 480 FAIL 81 | 1860s | #563 PASS [monitoring] Export the System event log to C:\Logs\system.evtx using wevtutil.
+[ 562/1400] 40.1% | PASS 481 FAIL 81 | 1867s | #566 PASS [monitoring] Show total and free RAM using CIM in PowerShell.
+[ 563/1400] 40.2% | PASS 482 FAIL 81 | 1870s | #558 PASS [monitoring] Show Application event errors from the last hour in PowerShell.
+[ 564/1400] 40.3% | PASS 483 FAIL 81 | 1870s | #568 PASS [monitoring] Show the percentage of free memory on Windows.
+[ 565/1400] 40.4% | PASS 484 FAIL 81 | 1874s | #567 PASS [monitoring] Show memory usage with Get-Counter in PowerShell.
+[ 566/1400] 40.4% | PASS 485 FAIL 81 | 1877s | #565 PASS [monitoring] Show available physical memory in PowerShell.
+[ 567/1400] 40.5% | PASS 486 FAIL 81 | 1891s | #574 PASS [monitoring] Show processor time percentage using Get-Counter in PowerShell.
+[ 568/1400] 40.6% | PASS 487 FAIL 81 | 1902s | #572 PASS [monitoring] Get the last boot time from Win32_OperatingSystem.
+[ 569/1400] 40.6% | PASS 488 FAIL 81 | 1903s | #557 PASS [monitoring] Show System event log errors from the last 24 hours in PowerShell.
+[ 570/1400] 40.7% | PASS 489 FAIL 81 | 1906s | #559 PASS [monitoring] Show the newest 10 critical events from the System log in PowerShell.
+[ 571/1400] 40.8% | PASS 490 FAIL 81 | 1907s | #577 PASS [monitoring] Open Resource Monitor on Windows.
+[ 572/1400] 40.9% | PASS 491 FAIL 81 | 1910s | #576 PASS [monitoring] Open Performance Monitor on Windows.
+[ 573/1400] 40.9% | PASS 492 FAIL 81 | 1913s | #575 PASS [monitoring] Monitor CPU usage over 3 samples using Get-Counter in PowerShell.
+[ 574/1400] 41.0% | PASS 493 FAIL 81 | 1914s | #578 PASS [security] List all local user accounts on Windows in PowerShell.
+[ 575/1400] 41.1% | PASS 493 FAIL 82 | 1916s | #570 FAIL [monitoring] Show the last Windows boot time in PowerShell. :: got: Get-EventLog -LogName System -Source EventTime -Newest 1 | Select-Object TimeGenerated </think> Get-EventLog -LogNa
+[ 576/1400] 41.1% | PASS 494 FAIL 82 | 1916s | #579 PASS [security] Show all local users using net user from cmd.
+[ 577/1400] 41.2% | PASS 495 FAIL 82 | 1919s | #580 PASS [security] List local user accounts with Get-LocalUser.
+[ 578/1400] 41.3% | PASS 496 FAIL 82 | 1921s | #573 PASS [monitoring] Show the top 5 processes by CPU usage using Get-Counter in PowerShell.
+[ 579/1400] 41.4% | PASS 497 FAIL 82 | 1929s | #583 PASS [security] Delete the local user account testuser using PowerShell.
+[ 580/1400] 41.4% | PASS 498 FAIL 82 | 1931s | #586 PASS [security] Delete the local user account alice using PowerShell.
+[ 581/1400] 41.5% | PASS 498 FAIL 83 | 1934s | #582 FAIL [security] Disable the local user account testuser using PowerShell. :: got: Remove-Item -Path "C:\Users\testuser" -Force
+[ 582/1400] 41.6% | PASS 498 FAIL 84 | 1934s | #585 FAIL [security] Disable the local user account alice using PowerShell. :: got: Remove-Item "C:\Users\alice" -Force
+[ 583/1400] 41.6% | PASS 498 FAIL 85 | 1939s | #569 FAIL [monitoring] Show system uptime in days in PowerShell. :: got: Get-Process | Select-Object IdleTime | Format-List -Property IdleTimeDays = @{Label="Days";Expression={[math]::Roun
+[ 584/1400] 41.7% | PASS 499 FAIL 85 | 1944s | #589 PASS [security] Delete the local user account bob using PowerShell.
+[ 585/1400] 41.8% | PASS 500 FAIL 85 | 1945s | #581 PASS [security] Create a new local user named testuser using PowerShell.
+[ 586/1400] 41.9% | PASS 501 FAIL 85 | 1945s | #584 PASS [security] Create a new local user named alice using PowerShell.
+[ 587/1400] 41.9% | PASS 501 FAIL 86 | 1948s | #588 FAIL [security] Disable the local user account bob using PowerShell. :: got: Remove-Item "C:\Users\bob" -Force
+[ 588/1400] 42.0% | PASS 502 FAIL 86 | 1951s | #591 PASS [security] Disable the local user account backupadmin using PowerShell.
+[ 589/1400] 42.1% | PASS 503 FAIL 86 | 1956s | #592 PASS [security] Delete the local user account backupadmin using PowerShell.
+[ 590/1400] 42.1% | PASS 504 FAIL 86 | 1956s | #594 PASS [security] Disable the local user account helpdesk using PowerShell.
+[ 591/1400] 42.2% | PASS 505 FAIL 86 | 1961s | #587 PASS [security] Create a new local user named bob using PowerShell.
+[ 592/1400] 42.3% | PASS 506 FAIL 86 | 1961s | #595 PASS [security] Delete the local user account helpdesk using PowerShell.
+[ 593/1400] 42.4% | PASS 506 FAIL 87 | 1967s | #571 FAIL [monitoring] Show how long Windows has been running using CIM. :: got: wmic os get LoadAverage,OSBuildNumber,OSVersion,OSArchitecture,OSDescription,OSBuildNumber,OSArchitecture,OSDescrip
+[ 594/1400] 42.4% | PASS 507 FAIL 87 | 1967s | #597 PASS [security] Disable the local user account devops using PowerShell.
+[ 595/1400] 42.5% | PASS 508 FAIL 87 | 1969s | #598 PASS [security] Delete the local user account devops using PowerShell.
+[ 596/1400] 42.6% | PASS 509 FAIL 87 | 1973s | #600 PASS [security] Disable the local user account tempuser using PowerShell.
+[ 597/1400] 42.6% | PASS 510 FAIL 87 | 1973s | #590 PASS [security] Create a new local user named backupadmin using PowerShell.
+[ 598/1400] 42.7% | PASS 511 FAIL 87 | 1978s | #601 PASS [security] Delete the local user account tempuser using PowerShell.
+[ 599/1400] 42.8% | PASS 512 FAIL 87 | 1983s | #604 PASS [security] Delete the local user account student using PowerShell.
+[ 600/1400] 42.9% | PASS 513 FAIL 87 | 1984s | #593 PASS [security] Create a new local user named helpdesk using PowerShell.
+[ 601/1400] 42.9% | PASS 514 FAIL 87 | 1989s | #605 PASS [security] Reset the password of local user testuser using PowerShell.
+[ 602/1400] 43.0% | PASS 515 FAIL 87 | 1992s | #606 PASS [security] Reset the password of local user alice using PowerShell.
+[ 603/1400] 43.1% | PASS 516 FAIL 87 | 1992s | #599 PASS [security] Create a new local user named tempuser using PowerShell.
+[ 604/1400] 43.1% | PASS 517 FAIL 87 | 1995s | #596 PASS [security] Create a new local user named devops using PowerShell.
+[ 605/1400] 43.2% | PASS 518 FAIL 87 | 1998s | #602 PASS [security] Create a new local user named student using PowerShell.
+[ 606/1400] 43.3% | PASS 519 FAIL 87 | 1998s | #603 PASS [security] Disable the local user account student using PowerShell.
+[ 607/1400] 43.4% | PASS 520 FAIL 87 | 1998s | #609 PASS [security] List all local groups in PowerShell.
+[ 608/1400] 43.4% | PASS 521 FAIL 87 | 1998s | #607 PASS [security] Reset the password of local user bob using PowerShell.
+[ 609/1400] 43.5% | PASS 522 FAIL 87 | 2002s | #610 PASS [security] Show all local groups using net localgroup from cmd.
+[ 610/1400] 43.6% | PASS 523 FAIL 87 | 2005s | #608 PASS [security] Reset the password of local user backupadmin using PowerShell.
+[ 611/1400] 43.6% | PASS 524 FAIL 87 | 2008s | #612 PASS [security] Show the members of the local Users group using net localgroup.
+[ 612/1400] 43.7% | PASS 525 FAIL 87 | 2012s | #611 PASS [security] List the members of the local Administrators group in PowerShell.
+[ 613/1400] 43.8% | PASS 526 FAIL 87 | 2012s | #614 PASS [security] Add the local user bob to the local group Users.
+[ 614/1400] 43.9% | PASS 527 FAIL 87 | 2012s | #613 PASS [security] Add the local user alice to the local group Administrators.
+[ 615/1400] 43.9% | PASS 528 FAIL 87 | 2015s | #616 PASS [security] Add the local user helpdesk to the local group Administrators.
+[ 616/1400] 44.0% | PASS 529 FAIL 87 | 2016s | #617 PASS [security] Add the local user testuser to the local group Users.
+[ 617/1400] 44.1% | PASS 530 FAIL 87 | 2018s | #618 PASS [security] Add the local user student to the local group Users.
+[ 618/1400] 44.1% | PASS 531 FAIL 87 | 2020s | #620 PASS [security] Show the current user name from cmd.
+[ 619/1400] 44.2% | PASS 532 FAIL 87 | 2020s | #619 PASS [security] Show the current logged in user and group memberships from cmd.
+[ 620/1400] 44.3% | PASS 533 FAIL 87 | 2020s | #615 PASS [security] Add the local user devops to the local group Remote Desktop Users.
+[ 621/1400] 44.4% | PASS 534 FAIL 87 | 2025s | #621 PASS [security] Show all privileges of the current user from cmd.
+[ 622/1400] 44.4% | PASS 535 FAIL 87 | 2025s | #622 PASS [security] Show currently logged on users using query user.
+[ 623/1400] 44.5% | PASS 536 FAIL 87 | 2027s | #623 PASS [security] Show the current user name in PowerShell using $env:USERNAME.
+[ 624/1400] 44.6% | PASS 537 FAIL 87 | 2030s | #627 PASS [security] Show SMB shares on this computer using PowerShell (Data).
+[ 625/1400] 44.6% | PASS 538 FAIL 87 | 2034s | #629 PASS [security] Show SMB shares on this computer using PowerShell (Public).
+[ 626/1400] 44.7% | PASS 539 FAIL 87 | 2034s | #625 PASS [security] Show SMB shares on this computer using PowerShell (Share1).
+[ 627/1400] 44.8% | PASS 540 FAIL 87 | 2041s | #630 PASS [security] Show the ACL permissions of C:\Temp in PowerShell.
+[ 628/1400] 44.9% | PASS 541 FAIL 87 | 2045s | #631 PASS [security] Show permissions of a file using Get-Acl in PowerShell.
+[ 629/1400] 44.9% | PASS 542 FAIL 87 | 2045s | #626 PASS [security] Create an SMB share named Data for folder D:\Data using PowerShell.
+[ 630/1400] 45.0% | PASS 543 FAIL 87 | 2046s | #632 PASS [security] Grant FullControl permission on C:\Temp to user alice using icacls.
+[ 631/1400] 45.1% | PASS 544 FAIL 87 | 2049s | #628 PASS [security] Create an SMB share named Public for folder C:\Users\Public using Powe
+[ 632/1400] 45.1% | PASS 545 FAIL 87 | 2053s | #633 PASS [security] Grant Read permission on D:\Data to Everyone using icacls.
+[ 633/1400] 45.2% | PASS 546 FAIL 87 | 2056s | #635 PASS [security] Show permissions of C:\Temp using icacls.
+[ 634/1400] 45.3% | PASS 547 FAIL 87 | 2068s | #636 PASS [security] Read the registry key values at HKLM:\Software\Microsoft\Windows\Curre
+[ 635/1400] 45.4% | PASS 548 FAIL 87 | 2069s | #638 PASS [security] Read the registry key values at HKLM:\Software\Microsoft\Windows NT\Cu
+[ 636/1400] 45.4% | PASS 549 FAIL 87 | 2071s | #637 PASS [security] Read the registry key values at HKCU:\Software\Microsoft\Windows\Curre
+[ 637/1400] 45.5% | PASS 550 FAIL 87 | 2071s | #639 PASS [security] Read the registry key values at HKCU:\Software\Microsoft\Windows\Curre
+[ 638/1400] 45.6% | PASS 551 FAIL 87 | 2078s | #640 PASS [security] Read the registry key values at HKLM:\SOFTWARE\Microsoft\Windows\Curre
+[ 639/1400] 45.6% | PASS 552 FAIL 87 | 2078s | #641 PASS [security] Read the registry key values at HKLM:\SYSTEM\CurrentControlSet\Service
+[ 640/1400] 45.7% | PASS 553 FAIL 87 | 2088s | #642 PASS [security] Create a new registry key HKCU:\Software\MyApp using PowerShell.
+[ 641/1400] 45.8% | PASS 554 FAIL 87 | 2094s | #645 PASS [security] Delete the registry value HKCU:\Software\MyApp\Setting using PowerShel
+[ 642/1400] 45.9% | PASS 555 FAIL 87 | 2098s | #646 PASS [security] Delete the registry key HKCU:\Software\MyApp using PowerShell.
+[ 643/1400] 45.9% | PASS 556 FAIL 87 | 2098s | #648 PASS [security] Import the registry file C:\Temp\backup.reg using reg import.
+[ 644/1400] 46.0% | PASS 557 FAIL 87 | 2098s | #647 PASS [security] Export the registry key HKLM:\Software\Microsoft\Windows\CurrentVersio
+[ 645/1400] 46.1% | PASS 558 FAIL 87 | 2103s | #643 PASS [security] Set the registry value HKCU:\Software\MyApp\Setting to 1 using PowerSh
+[ 646/1400] 46.1% | PASS 559 FAIL 87 | 2108s | #650 PASS [security] Force an immediate Group Policy update from cmd.
+[ 647/1400] 46.2% | PASS 560 FAIL 87 | 2108s | #644 PASS [security] Create a registry value with New-ItemProperty under HKCU:\Software\MyA
+[ 648/1400] 46.3% | PASS 561 FAIL 87 | 2110s | #649 PASS [security] Save the HKLM\SYSTEM registry hive to C:\Temp\system.hiv using reg sav
+[ 649/1400] 46.4% | PASS 562 FAIL 87 | 2110s | #653 PASS [security] Refresh Group Policy settings using gpupdate.
+[ 650/1400] 46.4% | PASS 563 FAIL 87 | 2114s | #652 PASS [security] Generate an HTML Group Policy report file C:\Temp\gp.html using gpresu
+[ 651/1400] 46.5% | PASS 564 FAIL 87 | 2116s | #651 PASS [security] Show the Resultant Set of Policy report for the current user with gpre
+[ 652/1400] 46.6% | PASS 565 FAIL 87 | 2117s | #624 PASS [security] Create an SMB share named Share1 for folder D:\Share1 using PowerShell
+[ 653/1400] 46.6% | PASS 566 FAIL 87 | 2125s | #660 PASS [security] Show Defender threat detection history in PowerShell.
+[ 654/1400] 46.7% | PASS 567 FAIL 87 | 2126s | #656 PASS [security] Start a quick Microsoft Defender scan using PowerShell.
+[ 655/1400] 46.8% | PASS 568 FAIL 87 | 2131s | #657 PASS [security] Start a full Microsoft Defender scan using PowerShell.
+[ 656/1400] 46.9% | PASS 569 FAIL 87 | 2131s | #654 PASS [security] Show the Microsoft Defender antivirus status in PowerShell.
+[ 657/1400] 46.9% | PASS 570 FAIL 87 | 2135s | #634 PASS [security] Take ownership of C:\Temp recursively using takeown.
+[ 658/1400] 47.0% | PASS 571 FAIL 87 | 2136s | #661 PASS [security] Show Microsoft Defender threat history using Get-MpThreat.
+[ 659/1400] 47.1% | PASS 572 FAIL 87 | 2136s | #662 PASS [security] Show the current PowerShell execution policy.
+[ 660/1400] 47.1% | PASS 572 FAIL 88 | 2136s | #658 FAIL [security] Update Microsoft Defender antivirus signatures using PowerShell. :: got: Start-Process msv1_0.exe -ArgumentList "/update" -Wait
+[ 661/1400] 47.2% | PASS 572 FAIL 89 | 2143s | #663 FAIL [security] Set the PowerShell execution policy to RemoteSigned for the current us :: got: powershell -ExecutionPolicy RemoteSigned
+[ 662/1400] 47.3% | PASS 573 FAIL 89 | 2148s | #666 PASS [security] Show the execution policy for all scopes in PowerShell.
+[ 663/1400] 47.4% | PASS 574 FAIL 89 | 2150s | #668 PASS [system-admin] Install Google Chrome using winget.
+[ 664/1400] 47.4% | PASS 575 FAIL 89 | 2151s | #669 PASS [system-admin] Install Mozilla Firefox using winget.
+[ 665/1400] 47.5% | PASS 576 FAIL 89 | 2151s | #667 PASS [system-admin] Install 7-Zip using winget.
+[ 666/1400] 47.6% | PASS 576 FAIL 90 | 2154s | #655 FAIL [security] Check if real-time protection is enabled in Defender. :: got: Get-MpPreference | Select-Object RealTimeProtectionProperty,RealTimeProtectionEnabled Get-MpPreference | Select-Obj
+[ 667/1400] 47.6% | PASS 577 FAIL 90 | 2162s | #672 PASS [system-admin] Install Git for Windows using winget.
+[ 668/1400] 47.7% | PASS 578 FAIL 90 | 2162s | #671 PASS [system-admin] Install Notepad++ using winget.
+[ 669/1400] 47.8% | PASS 579 FAIL 90 | 2162s | #670 PASS [system-admin] Install Visual Studio Code using winget.
+[ 670/1400] 47.9% | PASS 580 FAIL 90 | 2162s | #673 PASS [system-admin] Install VLC media player using winget.
+[ 671/1400] 47.9% | PASS 581 FAIL 90 | 2171s | #677 PASS [system-admin] Uninstall Mozilla Firefox using winget.
+[ 672/1400] 48.0% | PASS 582 FAIL 90 | 2173s | #675 PASS [system-admin] Uninstall 7-Zip using winget.
+[ 673/1400] 48.1% | PASS 583 FAIL 90 | 2173s | #676 PASS [system-admin] Uninstall Google Chrome using winget.
+[ 674/1400] 48.1% | PASS 584 FAIL 90 | 2174s | #674 PASS [system-admin] Install Python 3.12 using winget.
+[ 675/1400] 48.2% | PASS 585 FAIL 90 | 2174s | #665 PASS [security] Set the PowerShell execution policy to Unrestricted for the local mach
+[ 676/1400] 48.3% | PASS 586 FAIL 90 | 2174s | #678 PASS [system-admin] Uninstall Visual Studio Code using winget.
+[ 677/1400] 48.4% | PASS 587 FAIL 90 | 2181s | #679 PASS [system-admin] Upgrade all installed packages using winget.
+[ 678/1400] 48.4% | PASS 588 FAIL 90 | 2184s | #664 PASS [security] Set the PowerShell execution policy to Bypass for the current process 
+[ 679/1400] 48.5% | PASS 589 FAIL 90 | 2189s | #681 PASS [system-admin] Search for the 7-Zip package using winget.
+[ 680/1400] 48.6% | PASS 589 FAIL 91 | 2189s | #685 FAIL [system-admin] List installed Windows updates/hotfixes in PowerShell. :: got: Get-WindowsUpdate
+[ 681/1400] 48.6% | PASS 590 FAIL 91 | 2191s | #680 PASS [system-admin] List installed software using winget.
+[ 682/1400] 48.7% | PASS 591 FAIL 91 | 2194s | #683 PASS [system-admin] List installed Appx packages in PowerShell.
+[ 683/1400] 48.8% | PASS 592 FAIL 91 | 2197s | #684 PASS [system-admin] Remove the Appx package Microsoft.BingWeather in PowerShell.
+[ 684/1400] 48.9% | PASS 593 FAIL 91 | 2204s | #689 PASS [system-admin] Show the Windows Update service status (wuauserv) in PowerShell.
+[ 685/1400] 48.9% | PASS 594 FAIL 91 | 2207s | #687 PASS [system-admin] Install an MSI update file C:\Temp\update.msi silently using wusa?
+[ 686/1400] 49.0% | PASS 595 FAIL 91 | 2207s | #688 PASS [system-admin] Uninstall update KB5034441 using wusa from cmd.
+[ 687/1400] 49.1% | PASS 595 FAIL 92 | 2213s | #686 FAIL [system-admin] Show the most recent 10 installed hotfixes in PowerShell. :: got: Get-WindowsUpdate -IncludePreInstalledUpdates | Select-Object -First 10 | Format-List *
+[ 688/1400] 49.1% | PASS 596 FAIL 92 | 2216s | #693 PASS [system-admin] List all installed Windows drivers with driverquery from cmd.
+[ 689/1400] 49.2% | PASS 597 FAIL 92 | 2216s | #691 PASS [system-admin] Check the PendingFileRenameOperations registry value to see if a reboo
+[ 690/1400] 49.3% | PASS 598 FAIL 92 | 2221s | #694 PASS [system-admin] List all third-party driver packages with pnputil.
+[ 691/1400] 49.4% | PASS 598 FAIL 93 | 2221s | #659 FAIL [security] Add the folder C:\Temp to Microsoft Defender exclusions in PowerShell. :: got: Add-Item -Path "C:\Temp" -Path "C:\Temp" -Filter "Exclusions" -ErrorAction SilentlyContinue -Force | Add-Content -P
+[ 692/1400] 49.4% | PASS 599 FAIL 93 | 2236s | #692 PASS [system-admin] List Windows Update related services in PowerShell.
+[ 693/1400] 49.5% | PASS 600 FAIL 93 | 2246s | #695 PASS [system-admin] Add/install a driver package C:\Driver\driver.inf with pnputil.
+[ 694/1400] 49.6% | PASS 601 FAIL 93 | 2249s | #696 PASS [system-admin] Delete the driver package oem42.inf using pnputil.
+[ 695/1400] 49.6% | PASS 602 FAIL 93 | 2260s | #690 PASS [system-admin] Stop the Windows Update service and clear the SoftwareDistribution cac
+[ 696/1400] 49.7% | PASS 603 FAIL 93 | 2267s | #701 PASS [system-admin] List all installed printers on Windows in PowerShell.
+[ 697/1400] 49.8% | PASS 604 FAIL 93 | 2267s | #699 PASS [system-admin] List devices with status Error using Get-PnpDevice.
+[ 698/1400] 49.9% | PASS 605 FAIL 93 | 2272s | #697 PASS [system-admin] List all PnP devices in PowerShell.
+[ 699/1400] 49.9% | PASS 606 FAIL 93 | 2274s | #700 PASS [system-admin] Show all Plug and Play devices using CIM Win32_PnPEntity.
+[ 700/1400] 50.0% | PASS 607 FAIL 93 | 2277s | #702 PASS [system-admin] Show the printer named "Microsoft Print to PDF" in PowerShell.
+[ 701/1400] 50.1% | PASS 608 FAIL 93 | 2278s | #703 PASS [system-admin] List print jobs for all printers using Get-PrintJob in PowerShell.
+[ 702/1400] 50.1% | PASS 608 FAIL 94 | 2282s | #698 FAIL [system-admin] List PnP devices with problems/errors in PowerShell. :: got: Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Enum\ | Where-Object { $_.Value -match "Error" } | Select-Object Na
+[ 703/1400] 50.2% | PASS 609 FAIL 94 | 2292s | #704 PASS [system-admin] List printers with their port and driver in PowerShell.
+[ 704/1400] 50.3% | PASS 610 FAIL 94 | 2296s | #706 PASS [system-admin] Remove the printer named OfficePrinter using PowerShell.
+[ 705/1400] 50.4% | PASS 611 FAIL 94 | 2297s | #682 PASS [system-admin] List installed programs from the registry uninstall keys in PowerShell
+[ 706/1400] 50.4% | PASS 612 FAIL 94 | 2299s | #707 PASS [system-admin] List sound devices on Windows using CIM in PowerShell.
+[ 707/1400] 50.5% | PASS 613 FAIL 94 | 2314s | #711 PASS [system-admin] Show graphics card details using CIM in PowerShell.
+[ 708/1400] 50.6% | PASS 614 FAIL 94 | 2319s | #708 PASS [system-admin] Show audio devices with their status using Get-PnpDevice in PowerShell
+[ 709/1400] 50.6% | PASS 615 FAIL 94 | 2319s | #713 PASS [system-admin] List all display adapters in PowerShell.
+[ 710/1400] 50.7% | PASS 615 FAIL 95 | 2322s | #712 FAIL [system-admin] Show the GPU driver version in PowerShell. :: got: Get-ItemProperty -Path 'devmgr.dll' -Name 'DriverVersion' | Select-Object -ExpandProperty DriverVersion
+[ 711/1400] 50.8% | PASS 616 FAIL 95 | 2325s | #715 PASS [system-admin] Generate a battery report using powercfg from cmd.
+[ 712/1400] 50.9% | PASS 617 FAIL 95 | 2326s | #709 PASS [system-admin] List all PnP audio devices in PowerShell.
+[ 713/1400] 50.9% | PASS 618 FAIL 95 | 2331s | #718 PASS [system-admin] Show current power requests using powercfg /requests.
+[ 714/1400] 51.0% | PASS 619 FAIL 95 | 2331s | #717 PASS [system-admin] Show the last wake source using powercfg.
+[ 715/1400] 51.1% | PASS 620 FAIL 95 | 2331s | #716 PASS [system-admin] Generate a battery health report XML using powercfg /batteryreport /xm
+[ 716/1400] 51.1% | PASS 621 FAIL 95 | 2334s | #719 PASS [system-admin] List all power schemes using powercfg /list.
+[ 717/1400] 51.2% | PASS 622 FAIL 95 | 2338s | #720 PASS [system-admin] Show the active power scheme using powercfg /getactivescheme.
+[ 718/1400] 51.3% | PASS 623 FAIL 95 | 2339s | #722 PASS [system-admin] Generate an energy report using powercfg /energy.
+[ 719/1400] 51.4% | PASS 624 FAIL 95 | 2343s | #721 PASS [system-admin] Set the power scheme High performance using powercfg /setactive.
+[ 720/1400] 51.4% | PASS 625 FAIL 95 | 2343s | #723 PASS [system-admin] Open Device Manager from the Run dialog.
+[ 721/1400] 51.5% | PASS 626 FAIL 95 | 2343s | #724 PASS [system-admin] Open Services management console from Run.
+[ 722/1400] 51.6% | PASS 627 FAIL 95 | 2346s | #725 PASS [system-admin] Open Disk Management from Run.
+[ 723/1400] 51.6% | PASS 628 FAIL 95 | 2348s | #729 PASS [system-admin] Open Registry Editor from Run.
+[ 724/1400] 51.7% | PASS 628 FAIL 96 | 2348s | #727 FAIL [system-admin] Open Computer Management from Run. :: got: msconfig
+[ 725/1400] 51.8% | PASS 629 FAIL 96 | 2348s | #726 PASS [system-admin] Open Event Viewer from Run.
+[ 726/1400] 51.9% | PASS 630 FAIL 96 | 2353s | #728 PASS [system-admin] Open Task Scheduler from Run.
+[ 727/1400] 51.9% | PASS 631 FAIL 96 | 2355s | #731 PASS [system-admin] Open Resource Monitor from Run.
+[ 728/1400] 52.0% | PASS 632 FAIL 96 | 2355s | #730 PASS [system-admin] Open Performance Monitor from Run.
+[ 729/1400] 52.1% | PASS 633 FAIL 96 | 2357s | #732 PASS [system-admin] Open Windows Firewall with Advanced Security console.
+[ 730/1400] 52.1% | PASS 633 FAIL 97 | 2357s | #733 FAIL [system-admin] Open System Properties from Run. :: got: msinfo32
+[ 731/1400] 52.2% | PASS 633 FAIL 98 | 2361s | #735 FAIL [system-admin] Open Power Options from Run. :: got: powercfg
+[ 732/1400] 52.3% | PASS 634 FAIL 98 | 2365s | #734 PASS [system-admin] Open Programs and Features from Run.
+[ 733/1400] 52.4% | PASS 635 FAIL 98 | 2368s | #738 PASS [recovery] Run System File Checker to scan and repair Windows system files.
+[ 734/1400] 52.4% | PASS 636 FAIL 98 | 2368s | #736 PASS [system-admin] Open Sound settings control panel applet.
+[ 735/1400] 52.5% | PASS 637 FAIL 98 | 2372s | #705 PASS [system-admin] Add a new local printer named OfficePrinter using Microsoft Print to P
+[ 736/1400] 52.6% | PASS 638 FAIL 98 | 2375s | #739 PASS [recovery] Run sfc /scannow from an elevated command prompt.
+[ 737/1400] 52.6% | PASS 639 FAIL 98 | 2379s | #742 PASS [recovery] Check the health of the Windows image using DISM /CheckHealth.
+[ 738/1400] 52.7% | PASS 640 FAIL 98 | 2383s | #741 PASS [recovery] Repair the Windows component store online using DISM.
+[ 739/1400] 52.8% | PASS 641 FAIL 98 | 2383s | #710 PASS [system-admin] Show the Win32_SoundDevice information in PowerShell.
+[ 740/1400] 52.9% | PASS 642 FAIL 98 | 2386s | #743 PASS [recovery] Scan the Windows image for corruption using DISM /ScanHealth.
+[ 741/1400] 52.9% | PASS 643 FAIL 98 | 2390s | #745 PASS [recovery] Restart Windows immediately from cmd.
+[ 742/1400] 53.0% | PASS 644 FAIL 98 | 2390s | #740 PASS [recovery] Repair corrupted Windows system files with SFC in PowerShell.
+[ 743/1400] 53.1% | PASS 645 FAIL 98 | 2393s | #747 PASS [recovery] Restart the computer using the PowerShell Restart-Computer cmdlet.
+[ 744/1400] 53.1% | PASS 646 FAIL 98 | 2394s | #746 PASS [recovery] Shut down Windows immediately from cmd.
+[ 745/1400] 53.2% | PASS 647 FAIL 98 | 2396s | #748 PASS [recovery] Shut down the computer using the PowerShell Stop-Computer cmdlet.
+[ 746/1400] 53.3% | PASS 648 FAIL 98 | 2397s | #750 PASS [recovery] Cancel a pending Windows shutdown from cmd.
+[ 747/1400] 53.4% | PASS 649 FAIL 98 | 2405s | #744 PASS [recovery] Repair the Windows image using DISM /RestoreHealth from PowerShell.
+[ 748/1400] 53.4% | PASS 650 FAIL 98 | 2405s | #753 PASS [recovery] Show the Windows Boot Configuration Data (boot entries) from cmd.
+[ 749/1400] 53.5% | PASS 651 FAIL 98 | 2405s | #714 PASS [system-admin] Show the monitor information using Win32_DesktopMonitor in PowerShell.
+[ 750/1400] 53.6% | PASS 652 FAIL 98 | 2408s | #749 PASS [recovery] Restart Windows into the advanced startup options menu from cmd.
+[ 751/1400] 53.6% | PASS 652 FAIL 99 | 2412s | #754 FAIL [recovery] Enable the Windows Recovery Environment using reagentc. :: got: reagent /setrecoveryenabled yes
+[ 752/1400] 53.7% | PASS 653 FAIL 99 | 2415s | #755 PASS [recovery] Show information about the Windows Recovery Environment using reagentc
+[ 753/1400] 53.8% | PASS 654 FAIL 99 | 2416s | #756 PASS [recovery] Run bootrec /fixmbr to repair the master boot record.
+[ 754/1400] 53.9% | PASS 655 FAIL 99 | 2416s | #757 PASS [recovery] Run bootrec /rebuildbcd to rebuild the BCD store.
+[ 755/1400] 53.9% | PASS 656 FAIL 99 | 2431s | #752 PASS [recovery] Turn off Safe Mode boot using bcdedit.
+[ 756/1400] 54.0% | PASS 657 FAIL 99 | 2434s | #751 PASS [recovery] Configure Windows to boot into Safe Mode with Minimal drivers using bc
+[ 757/1400] 54.1% | PASS 658 FAIL 99 | 2438s | #758 PASS [recovery] Use Windows Startup Repair from the recovery environment (command name
+[ 758/1400] 54.1% | PASS 658 FAIL 100 | 2438s | #762 FAIL [recovery] List available System Restore points in PowerShell. :: got: Get-SystemRestorePoint | Select-Object Name, Description, Ready, TimeCreated </think>
+[ 759/1400] 54.2% | PASS 658 FAIL 101 | 2447s | #759 FAIL [recovery] Create a System Restore point named "Before Update" using PowerShell w :: got: Start-ComputerRestore -Description "Before Update" -Type MODIFY_SETTINGS </think> Start-ComputerRestore -Descriptio
+[ 760/1400] 54.3% | PASS 658 FAIL 102 | 2447s | #766 FAIL [recovery] Open System Protection settings from the Run dialog. :: got: control sysdm.cpl </think>
+[ 761/1400] 54.4% | PASS 659 FAIL 102 | 2455s | #768 PASS [recovery] Reset this PC removing everything using systemreset -factoryreset (cmd
+[ 762/1400] 54.4% | PASS 660 FAIL 102 | 2455s | #767 PASS [recovery] Reset this PC keeping files using the systemreset command.
+[ 763/1400] 54.5% | PASS 660 FAIL 103 | 2455s | #761 FAIL [recovery] Create a System Restore point named "Clean State" using PowerShell wit :: got: Start-ComputerRestorePoint -Description "Clean State" -Type ApplicationInstall Start-ComputerRestorePoint -Descript
+[ 764/1400] 54.6% | PASS 661 FAIL 103 | 2460s | #765 PASS [recovery] Roll back the system to a restore point using Restore-Computer in Powe
+[ 765/1400] 54.6% | PASS 662 FAIL 103 | 2465s | #771 PASS [recovery] Open Windows Recovery Environment (WinRE) from Windows settings comman
+[ 766/1400] 54.7% | PASS 662 FAIL 104 | 2465s | #764 FAIL [recovery] Restore the computer to restore point sequence number 12 using PowerSh :: got: Start-ComputerRestore -RestorePoint 12 Start-ComputerRestore -RestorePoint 12
+[ 767/1400] 54.8% | PASS 662 FAIL 105 | 2468s | #737 FAIL [system-admin] Open Internet Properties control panel applet. :: got: control.exe /name Microsoft.MicrosoftEdge -page https://edge.microsoft.com/settings netsh int ip show ipconfig /all
+[ 768/1400] 54.9% | PASS 663 FAIL 105 | 2469s | #772 PASS [recovery] Run a quick check of system files using sfc /verifyonly.
+[ 769/1400] 54.9% | PASS 663 FAIL 106 | 2470s | #763 FAIL [recovery] Enable System Protection/System Restore on drive C: using PowerShell. :: got: Get-Volume | Where-Object {$_.DriveLetter -eq "C"} | Set-Volume -DriveLetter C -SystemProtectionEnabled $true
+[ 770/1400] 55.0% | PASS 664 FAIL 106 | 2476s | #775 PASS [recovery] Run the Windows Memory Diagnostic tool from the Run dialog.
+[ 771/1400] 55.1% | PASS 664 FAIL 107 | 2481s | #774 FAIL [recovery] Show the Windows setup/repair log file path for DISM. :: got: C:\Windows\Logs\CBS\CBS.log
+[ 772/1400] 55.1% | PASS 665 FAIL 107 | 2485s | #776 PASS [recovery] Check disk errors on drive C: with chkdsk /f /r from cmd.
+[ 773/1400] 55.2% | PASS 666 FAIL 107 | 2485s | #769 PASS [recovery] Create a Windows system image backup to D:\Backup using wbadmin.
+[ 774/1400] 55.3% | PASS 666 FAIL 108 | 2490s | #778 FAIL [recovery] Show installed optional features using DISM /Get-Features. :: got: Get-WindowsOptionalFeature -Online -Format List
+[ 775/1400] 55.4% | PASS 667 FAIL 108 | 2492s | #770 PASS [recovery] Start a system state backup to D:\Backup using wbadmin.
+[ 776/1400] 55.4% | PASS 668 FAIL 108 | 2497s | #773 PASS [recovery] Run a full offline repair of the Windows component store on drive C: u
+[ 777/1400] 55.5% | PASS 668 FAIL 109 | 2499s | #760 FAIL [recovery] Create a System Restore point named "Before Driver Install" using Powe :: got: Create-VSSBackupPoint -Description "Before Driver Install" -IncludeControlledFileSystem -UseComputerRegistry -UseAp
+[ 778/1400] 55.6% | PASS 669 FAIL 109 | 2503s | #779 PASS [recovery] Enable Windows optional feature SMB1Protocol using DISM /Enable-Featur
+[ 779/1400] 55.6% | PASS 669 FAIL 110 | 2503s | #782 FAIL [sysinfo] Show the OS install date in PowerShell. :: got: Get-ComputerInfo | Select-Object InstallDate </think>
+[ 780/1400] 55.7% | PASS 669 FAIL 111 | 2503s | #783 FAIL [sysinfo] Show total physical memory using Win32_ComputerSystem. :: got: wmic OS Get TotalPhysicalMemory /Value
+[ 781/1400] 55.8% | PASS 670 FAIL 111 | 2509s | #780 PASS [sysinfo] Show the Windows version and build number using CIM in PowerShell.
+[ 782/1400] 55.9% | PASS 670 FAIL 112 | 2512s | #784 FAIL [sysinfo] Show the computer manufacturer and model using PowerShell. :: got: Get-ComputerInfo | Select-Object Manufacturer, Model
+[ 783/1400] 55.9% | PASS 670 FAIL 113 | 2521s | #789 FAIL [sysinfo] List installed RAM modules with capacity and speed in PowerShell. :: got: Get-PhysicalMemory | Select-Object Capacity, Speed
+[ 784/1400] 56.0% | PASS 671 FAIL 113 | 2521s | #781 PASS [sysinfo] Show the Windows edition/caption using Win32_OperatingSystem.
+[ 785/1400] 56.1% | PASS 672 FAIL 113 | 2528s | #777 PASS [recovery] Show the last shutdown/boot time from event log using Get-WinEvent.
+[ 786/1400] 56.1% | PASS 672 FAIL 114 | 2530s | #785 FAIL [sysinfo] Show the BIOS serial number in PowerShell. :: got: Get-ComputerInfo | Select-Object SerialNumber Get-ComputerInfo | Select-Object SerialNumber
+[ 787/1400] 56.2% | PASS 672 FAIL 115 | 2535s | #788 FAIL [sysinfo] Show the CPU architecture and manufacturer using Win32_Processor. :: got: wmic cpu get Name,NumberOfLogicalProcessors,NumberOfCores,NumberOfThreads,Manufacturer,MaxSpeed,CurrentSpeed,Archit
+[ 788/1400] 56.3% | PASS 672 FAIL 116 | 2536s | #787 FAIL [sysinfo] Show the CPU name and core count in PowerShell. :: got: Get-ComputerInfo | Select-Object Processor, NumberOfCores </think> Get-ComputerInfo | Select-Object Processor, Numb
+[ 789/1400] 56.4% | PASS 673 FAIL 116 | 2540s | #790 PASS [sysinfo] Show the motherboard model using Win32_BaseBoard in PowerShell.
+[ 790/1400] 56.4% | PASS 673 FAIL 117 | 2542s | #792 FAIL [sysinfo] List all logical disks and free space using WMI. :: got: wmic logicaldisk get Caption,FreeSpace,Size,DriveLetter </think>
+[ 791/1400] 56.5% | PASS 674 FAIL 117 | 2543s | #796 PASS [sysinfo] Show the current username and domain from cmd.
+[ 792/1400] 56.6% | PASS 675 FAIL 117 | 2543s | #791 PASS [sysinfo] Show the GPU name and driver version using CIM in PowerShell.
+[ 793/1400] 56.6% | PASS 675 FAIL 118 | 2546s | #795 FAIL [sysinfo] Show the computer hostname from cmd. :: got: echo %COMPUTERNAME%
+[ 794/1400] 56.7% | PASS 676 FAIL 118 | 2552s | #801 PASS [sysinfo] Show full system information using the systeminfo command from cmd.
+[ 795/1400] 56.8% | PASS 677 FAIL 118 | 2552s | #798 PASS [sysinfo] Show the value of the PATH environment variable in PowerShell.
+[ 796/1400] 56.9% | PASS 678 FAIL 118 | 2556s | #799 PASS [sysinfo] Show the PowerShell version in PowerShell.
+[ 797/1400] 56.9% | PASS 679 FAIL 118 | 2560s | #794 PASS [sysinfo] Show network adapter configuration using Win32_NetworkAdapterConfigura
+[ 798/1400] 57.0% | PASS 680 FAIL 118 | 2560s | #802 PASS [sysinfo] Open System Information (msinfo32) from the Run dialog.
+[ 799/1400] 57.1% | PASS 681 FAIL 118 | 2560s | #804 PASS [sysinfo] Show the Windows version from cmd using ver.
+[ 800/1400] 57.1% | PASS 682 FAIL 118 | 2560s | #803 PASS [sysinfo] Open DirectX Diagnostic Tool (dxdiag) from the Run dialog.
+[ 801/1400] 57.2% | PASS 683 FAIL 118 | 2566s | #805 PASS [sysinfo] Show the computer name using hostname in cmd.
+[ 802/1400] 57.3% | PASS 684 FAIL 118 | 2568s | #793 PASS [sysinfo] Show physical disk model and serial number using Win32_DiskDrive.
+[ 803/1400] 57.4% | PASS 685 FAIL 118 | 2571s | #806 PASS [sysinfo] Show the Windows product activation status using slmgr /xpr.
+[ 804/1400] 57.4% | PASS 686 FAIL 118 | 2571s | #807 PASS [sysinfo] Show the Windows product key using slmgr /dlv.
+[ 805/1400] 57.5% | PASS 686 FAIL 119 | 2572s | #800 FAIL [sysinfo] Show the .NET Framework versions installed on Windows. :: got: Get-ItemProperty HKLM:\SOFTWARE\Microsoft\.NETFramework | Select-Object Version
+[ 806/1400] 57.6% | PASS 686 FAIL 120 | 2578s | #808 FAIL [sysinfo] Show the current time zone in PowerShell. :: got: Get-LocalMachine | Select-Object TimeZone
+[ 807/1400] 57.6% | PASS 687 FAIL 120 | 2582s | #810 PASS [sysinfo] Sync the system time with the domain time server using w32tm.
+[ 808/1400] 57.7% | PASS 688 FAIL 120 | 2583s | #813 PASS [sysinfo] Which WMI/CIM class gives the operating system version and build? Repl
+[ 809/1400] 57.8% | PASS 689 FAIL 120 | 2583s | #812 PASS [sysinfo] Show Windows uptime in Task Manager style using wmic os get lastbootup
+[ 810/1400] 57.9% | PASS 690 FAIL 120 | 2590s | #814 PASS [sysinfo] Which WMI/CIM class gives the BIOS serial number? Reply with the class
+[ 811/1400] 57.9% | PASS 691 FAIL 120 | 2592s | #811 PASS [sysinfo] Show system boot time using systeminfo in cmd.
+[ 812/1400] 58.0% | PASS 692 FAIL 120 | 2595s | #815 PASS [sysinfo] Which WMI/CIM class gives the installed CPU details? Reply with the cl
+[ 813/1400] 58.1% | PASS 693 FAIL 120 | 2596s | #816 PASS [sysinfo] Which WMI/CIM class gives logical disks and free space? Reply with the
+[ 814/1400] 58.1% | PASS 694 FAIL 120 | 2596s | #817 PASS [sysinfo] Which WMI/CIM class gives installed physical memory modules? Reply wit
+[ 815/1400] 58.2% | PASS 694 FAIL 121 | 2601s | #809 FAIL [sysinfo] Set the Windows time zone to UTC in PowerShell. :: got: [Get-Date].Format = "yyyy-MM-dd HH:mm:ss" [System.DateTime]::UtcNow
+[ 816/1400] 58.3% | PASS 695 FAIL 121 | 2601s | #818 PASS [sysinfo] Which WMI/CIM class gives the graphics card details? Reply with the cl
+[ 817/1400] 58.4% | PASS 696 FAIL 121 | 2606s | #820 PASS [sysinfo] Which WMI/CIM class gives installed software products? Reply with the 
+[ 818/1400] 58.4% | PASS 697 FAIL 121 | 2606s | #819 PASS [sysinfo] Which WMI/CIM class gives network adapter IP configuration? Reply with
+[ 819/1400] 58.5% | PASS 698 FAIL 121 | 2606s | #821 PASS [sysinfo] Which WMI/CIM class gives installed printers? Reply with the class nam
+[ 820/1400] 58.6% | PASS 699 FAIL 121 | 2606s | #822 PASS [sysinfo] Which WMI/CIM class gives battery status and capacity? Reply with the 
+[ 821/1400] 58.6% | PASS 699 FAIL 122 | 2613s | #786 FAIL [sysinfo] Show the BIOS version in PowerShell. :: got: Get-Content C:\Windows\System32\drivers\fwupj.dll | Select-String -Pattern "BIOS" -Context 50,50 | Select-Object -F
+[ 822/1400] 58.7% | PASS 700 FAIL 122 | 2613s | #824 PASS [sysinfo] Which WMI/CIM class gives the motherboard details? Reply with the clas
+[ 823/1400] 58.8% | PASS 701 FAIL 122 | 2614s | #825 PASS [sysinfo] Which WMI/CIM class gives currently running processes? Reply with the 
+[ 824/1400] 58.9% | PASS 702 FAIL 122 | 2614s | #826 PASS [sysinfo] Which WMI/CIM class gives Windows services? Reply with the class name 
+[ 825/1400] 58.9% | PASS 703 FAIL 122 | 2618s | #828 PASS [sysinfo] Which WMI/CIM class gives user accounts? Reply with the class name onl
+[ 826/1400] 59.0% | PASS 703 FAIL 123 | 2619s | #827 FAIL [sysinfo] Which WMI/CIM class gives scheduled jobs? Reply with the class name on :: got: Win32_ScheduledTask
+[ 827/1400] 59.1% | PASS 703 FAIL 124 | 2626s | #823 FAIL [sysinfo] Which WMI/CIM class gives the computer manufacturer and model? Reply w :: got: Win32_ComputerSystem </think> Win32_ComputerSystem
+[ 828/1400] 59.1% | PASS 704 FAIL 124 | 2626s | #830 PASS [sysinfo] Which WMI/CIM class gives the sound device details? Reply with the cla
+[ 829/1400] 59.2% | PASS 704 FAIL 125 | 2626s | #829 FAIL [sysinfo] Which WMI/CIM class gives installed drivers? Reply with the class name :: got: Win32_PnPEntity
+[ 830/1400] 59.3% | PASS 705 FAIL 125 | 2631s | #833 PASS [sysinfo] List Windows services via Win32_Service using CIM in PowerShell.
+[ 831/1400] 59.4% | PASS 706 FAIL 125 | 2633s | #836 PASS [sysinfo] Show the current date and time in PowerShell.
+[ 832/1400] 59.4% | PASS 707 FAIL 125 | 2634s | #837 PASS [cmd-gui] List all files including hidden ones from cmd.
+[ 833/1400] 59.5% | PASS 708 FAIL 125 | 2637s | #838 PASS [cmd-gui] List all files in a directory and its subdirectories from cmd.
+[ 834/1400] 59.6% | PASS 709 FAIL 125 | 2637s | #835 PASS [sysinfo] Show hostname using $env:COMPUTERNAME in PowerShell.
+[ 835/1400] 59.6% | PASS 710 FAIL 125 | 2640s | #832 PASS [sysinfo] List running processes with Win32_Process via CIM in PowerShell.
+[ 836/1400] 59.7% | PASS 711 FAIL 125 | 2642s | #839 PASS [cmd-gui] List files in wide format from cmd.
+[ 837/1400] 59.8% | PASS 712 FAIL 125 | 2646s | #843 PASS [cmd-gui] List files with attributes using dir /a from cmd.
+[ 838/1400] 59.9% | PASS 713 FAIL 125 | 2647s | #841 PASS [cmd-gui] Show a directory tree including files from cmd.
+[ 839/1400] 59.9% | PASS 714 FAIL 125 | 2650s | #842 PASS [cmd-gui] List only .log files in the current directory from cmd.
+[ 840/1400] 60.0% | PASS 715 FAIL 125 | 2655s | #844 PASS [cmd-gui] List files sorted by date from cmd.
+[ 841/1400] 60.1% | PASS 716 FAIL 125 | 2659s | #845 PASS [cmd-gui] Compare two files from cmd using fc.
+[ 842/1400] 60.1% | PASS 717 FAIL 125 | 2659s | #846 PASS [cmd-gui] Search for the text "error" in a file from cmd using findstr.
+[ 843/1400] 60.2% | PASS 718 FAIL 125 | 2665s | #847 PASS [cmd-gui] Search for lines containing "hello" in all .txt files recursively usin
+[ 844/1400] 60.3% | PASS 719 FAIL 125 | 2665s | #797 PASS [sysinfo] List all environment variables in PowerShell.
+[ 845/1400] 60.4% | PASS 720 FAIL 125 | 2668s | #834 PASS [sysinfo] Show system boot time with (Get-CimInstance Win32_OperatingSystem).Las
+[ 846/1400] 60.4% | PASS 721 FAIL 125 | 2671s | #852 PASS [cmd-gui] Show the current user name from cmd.
+[ 847/1400] 60.5% | PASS 722 FAIL 125 | 2674s | #831 PASS [sysinfo] Show all Win32_LogicalDisk drives using Get-WmiObject in PowerShell.
+[ 848/1400] 60.6% | PASS 723 FAIL 125 | 2675s | #850 PASS [cmd-gui] Show the version of Windows from cmd.
+[ 849/1400] 60.6% | PASS 724 FAIL 125 | 2675s | #853 PASS [cmd-gui] Show running tasks from cmd.
+[ 850/1400] 60.7% | PASS 724 FAIL 126 | 2679s | #851 FAIL [cmd-gui] Show the hostname from cmd. :: got: echo %COMPUTERNAME%
+[ 851/1400] 60.8% | PASS 725 FAIL 126 | 2680s | #854 PASS [cmd-gui] Show running tasks with full details using tasklist /v.
+[ 852/1400] 60.9% | PASS 725 FAIL 127 | 2681s | #849 FAIL [cmd-gui] Show the volume name and serial number of drive C: from cmd. :: got: wmic logicaldisk where "DriveLetter='C'" get Volume,SerialNumber
+[ 853/1400] 60.9% | PASS 726 FAIL 127 | 2681s | #848 PASS [cmd-gui] Find files containing "TODO" in a directory using findstr.
+[ 854/1400] 61.0% | PASS 727 FAIL 127 | 2686s | #858 PASS [cmd-gui] Show a list of all environment variables from cmd using set.
+[ 855/1400] 61.1% | PASS 727 FAIL 128 | 2687s | #861 FAIL [cmd-gui] Show the current directory from cmd. :: got: pwd
+[ 856/1400] 61.1% | PASS 728 FAIL 128 | 2688s | #856 PASS [cmd-gui] Query the status of a service from cmd using sc query.
+[ 857/1400] 61.2% | PASS 729 FAIL 128 | 2688s | #857 PASS [cmd-gui] Query the configuration of a service using sc qc.
+[ 858/1400] 61.3% | PASS 730 FAIL 128 | 2692s | #859 PASS [cmd-gui] Set an environment variable for the current session from cmd.
+[ 859/1400] 61.4% | PASS 731 FAIL 128 | 2693s | #863 PASS [cmd-gui] Clear the cmd screen.
+[ 860/1400] 61.4% | PASS 732 FAIL 128 | 2695s | #862 PASS [cmd-gui] Change the current directory and drive to D:\ in cmd.
+[ 861/1400] 61.5% | PASS 733 FAIL 128 | 2696s | #860 PASS [cmd-gui] Set a persistent user environment variable using setx.
+[ 862/1400] 61.6% | PASS 734 FAIL 128 | 2696s | #855 PASS [cmd-gui] Force-kill a process from cmd.
+[ 863/1400] 61.6% | PASS 735 FAIL 128 | 2699s | #866 PASS [cmd-gui] Open the Control Panel from cmd using control.
+[ 864/1400] 61.7% | PASS 736 FAIL 128 | 2699s | #865 PASS [cmd-gui] Start a remote desktop connection from cmd using mstsc.
+[ 865/1400] 61.8% | PASS 737 FAIL 128 | 2701s | #864 PASS [cmd-gui] Change the command prompt window title to Test from cmd.
+[ 866/1400] 61.9% | PASS 737 FAIL 129 | 2706s | #868 FAIL [cmd-gui] Open Network Connections (ncpa.cpl) from Run. :: got: netplwz
+[ 867/1400] 61.9% | PASS 738 FAIL 129 | 2708s | #871 PASS [cmd-gui] Open Power Options applet (powercfg.cpl) from Run.
+[ 868/1400] 62.0% | PASS 739 FAIL 129 | 2709s | #872 PASS [cmd-gui] Open Date and Time applet (timedate.cpl) from Run.
+[ 869/1400] 62.1% | PASS 740 FAIL 129 | 2709s | #870 PASS [cmd-gui] Open System Properties applet (sysdm.cpl) from Run.
+[ 870/1400] 62.1% | PASS 741 FAIL 129 | 2712s | #869 PASS [cmd-gui] Open Sound settings applet (mmsys.cpl) from Run.
+[ 871/1400] 62.2% | PASS 742 FAIL 129 | 2712s | #873 PASS [cmd-gui] Open Mouse Properties applet (main.cpl) from Run.
+[ 872/1400] 62.3% | PASS 743 FAIL 129 | 2719s | #867 PASS [cmd-gui] Open the Programs and Features control panel applet from cmd.
+[ 873/1400] 62.4% | PASS 744 FAIL 129 | 2719s | #876 PASS [cmd-gui] Open Windows Features applet (optionalfeatures.exe) from Run.
+[ 874/1400] 62.4% | PASS 745 FAIL 129 | 2719s | #875 PASS [cmd-gui] Open Region settings applet (intl.cpl) from Run.
+[ 875/1400] 62.5% | PASS 746 FAIL 129 | 2719s | #877 PASS [cmd-gui] Open Windows Update settings from Run (control /name Microsoft.Windows
+[ 876/1400] 62.6% | PASS 747 FAIL 129 | 2719s | #879 PASS [cmd-gui] Open User Accounts applet (netplwiz) from Run.
+[ 877/1400] 62.6% | PASS 747 FAIL 130 | 2723s | #878 FAIL [cmd-gui] Open Bluetooth devices applet (bthprops.cpl) from Run. :: got: bthprops.cpl
+[ 878/1400] 62.7% | PASS 747 FAIL 131 | 2726s | #874 FAIL [cmd-gui] Open Keyboard Properties applet (main.cpl). :: got: msconfig /kb </think> msconfig /kb
+[ 879/1400] 62.8% | PASS 747 FAIL 132 | 2729s | #883 FAIL [cmd-gui] Open the Windows Settings page "display" from the Run dialog. :: got: settings:display
+[ 880/1400] 62.9% | PASS 747 FAIL 133 | 2730s | #880 FAIL [cmd-gui] Open Advanced System Settings from the Run dialog. :: got: msinfo32
+[ 881/1400] 62.9% | PASS 747 FAIL 134 | 2732s | #881 FAIL [cmd-gui] Open Printers folder from cmd (control printers). :: got: printui.exe /t
+[ 882/1400] 63.0% | PASS 747 FAIL 135 | 2735s | #884 FAIL [cmd-gui] Open the Windows Settings page "network-wifi" from the Run dialog. :: got: settings:network-wifi </think>
+[ 883/1400] 63.1% | PASS 747 FAIL 136 | 2737s | #888 FAIL [cmd-gui] Open the Windows Settings page "notifications" from the Run dialog. :: got: settings:notifications
+[ 884/1400] 63.1% | PASS 747 FAIL 137 | 2741s | #887 FAIL [cmd-gui] Open the Windows Settings page "bluetooth" from the Run dialog. :: got: settings:bluetooth </think>
+[ 885/1400] 63.2% | PASS 748 FAIL 137 | 2741s | #889 PASS [cmd-gui] Open the Windows Settings page "appsfeatures" from the Run dialog.
+[ 886/1400] 63.3% | PASS 748 FAIL 138 | 2743s | #891 FAIL [cmd-gui] Open the Windows Settings page "sound" from the Run dialog. :: got: run sound
+[ 887/1400] 63.4% | PASS 748 FAIL 139 | 2744s | #890 FAIL [cmd-gui] Open the Windows Settings page "windowsdefender" from the Run dialog. :: got: control msc </think>
+[ 888/1400] 63.4% | PASS 749 FAIL 139 | 2748s | #882 PASS [cmd-gui] Open Windows Defender Firewall control panel applet (firewall.cpl).
+[ 889/1400] 63.5% | PASS 750 FAIL 139 | 2749s | #886 PASS [cmd-gui] Open the Windows Settings page "about" from the Run dialog.
+[ 890/1400] 63.6% | PASS 751 FAIL 139 | 2753s | #893 PASS [cmd-gui] Open the special folder shell:startup from the Run dialog.
+[ 891/1400] 63.6% | PASS 752 FAIL 139 | 2753s | #894 PASS [cmd-gui] Open the special folder shell:common startup from the Run dialog.
+[ 892/1400] 63.7% | PASS 753 FAIL 139 | 2757s | #895 PASS [cmd-gui] Open the special folder shell:sendto from the Run dialog.
+[ 893/1400] 63.8% | PASS 754 FAIL 139 | 2759s | #885 PASS [cmd-gui] Open the Windows Settings page "windowsupdate" from the Run dialog.
+[ 894/1400] 63.9% | PASS 755 FAIL 139 | 2759s | #896 PASS [cmd-gui] Open the special folder shell:appsfolder from the Run dialog.
+[ 895/1400] 63.9% | PASS 756 FAIL 139 | 2760s | #899 PASS [cmd-gui] Open Windows Memory Diagnostic (mdsched.exe) from Run.
+[ 896/1400] 64.0% | PASS 757 FAIL 139 | 2762s | #898 PASS [cmd-gui] Open System Configuration (msconfig) from Run.
+[ 897/1400] 64.1% | PASS 758 FAIL 139 | 2763s | #840 PASS [cmd-gui] List files sorted by size from cmd.
+[ 898/1400] 64.1% | PASS 759 FAIL 139 | 2767s | #902 PASS [cmd-gui] Open Registry Editor (regedit) from Run.
+[ 899/1400] 64.2% | PASS 760 FAIL 139 | 2767s | #900 PASS [cmd-gui] Open DirectX Diagnostic Tool (dxdiag) from Run.
+[ 900/1400] 64.3% | PASS 761 FAIL 139 | 2768s | #903 PASS [cmd-gui] Open Services console (services.msc) from Run.
+[ 901/1400] 64.4% | PASS 762 FAIL 139 | 2770s | #901 PASS [cmd-gui] Open System Information (msinfo32) from Run.
+[ 902/1400] 64.4% | PASS 763 FAIL 139 | 2770s | #897 PASS [cmd-gui] Open Task Manager from the Run dialog.
+[ 903/1400] 64.5% | PASS 764 FAIL 139 | 2775s | #904 PASS [cmd-gui] Open Event Viewer (eventvwr.msc) from Run.
+[ 904/1400] 64.6% | PASS 765 FAIL 139 | 2779s | #907 PASS [cmd-gui] Copy a file and overwrite the destination using cmd copy /y.
+[ 905/1400] 64.6% | PASS 766 FAIL 139 | 2781s | #910 PASS [cmd-gui] Move a file with cmd move.
+[ 906/1400] 64.7% | PASS 767 FAIL 139 | 2783s | #906 PASS [cmd-gui] Use if exist in a batch command to check for C:\Temp.
+[ 907/1400] 64.8% | PASS 768 FAIL 139 | 2783s | #911 PASS [cmd-gui] Rename a file with cmd ren.
+[ 908/1400] 64.9% | PASS 769 FAIL 139 | 2787s | #908 PASS [cmd-gui] Copy a directory tree with robocopy mirror mode.
+[ 909/1400] 64.9% | PASS 770 FAIL 139 | 2787s | #913 PASS [cmd-gui] Show file attributes using attrib from cmd.
+[ 910/1400] 65.0% | PASS 771 FAIL 139 | 2790s | #912 PASS [cmd-gui] Create a directory with cmd md.
+[ 911/1400] 65.1% | PASS 772 FAIL 139 | 2795s | #914 PASS [cmd-gui] Change file attributes to hidden using attrib +h.
+[ 912/1400] 65.1% | PASS 773 FAIL 139 | 2797s | #905 PASS [cmd-gui] Create a batch file loop that echoes 1 to 5 from cmd using for /L.
+[ 913/1400] 65.2% | PASS 774 FAIL 139 | 2800s | #916 PASS [cmd-gui] Show the robocopy help page.
+[ 914/1400] 65.3% | PASS 775 FAIL 139 | 2805s | #915 PASS [cmd-gui] Compare and synchronize two folders using robocopy /MIR.
+[ 915/1400] 65.4% | PASS 776 FAIL 139 | 2813s | #917 PASS [powershell-core] Export the output of Get-Process to the CSV file C:\Temp\processes.csv
+[ 916/1400] 65.4% | PASS 777 FAIL 139 | 2816s | #918 PASS [powershell-core] Export the output of Get-Process to the CSV file C:\Logs\services.csv 
+[ 917/1400] 65.5% | PASS 778 FAIL 139 | 2819s | #919 PASS [powershell-core] Export the output of Get-Process to the CSV file D:\Data\processes.csv
+[ 918/1400] 65.6% | PASS 779 FAIL 139 | 2823s | #920 PASS [powershell-core] Export the output of Get-Process to the CSV file C:\Reports\files.csv 
+[ 919/1400] 65.6% | PASS 780 FAIL 139 | 2825s | #921 PASS [powershell-core] Export the output of Get-Process to the CSV file D:\Backup\events.csv 
+[ 920/1400] 65.7% | PASS 781 FAIL 139 | 2829s | #924 PASS [powershell-core] Import a CSV file C:\Temp\data.csv using Import-Csv in PowerShell.
+[ 921/1400] 65.8% | PASS 782 FAIL 139 | 2829s | #922 PASS [powershell-core] Export the output of Get-Process to the CSV file C:\Temp\output.csv in
+[ 922/1400] 65.9% | PASS 783 FAIL 139 | 2834s | #925 PASS [powershell-core] Convert a PowerShell object to JSON using ConvertTo-Json.
+[ 923/1400] 65.9% | PASS 784 FAIL 139 | 2838s | #926 PASS [powershell-core] Convert a JSON string to an object using ConvertFrom-Json in PowerShel
+[ 924/1400] 66.0% | PASS 784 FAIL 140 | 2838s | #929 FAIL [powershell-core] Show help for the Get-ChildItem cmdlet in PowerShell. :: got: Get-ChildItem -Help
+[ 925/1400] 66.1% | PASS 785 FAIL 140 | 2842s | #923 PASS [powershell-core] Export all Windows services to C:\Temp\services.csv using Export-Csv w
+[ 926/1400] 66.1% | PASS 785 FAIL 141 | 2842s | #892 FAIL [cmd-gui] Open the Windows Settings page "powersleep" from the Run dialog. :: got: powercfg -setacvalueindex 00000000-0000-0000-0000-000000000000 0c52b8d3-7d8d-4768-a1a6-6e0a3c9c6c1d 0 0
+[ 927/1400] 66.2% | PASS 786 FAIL 141 | 2846s | #932 PASS [powershell-core] List all available PowerShell commands using Get-Command.
+[ 928/1400] 66.3% | PASS 787 FAIL 141 | 2846s | #930 PASS [powershell-core] Show examples for the Get-Process cmdlet using Get-Help.
+[ 929/1400] 66.4% | PASS 787 FAIL 142 | 2851s | #931 FAIL [powershell-core] Show concise help for Get-Service using Get-Help -Examples. :: got: Get-Service -Help -Examples
+[ 930/1400] 66.4% | PASS 788 FAIL 142 | 2853s | #934 PASS [powershell-core] List all loaded PowerShell modules using Get-Module.
+[ 931/1400] 66.5% | PASS 789 FAIL 142 | 2856s | #933 PASS [powershell-core] List all cmdlets from the NetTCPIP module using Get-Command.
+[ 932/1400] 66.6% | PASS 790 FAIL 142 | 2856s | #935 PASS [powershell-core] Import the ActiveDirectory PowerShell module using Import-Module.
+[ 933/1400] 66.6% | PASS 791 FAIL 142 | 2859s | #936 PASS [powershell-core] Change the current PowerShell location to D:\Projects using Set-Locati
+[ 934/1400] 66.7% | PASS 792 FAIL 142 | 2859s | #937 PASS [powershell-core] Show the current PowerShell location using Get-Location.
+[ 935/1400] 66.8% | PASS 793 FAIL 142 | 2865s | #938 PASS [powershell-core] Check if C:\Temp exists using Test-Path in PowerShell.
+[ 936/1400] 66.9% | PASS 794 FAIL 142 | 2873s | #927 PASS [powershell-core] Save an object as JSON to C:\Temp\out.json using ConvertTo-Json and Se
+[ 937/1400] 66.9% | PASS 794 FAIL 143 | 2876s | #942 FAIL [powershell-core] Append text to C:\Temp\log.txt using Out-File -Append in PowerShell. :: got: Add-Content C:\Temp\log.txt "Your message here"
+[ 938/1400] 67.0% | PASS 795 FAIL 143 | 2877s | #940 PASS [powershell-core] Get the parent folder of C:\Temp\file.txt using Split-Path in PowerShe
+[ 939/1400] 67.1% | PASS 796 FAIL 143 | 2877s | #939 PASS [powershell-core] Join two path parts C:\Temp and file.txt using Join-Path in PowerShell
+[ 940/1400] 67.1% | PASS 797 FAIL 143 | 2879s | #909 PASS [cmd-gui] Copy a folder with robocopy excluding empty directories.
+[ 941/1400] 67.2% | PASS 798 FAIL 143 | 2880s | #943 PASS [powershell-core] Send output to both the console and a file using Tee-Object.
+[ 942/1400] 67.3% | PASS 799 FAIL 143 | 2880s | #941 PASS [powershell-core] Resolve the full path of .\file.txt using Resolve-Path in PowerShell.
+[ 943/1400] 67.4% | PASS 800 FAIL 143 | 2886s | #928 PASS [powershell-core] Read an XML file in PowerShell using [xml].
+[ 944/1400] 67.4% | PASS 801 FAIL 143 | 2886s | #945 PASS [powershell-core] Stop the current PowerShell transcript using Stop-Transcript.
+[ 945/1400] 67.5% | PASS 802 FAIL 143 | 2890s | #947 PASS [powershell-core] Group processes by name using Group-Object in PowerShell.
+[ 946/1400] 67.6% | PASS 803 FAIL 143 | 2890s | #946 PASS [powershell-core] Measure how long a command takes using Measure-Command.
+[ 947/1400] 67.6% | PASS 804 FAIL 143 | 2894s | #950 PASS [powershell-core] Expand a single property value using Select-Object -ExpandProperty.
+[ 948/1400] 67.7% | PASS 805 FAIL 143 | 2895s | #944 PASS [powershell-core] Start a PowerShell transcript to C:\Temp\transcript.txt using Start-Tr
+[ 949/1400] 67.8% | PASS 806 FAIL 143 | 2897s | #949 PASS [powershell-core] Sort a list and remove duplicates using Sort-Object -Unique.
+[ 950/1400] 67.9% | PASS 806 FAIL 144 | 2903s | #954 FAIL [powershell-core] Create an array of the numbers 1 to 5 in PowerShell. :: got: $numbers = 1..5 </think>
+[ 951/1400] 67.9% | PASS 807 FAIL 144 | 2908s | #951 PASS [powershell-core] Filter processes with Where-Object on CPU greater than 10 in PowerShel
+[ 952/1400] 68.0% | PASS 808 FAIL 144 | 2908s | #955 PASS [powershell-core] Write a PowerShell foreach loop over 1..5 printing each number.
+[ 953/1400] 68.1% | PASS 809 FAIL 144 | 2911s | #958 PASS [powershell-core] Show the members (properties and methods) of a process object using Ge
+[ 954/1400] 68.1% | PASS 810 FAIL 144 | 2911s | #952 PASS [powershell-core] Run a script block for each item using ForEach-Object.
+[ 955/1400] 68.2% | PASS 810 FAIL 145 | 2911s | #953 FAIL [powershell-core] Create a hashtable with Name and Value keys in PowerShell. :: got: $hashtable = @{ Name = "John"; Value = "Doe" }
+[ 956/1400] 68.3% | PASS 811 FAIL 145 | 2917s | #959 PASS [powershell-core] Convert a string to uppercase using PowerShell.
+[ 957/1400] 68.4% | PASS 812 FAIL 145 | 2919s | #962 PASS [powershell-core] Convert a string to an integer using [int] in PowerShell.
+[ 958/1400] 68.4% | PASS 812 FAIL 146 | 2927s | #960 FAIL [powershell-core] Split a string by comma in PowerShell. :: got: $items = "apple,banana,cherry"; $items -split ","
+[ 959/1400] 68.5% | PASS 813 FAIL 146 | 2927s | #956 PASS [powershell-core] Write a PowerShell while loop counting from 1 to 5.
+[ 960/1400] 68.6% | PASS 813 FAIL 147 | 2928s | #963 FAIL [powershell-core] Format numbers to two decimal places in PowerShell. :: got: [0]::Format($number, "0.00")
+[ 961/1400] 68.6% | PASS 814 FAIL 147 | 2930s | #964 PASS [powershell-core] Get the current date in yyyy-MM-dd format in PowerShell.
+[ 962/1400] 68.7% | PASS 815 FAIL 147 | 2930s | #965 PASS [powershell-core] Add 7 days to the current date in PowerShell.
+[ 963/1400] 68.8% | PASS 816 FAIL 147 | 2931s | #948 PASS [powershell-core] Compare two arrays of strings using Compare-Object in PowerShell.
+[ 964/1400] 68.9% | PASS 817 FAIL 147 | 2934s | #961 PASS [powershell-core] Replace text in a string using -replace in PowerShell.
+[ 965/1400] 68.9% | PASS 817 FAIL 148 | 2936s | #968 FAIL [powershell-core] Show all variables in the current session using Get-Variable. :: got: Get-Variable
+[ 966/1400] 69.0% | PASS 817 FAIL 149 | 2939s | #966 FAIL [powershell-core] Set a variable to the value 42 in PowerShell. :: got: $var = 42
+[ 967/1400] 69.1% | PASS 817 FAIL 150 | 2939s | #967 FAIL [powershell-core] Check if a variable is null in PowerShell. :: got: $null -eq $variable
+[ 968/1400] 69.1% | PASS 818 FAIL 150 | 2940s | #957 PASS [powershell-core] Create a custom object using [pscustomobject] in PowerShell.
+[ 969/1400] 69.2% | PASS 819 FAIL 150 | 2942s | #971 PASS [powershell-core] Write output to the success stream with Write-Output.
+[ 970/1400] 69.3% | PASS 820 FAIL 150 | 2945s | #969 PASS [powershell-core] Set a environment variable for the current session using $env:.
+[ 971/1400] 69.4% | PASS 821 FAIL 150 | 2945s | #970 PASS [powershell-core] Write a message to the console with Write-Host.
+[ 972/1400] 69.4% | PASS 822 FAIL 150 | 2950s | #972 PASS [powershell-core] Write a warning message with Write-Warning.
+[ 973/1400] 69.5% | PASS 823 FAIL 150 | 2950s | #973 PASS [powershell-core] Stop script execution with an error using throw.
+[ 974/1400] 69.6% | PASS 824 FAIL 150 | 2953s | #975 PASS [powershell-core] Use Start-Sleep to pause for 5 seconds in PowerShell.
+[ 975/1400] 69.6% | PASS 825 FAIL 150 | 2954s | #977 PASS [powershell-core] Show all modules available in PowerShell using Get-Module -ListAvailab
+[ 976/1400] 69.7% | PASS 826 FAIL 150 | 2961s | #981 PASS [powershell-core] Skip the first 3 items in a pipeline using Select-Object -Skip 3.
+[ 977/1400] 69.8% | PASS 827 FAIL 150 | 2964s | #982 PASS [powershell-core] Show only the last 2 items using Select-Object -Last 2.
+[ 978/1400] 69.9% | PASS 828 FAIL 150 | 2966s | #983 PASS [powershell-core] Do a PowerShell pipeline that sorts services by Status.
+[ 979/1400] 69.9% | PASS 829 FAIL 150 | 2967s | #979 PASS [powershell-core] Read a password securely from the user using Read-Host -AsSecureString
+[ 980/1400] 70.0% | PASS 830 FAIL 150 | 2969s | #980 PASS [powershell-core] Get the first 5 items from a pipeline using Select-Object -First 5.
+[ 981/1400] 70.1% | PASS 831 FAIL 150 | 2973s | #985 PASS [concepts] What does Windows Event ID 4624 mean? Answer in one short line.
+[ 982/1400] 70.1% | PASS 832 FAIL 150 | 2974s | #978 PASS [powershell-core] Turn a string into a secure string using ConvertTo-SecureString.
+[ 983/1400] 70.2% | PASS 833 FAIL 150 | 2977s | #974 PASS [powershell-core] Catch errors in PowerShell using try/catch.
+[ 984/1400] 70.3% | PASS 834 FAIL 150 | 2978s | #986 PASS [concepts] What does Windows Event ID 4625 mean? Answer in one short line.
+[ 985/1400] 70.4% | PASS 835 FAIL 150 | 2979s | #987 PASS [concepts] What does Windows Event ID 4688 mean? Answer in one short line.
+[ 986/1400] 70.4% | PASS 835 FAIL 151 | 2979s | #988 FAIL [concepts] What does Windows Event ID 4720 mean? Answer in one short line. :: got: The user logged on.
+[ 987/1400] 70.5% | PASS 836 FAIL 151 | 2985s | #984 PASS [powershell-core] Count total items output by a command using Measure-Object.
+[ 988/1400] 70.6% | PASS 836 FAIL 152 | 2985s | #990 FAIL [concepts] What does Windows Event ID 4767 mean? Answer in one short line. :: got: The user logged on.
+[ 989/1400] 70.6% | PASS 836 FAIL 153 | 2989s | #989 FAIL [concepts] What does Windows Event ID 4740 mean? Answer in one short line. :: got: A user was added to a local group.
+[ 990/1400] 70.7% | PASS 836 FAIL 154 | 2992s | #991 FAIL [concepts] What does Windows Event ID 7045 mean? Answer in one short line. :: got: The user attempted to log on locally.
+[ 991/1400] 70.8% | PASS 836 FAIL 155 | 2993s | #994 FAIL [concepts] What does Windows Event ID 1074 mean? Answer in one short line. :: got: The user is shutting down the system.
+[ 992/1400] 70.9% | PASS 836 FAIL 156 | 2996s | #996 FAIL [concepts] What does Windows Event ID 6006 mean? Answer in one short line. :: got: The application has been terminated.
+[ 993/1400] 70.9% | PASS 836 FAIL 157 | 2998s | #997 FAIL [concepts] What does Windows Event ID 41 mean? Answer in one short line. :: got: The system shutdown.
+[ 994/1400] 71.0% | PASS 836 FAIL 158 | 3004s | #992 FAIL [concepts] What does Windows Event ID 7031 mean? Answer in one short line. :: got: The Windows Event ID 7031 indicates that the Windows Update service has started.
+[ 995/1400] 71.1% | PASS 836 FAIL 159 | 3004s | #993 FAIL [concepts] What does Windows Event ID 7034 mean? Answer in one short line. :: got: The Windows Event ID 7034 indicates that the Windows Update service has started.
+[ 996/1400] 71.1% | PASS 836 FAIL 160 | 3010s | #995 FAIL [concepts] What does Windows Event ID 6005 mean? Answer in one short line. :: got: The Windows Event ID 6005 indicates that the Windows Event Log service has started.
+[ 997/1400] 71.2% | PASS 836 FAIL 161 | 3013s | #1003 FAIL [concepts] What does Windows blue-screen stop code 0x0000007E mean? Answer in one :: got: INACCESSIBLE_BOOT_DEVICE
+[ 998/1400] 71.3% | PASS 836 FAIL 162 | 3014s | #1001 FAIL [concepts] What does Windows blue-screen stop code 0x0000007B mean? Answer in one :: got: Incompatible operating system version or missing/incorrect driver files.
+[ 999/1400] 71.4% | PASS 836 FAIL 163 | 3017s | #998 FAIL [concepts] What does Windows Event ID 1001 mean? Answer in one short line. :: got: The Windows Event ID 1001 indicates that the Windows Update service has started.
+[1000/1400] 71.4% | PASS 836 FAIL 164 | 3020s | #999 FAIL [concepts] What does Windows Event ID 1102 mean? Answer in one short line. :: got: The Windows Event ID 1102 indicates that the Windows Update service has completed a successful update.
+[1001/1400] 71.5% | PASS 836 FAIL 165 | 3023s | #1007 FAIL [concepts] What does Windows blue-screen stop code 0xC000021A mean? Answer in one :: got: STATUS_INVALID_PARAMETER
+[1002/1400] 71.6% | PASS 836 FAIL 166 | 3026s | #1000 FAIL [concepts] What does Windows Event ID 104 mean? Answer in one short line. :: got: The Windows Event ID 104 indicates that the system has detected a hardware failure, specifically a disk drive failu
+[1003/1400] 71.6% | PASS 836 FAIL 167 | 3044s | #1002 FAIL [concepts] What does Windows blue-screen stop code 0x00000050 mean? Answer in one :: got: The STOP code 0x00000050 (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thr
+[1004/1400] 71.7% | PASS 837 FAIL 167 | 3049s | #976 PASS [powershell-core] Show the current PowerShell version using $PSVersionTable.
+[1005/1400] 71.8% | PASS 837 FAIL 168 | 3052s | #1005 FAIL [concepts] What does Windows blue-screen stop code 0x0000003B mean? Answer in one :: got: The 0x0000003B stop code indicates a "BAD_POOL_TAG" error, typically caused by a driver or system process writing t
+[1006/1400] 71.9% | PASS 837 FAIL 169 | 3052s | #1006 FAIL [concepts] What does Windows blue-screen stop code 0x0000000A mean? Answer in one :: got: The STOP code 0x0000000A (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thr
+[1007/1400] 71.9% | PASS 837 FAIL 170 | 3053s | #1009 FAIL [concepts] What does Windows blue-screen stop code 0x000000F4 mean? Answer in one :: got: The 0x000000F4 stop code indicates a memory management error, typically caused by a faulty driver or hardware memor
+[1008/1400] 72.0% | PASS 837 FAIL 171 | 3058s | #1010 FAIL [concepts] What does Windows blue-screen stop code 0x00000133 mean? Answer in one :: got: The stop code 0x00000133 indicates a "SYSTEM_SERVICE_EXCEPTION," typically caused by a driver or system service err
+[1009/1400] 72.1% | PASS 837 FAIL 172 | 3058s | #1008 FAIL [concepts] What does Windows blue-screen stop code 0x000000EF mean? Answer in one :: got: The Windows stop code 0x000000EF (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a sy
+[1010/1400] 72.1% | PASS 837 FAIL 173 | 3058s | #1004 FAIL [concepts] What does Windows blue-screen stop code 0x000000D1 mean? Answer in one :: got: The Windows stop code 0x000000D1 (SYSTEM_SERVICE_EXCEPTION) indicates a critical error in a system service or drive
+[1011/1400] 72.2% | PASS 838 FAIL 173 | 3071s | #1018 PASS [concepts] What does the SFC tool do in Windows? (short answer)
+[1012/1400] 72.3% | PASS 838 FAIL 174 | 3078s | #1011 FAIL [concepts] What does Windows blue-screen stop code 0x00000116 mean? Answer in one :: got: The 0x00000116 stop code indicates a "SYSTEM_SERVICE_EXCEPTION," typically caused by a driver or system service err
+[1013/1400] 72.4% | PASS 839 FAIL 174 | 3086s | #1016 PASS [concepts] What is a registry hive in Windows? (short answer)
+[1014/1400] 72.4% | PASS 839 FAIL 175 | 3092s | #1014 FAIL [concepts] What does Windows blue-screen stop code 0x0000009F mean? Answer in one :: got: The stop code 0x0000009F (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thr
+[1015/1400] 72.5% | PASS 839 FAIL 176 | 3096s | #1012 FAIL [concepts] What does Windows blue-screen stop code 0x00000024 mean? Answer in one :: got: The Windows stop code 0x00000024 (SYSTEM_SERVICE_EXCEPTION) indicates a critical error in a system service or drive
+[1016/1400] 72.6% | PASS 839 FAIL 177 | 3098s | #1015 FAIL [concepts] What does Windows blue-screen stop code 0x000000BE mean? Answer in one :: got: The Windows stop code 0x000000BE (SYSTEM_SERVICE_EXCEPTION) indicates a critical error in a system service or drive
+[1017/1400] 72.6% | PASS 840 FAIL 177 | 3099s | #1022 PASS [concepts] What is WMI in Windows? (short answer)
+[1018/1400] 72.7% | PASS 840 FAIL 178 | 3101s | #1013 FAIL [concepts] What does Windows blue-screen stop code 0x000000ED mean? Answer in one :: got: The STOP code 0x000000ED (SYSTEM_THREAD_EXCEPTION_NOT_HANDLED) indicates that an exception occurred in a system thr
+[1019/1400] 72.8% | PASS 841 FAIL 178 | 3104s | #1017 PASS [concepts] What is User Account Control (UAC) in Windows? (short answer)
+[1020/1400] 72.9% | PASS 842 FAIL 178 | 3105s | #1020 PASS [concepts] What is Windows Safe Mode? (short answer)
+[1021/1400] 72.9% | PASS 843 FAIL 178 | 3109s | #1019 PASS [concepts] What does DISM do in Windows? (short answer)
+[1022/1400] 73.0% | PASS 844 FAIL 178 | 3117s | #1021 PASS [concepts] What is Windows Recovery Environment (WinRE)? (short answer)
+[1023/1400] 73.1% | PASS 845 FAIL 178 | 3119s | #1023 PASS [concepts] What is the Windows pagefile (pagefile.sys)? (short answer)
+[1024/1400] 73.1% | PASS 846 FAIL 178 | 3129s | #1028 PASS [concepts] What is the Task Scheduler used for in Windows? (short answer)
+[1025/1400] 73.2% | PASS 847 FAIL 178 | 3135s | #1031 PASS [concepts] What is the PATHEXT environment variable used for? (short answer)
+[1026/1400] 73.3% | PASS 848 FAIL 178 | 3138s | #1032 PASS [concepts] Where are Windows crash minidumps stored? Give the folder path.
+[1027/1400] 73.4% | PASS 849 FAIL 178 | 3141s | #1027 PASS [concepts] What is a Windows service? (short answer)
+[1028/1400] 73.4% | PASS 850 FAIL 178 | 3143s | #1029 PASS [concepts] What is Group Policy (GPO)? (short answer)
+[1029/1400] 73.5% | PASS 851 FAIL 178 | 3144s | #1024 PASS [concepts] What is the difference between UEFI and BIOS? (short answer)
+[1030/1400] 73.6% | PASS 852 FAIL 178 | 3149s | #1035 PASS [concepts] What is the SAM registry hive responsible for? (short answer)
+[1031/1400] 73.6% | PASS 853 FAIL 178 | 3149s | #1037 PASS [concepts] What is svchost.exe in Windows? (short answer)
+[1032/1400] 73.7% | PASS 854 FAIL 178 | 3153s | #1036 PASS [concepts] What is LSASS in Windows? (short answer)
+[1033/1400] 73.8% | PASS 855 FAIL 178 | 3154s | #1030 PASS [concepts] What is driver signature enforcement in Windows? (short answer)
+[1034/1400] 73.9% | PASS 856 FAIL 178 | 3154s | #1026 PASS [concepts] What is the difference between NTFS and FAT32? (short answer)
+[1035/1400] 73.9% | PASS 857 FAIL 178 | 3158s | #1038 PASS [concepts] What is the WinSxS folder in Windows? (short answer)
+[1036/1400] 74.0% | PASS 858 FAIL 178 | 3168s | #1042 PASS [concepts] What is the Windows Prefetch folder used for? (short answer)
+[1037/1400] 74.1% | PASS 859 FAIL 178 | 3173s | #1025 PASS [concepts] What is the difference between GPT and MBR disks? (short answer)
+[1038/1400] 74.1% | PASS 860 FAIL 178 | 3173s | #1034 PASS [concepts] What is a Windows SID? (short answer)
+[1039/1400] 74.2% | PASS 861 FAIL 178 | 3176s | #1041 PASS [concepts] What is hiberfil.sys used for? (short answer)
+[1040/1400] 74.3% | PASS 862 FAIL 178 | 3180s | #1045 PASS [concepts] What is TPM in Windows? (short answer)
+[1041/1400] 74.4% | PASS 863 FAIL 178 | 3188s | #1040 PASS [concepts] What is the Windows Boot Configuration Data (BCD)? (short answer)
+[1042/1400] 74.4% | PASS 864 FAIL 178 | 3192s | #1049 PASS [concepts] What is the Windows Security log used for? (short answer)
+[1043/1400] 74.5% | PASS 865 FAIL 178 | 3192s | #1043 PASS [concepts] What is the DNS cache? (short answer)
+[1044/1400] 74.6% | PASS 866 FAIL 178 | 3198s | #1039 PASS [concepts] What is a System Restore point? (short answer)
+[1045/1400] 74.6% | PASS 867 FAIL 178 | 3203s | #1046 PASS [concepts] What is BitLocker? (short answer)
+[1046/1400] 74.7% | PASS 868 FAIL 178 | 3205s | #1047 PASS [concepts] What is Windows Hello? (short answer)
+[1047/1400] 74.8% | PASS 869 FAIL 178 | 3209s | #1050 PASS [concepts] What is the purpose of the hosts file in Windows? (short answer)
+[1048/1400] 74.9% | PASS 870 FAIL 178 | 3216s | #1044 PASS [concepts] What is APIPA (169.254.x.x)? (short answer)
+[1049/1400] 74.9% | PASS 871 FAIL 178 | 3219s | #1033 PASS [concepts] What are the main Windows Event Log channels? List them briefly.
+[1050/1400] 75.0% | PASS 872 FAIL 178 | 3222s | #1052 PASS [concepts] What is a Windows driver? (short answer)
+[1051/1400] 75.1% | PASS 873 FAIL 178 | 3227s | #1048 PASS [concepts] What is the difference between a Windows service and a scheduled task?
+[1052/1400] 75.1% | PASS 874 FAIL 178 | 3227s | #1054 PASS [concepts] What is the Windows Event Viewer used for? (short answer)
+[1053/1400] 75.2% | PASS 875 FAIL 178 | 3235s | #1053 PASS [concepts] What is the Windows registry? (short answer)
+[1054/1400] 75.3% | PASS 876 FAIL 178 | 3247s | #1059 PASS [concepts] What does safe mode with networking do? (short answer)
+[1055/1400] 75.4% | PASS 877 FAIL 178 | 3247s | #1058 PASS [concepts] What is the purpose of Windows Update? (short answer)
+[1056/1400] 75.4% | PASS 878 FAIL 178 | 3248s | #1056 PASS [concepts] What is the difference between Windows Home and Pro? (short answer)
+[1057/1400] 75.5% | PASS 879 FAIL 178 | 3255s | #1055 PASS [concepts] What is a system image backup? (short answer)
+[1058/1400] 75.6% | PASS 880 FAIL 178 | 3260s | #1060 PASS [concepts] What is the Blue Screen of Death (BSOD)? (short answer)
+[1059/1400] 75.6% | PASS 881 FAIL 178 | 3260s | #1051 PASS [concepts] What is the difference between a cold boot and a warm boot? (short ans
+[1060/1400] 75.7% | PASS 882 FAIL 178 | 3260s | #1061 PASS [concepts] What is the Windows kernel? (short answer)
+[1061/1400] 75.8% | PASS 883 FAIL 178 | 3266s | #1063 PASS [concepts] What is the AppData folder used for? (short answer)
+[1062/1400] 75.9% | PASS 884 FAIL 178 | 3273s | #1066 PASS [network] Find which process is listening on TCP port 21 on Windows.
+[1063/1400] 75.9% | PASS 885 FAIL 178 | 3273s | #1067 PASS [network] Find which process is listening on TCP port 23 on Windows.
+[1064/1400] 76.0% | PASS 886 FAIL 178 | 3273s | #1057 PASS [concepts] What is a Windows build number? (short answer)
+[1065/1400] 76.1% | PASS 887 FAIL 178 | 3273s | #1068 PASS [network] Find which process is listening on TCP port 111 on Windows.
+[1066/1400] 76.1% | PASS 888 FAIL 178 | 3280s | #1069 PASS [network] Find which process is listening on TCP port 135 on Windows.
+[1067/1400] 76.2% | PASS 889 FAIL 178 | 3287s | #1071 PASS [network] Find which process is listening on TCP port 427 on Windows.
+[1068/1400] 76.3% | PASS 890 FAIL 178 | 3287s | #1070 PASS [network] Find which process is listening on TCP port 139 on Windows.
+[1069/1400] 76.4% | PASS 891 FAIL 178 | 3287s | #1073 PASS [network] Find which process is listening on TCP port 631 on Windows.
+[1070/1400] 76.4% | PASS 892 FAIL 178 | 3287s | #1072 PASS [network] Find which process is listening on TCP port 548 on Windows.
+[1071/1400] 76.5% | PASS 893 FAIL 178 | 3295s | #1074 PASS [network] Find which process is listening on TCP port 993 on Windows.
+[1072/1400] 76.6% | PASS 894 FAIL 178 | 3295s | #1065 PASS [concepts] What is a Windows optional feature? (short answer)
+[1073/1400] 76.6% | PASS 895 FAIL 178 | 3295s | #1062 PASS [concepts] What is a Windows user profile folder? (short answer)
+[1074/1400] 76.7% | PASS 896 FAIL 178 | 3302s | #1075 PASS [network] Find which process is listening on TCP port 995 on Windows.
+[1075/1400] 76.8% | PASS 897 FAIL 178 | 3303s | #1077 PASS [network] Find which process is listening on TCP port 1521 on Windows.
+[1076/1400] 76.9% | PASS 898 FAIL 178 | 3303s | #1078 PASS [network] Find which process is listening on TCP port 2181 on Windows.
+[1077/1400] 76.9% | PASS 899 FAIL 178 | 3303s | #1076 PASS [network] Find which process is listening on TCP port 1433 on Windows.
+[1078/1400] 77.0% | PASS 900 FAIL 178 | 3309s | #1064 PASS [concepts] What is the difference between x86 and x64 Windows? (short answer)
+[1079/1400] 77.1% | PASS 901 FAIL 178 | 3312s | #1079 PASS [network] Find which process is listening on TCP port 2375 on Windows.
+[1080/1400] 77.1% | PASS 902 FAIL 178 | 3312s | #1081 PASS [network] Find which process is listening on TCP port 3000 on Windows.
+[1081/1400] 77.2% | PASS 903 FAIL 178 | 3312s | #1080 PASS [network] Find which process is listening on TCP port 2376 on Windows.
+[1082/1400] 77.3% | PASS 904 FAIL 178 | 3320s | #1085 PASS [network] Find which process is listening on TCP port 6443 on Windows.
+[1083/1400] 77.4% | PASS 905 FAIL 178 | 3320s | #1082 PASS [network] Find which process is listening on TCP port 5000 on Windows.
+[1084/1400] 77.4% | PASS 906 FAIL 178 | 3320s | #1083 PASS [network] Find which process is listening on TCP port 5001 on Windows.
+[1085/1400] 77.5% | PASS 907 FAIL 178 | 3320s | #1084 PASS [network] Find which process is listening on TCP port 5672 on Windows.
+[1086/1400] 77.6% | PASS 908 FAIL 178 | 3327s | #1086 PASS [network] Find which process is listening on TCP port 7001 on Windows.
+[1087/1400] 77.6% | PASS 909 FAIL 178 | 3330s | #1087 PASS [network] Find which process is listening on TCP port 9090 on Windows.
+[1088/1400] 77.7% | PASS 910 FAIL 178 | 3330s | #1093 PASS [system-admin] Install PostgreSQL using winget.
+[1089/1400] 77.8% | PASS 911 FAIL 178 | 3330s | #1088 PASS [network] Find which process is listening on TCP port 9200 on Windows.
+[1090/1400] 77.9% | PASS 912 FAIL 178 | 3335s | #1089 PASS [network] Find which process is listening on TCP port 11211 on Windows.
+[1091/1400] 77.9% | PASS 913 FAIL 178 | 3335s | #1091 PASS [system-admin] Install Microsoft PowerToys using winget.
+[1092/1400] 78.0% | PASS 914 FAIL 178 | 3336s | #1092 PASS [system-admin] Install Oracle Java Runtime using winget.
+[1093/1400] 78.1% | PASS 915 FAIL 178 | 3339s | #1094 PASS [system-admin] Install Docker Desktop using winget.
+[1094/1400] 78.1% | PASS 916 FAIL 178 | 3340s | #1090 PASS [network] Find which process is listening on TCP port 27017 on Windows.
+[1095/1400] 78.2% | PASS 917 FAIL 178 | 3340s | #1097 PASS [system-admin] Install Zoom using winget.
+[1096/1400] 78.3% | PASS 918 FAIL 178 | 3345s | #1096 PASS [system-admin] Install Mozilla Thunderbird using winget.
+[1097/1400] 78.4% | PASS 919 FAIL 178 | 3345s | #1098 PASS [system-admin] Install Spotify using winget.
+[1098/1400] 78.4% | PASS 920 FAIL 178 | 3347s | #1099 PASS [system-admin] Install Telegram Desktop using winget.
+[1099/1400] 78.5% | PASS 921 FAIL 178 | 3347s | #1100 PASS [system-admin] Install Microsoft Teams using winget.
+[1100/1400] 78.6% | PASS 922 FAIL 178 | 3348s | #1095 PASS [system-admin] Install Node.js LTS using winget.
+[1101/1400] 78.6% | PASS 923 FAIL 178 | 3352s | #1101 PASS [system-admin] Install Google Drive using winget.
+[1102/1400] 78.7% | PASS 924 FAIL 178 | 3352s | #1103 PASS [system-admin] Install Obsidian using winget.
+[1103/1400] 78.8% | PASS 925 FAIL 178 | 3354s | #1102 PASS [system-admin] Install Dropbox using winget.
+[1104/1400] 78.9% | PASS 926 FAIL 178 | 3357s | #1104 PASS [system-admin] Install PuTTY using winget.
+[1105/1400] 78.9% | PASS 927 FAIL 178 | 3358s | #1108 PASS [system-admin] Install ShareX using winget.
+[1106/1400] 79.0% | PASS 928 FAIL 178 | 3359s | #1107 PASS [system-admin] Install Everything search using winget.
+[1107/1400] 79.1% | PASS 929 FAIL 178 | 3361s | #1106 PASS [system-admin] Install Wireshark using winget.
+[1108/1400] 79.1% | PASS 930 FAIL 178 | 3361s | #1105 PASS [system-admin] Install WinSCP using winget.
+[1109/1400] 79.2% | PASS 931 FAIL 178 | 3375s | #1110 PASS [process-services] Show the status and start type of the Windows service MpsSvc using Pow
+[1110/1400] 79.3% | PASS 932 FAIL 178 | 3376s | #1112 PASS [process-services] Show the status and start type of the Windows service CryptSvc using P
+[1111/1400] 79.4% | PASS 933 FAIL 178 | 3376s | #1111 PASS [process-services] Show the status and start type of the Windows service BFE using PowerS
+[1112/1400] 79.4% | PASS 934 FAIL 178 | 3379s | #1114 PASS [process-services] Show the status and start type of the Windows service RpcSs using Powe
+[1113/1400] 79.5% | PASS 935 FAIL 178 | 3380s | #1109 PASS [process-services] Show the status and start type of the Windows service WinDefend using 
+[1114/1400] 79.6% | PASS 936 FAIL 178 | 3380s | #1113 PASS [process-services] Show the status and start type of the Windows service Netlogon using P
+[1115/1400] 79.6% | PASS 937 FAIL 178 | 3382s | #1116 PASS [process-services] Show the status and start type of the Windows service Schedule using P
+[1116/1400] 79.7% | PASS 938 FAIL 178 | 3382s | #1115 PASS [process-services] Show the status and start type of the Windows service SamSs using Powe
+[1117/1400] 79.8% | PASS 939 FAIL 178 | 3398s | #1124 PASS [process-services] Show the status and start type of the Windows service FontCache using 
+[1118/1400] 79.9% | PASS 940 FAIL 178 | 3398s | #1118 PASS [process-services] Show the status and start type of the Windows service ShellHWDetection
+[1119/1400] 79.9% | PASS 941 FAIL 178 | 3399s | #1121 PASS [process-services] Show the status and start type of the Windows service DcomLaunch using
+[1120/1400] 80.0% | PASS 942 FAIL 178 | 3401s | #1117 PASS [process-services] Show the status and start type of the Windows service SENS using Power
+[1121/1400] 80.1% | PASS 943 FAIL 178 | 3401s | #1123 PASS [process-services] Show the status and start type of the Windows service EventSystem usin
+[1122/1400] 80.1% | PASS 944 FAIL 178 | 3401s | #1122 PASS [process-services] Show the status and start type of the Windows service Dnscache using P
+[1123/1400] 80.2% | PASS 945 FAIL 178 | 3403s | #1120 PASS [process-services] Show the status and start type of the Windows service Browser using Po
+[1124/1400] 80.3% | PASS 946 FAIL 178 | 3409s | #1119 PASS [process-services] Show the status and start type of the Windows service Audiosrv using P
+[1125/1400] 80.4% | PASS 947 FAIL 178 | 3414s | #1131 PASS [process-services] Restart the Windows service named MpsSvc using PowerShell.
+[1126/1400] 80.4% | PASS 948 FAIL 178 | 3414s | #1130 PASS [process-services] Start the Windows service named WinDefend using PowerShell.
+[1127/1400] 80.5% | PASS 949 FAIL 178 | 3415s | #1129 PASS [process-services] Restart the Windows service named WinDefend using PowerShell.
+[1128/1400] 80.6% | PASS 950 FAIL 178 | 3420s | #1126 PASS [process-services] Show the status and start type of the Windows service IKEEXT using Pow
+[1129/1400] 80.6% | PASS 951 FAIL 178 | 3420s | #1132 PASS [process-services] Start the Windows service named MpsSvc using PowerShell.
+[1130/1400] 80.7% | PASS 952 FAIL 178 | 3424s | #1128 PASS [process-services] Show the status and start type of the Windows service LanmanServer usi
+[1131/1400] 80.8% | PASS 953 FAIL 178 | 3426s | #1135 PASS [process-services] Restart the Windows service named CryptSvc using PowerShell.
+[1132/1400] 80.9% | PASS 954 FAIL 178 | 3426s | #1133 PASS [process-services] Restart the Windows service named BFE using PowerShell.
+[1133/1400] 80.9% | PASS 955 FAIL 178 | 3426s | #1134 PASS [process-services] Start the Windows service named BFE using PowerShell.
+[1134/1400] 81.0% | PASS 956 FAIL 178 | 3430s | #1127 PASS [process-services] Show the status and start type of the Windows service iphlpsvc using P
+[1135/1400] 81.1% | PASS 957 FAIL 178 | 3430s | #1125 PASS [process-services] Show the status and start type of the Windows service gpsvc using Powe
+[1136/1400] 81.1% | PASS 958 FAIL 178 | 3432s | #1136 PASS [process-services] Start the Windows service named CryptSvc using PowerShell.
+[1137/1400] 81.2% | PASS 959 FAIL 178 | 3433s | #1137 PASS [process-services] Restart the Windows service named Netlogon using PowerShell.
+[1138/1400] 81.3% | PASS 960 FAIL 178 | 3437s | #1138 PASS [process-services] Start the Windows service named Netlogon using PowerShell.
+[1139/1400] 81.4% | PASS 961 FAIL 178 | 3440s | #1140 PASS [process-services] Start the Windows service named RpcSs using PowerShell.
+[1140/1400] 81.4% | PASS 962 FAIL 178 | 3440s | #1139 PASS [process-services] Restart the Windows service named RpcSs using PowerShell.
+[1141/1400] 81.5% | PASS 963 FAIL 178 | 3440s | #1141 PASS [process-services] Restart the Windows service named SamSs using PowerShell.
+[1142/1400] 81.6% | PASS 964 FAIL 178 | 3440s | #1143 PASS [process-services] Restart the Windows service named Schedule using PowerShell.
+[1143/1400] 81.6% | PASS 965 FAIL 178 | 3445s | #1144 PASS [process-services] Start the Windows service named Schedule using PowerShell.
+[1144/1400] 81.7% | PASS 966 FAIL 178 | 3445s | #1142 PASS [process-services] Start the Windows service named SamSs using PowerShell.
+[1145/1400] 81.8% | PASS 967 FAIL 178 | 3447s | #1145 PASS [process-services] Restart the Windows service named SENS using PowerShell.
+[1146/1400] 81.9% | PASS 968 FAIL 178 | 3451s | #1146 PASS [process-services] Start the Windows service named SENS using PowerShell.
+[1147/1400] 81.9% | PASS 969 FAIL 178 | 3453s | #1148 PASS [process-services] Start the Windows service named ShellHWDetection using PowerShell.
+[1148/1400] 82.0% | PASS 970 FAIL 178 | 3454s | #1150 PASS [process-services] Start the Windows service named Audiosrv using PowerShell.
+[1149/1400] 82.1% | PASS 971 FAIL 178 | 3454s | #1149 PASS [process-services] Restart the Windows service named Audiosrv using PowerShell.
+[1150/1400] 82.1% | PASS 972 FAIL 178 | 3457s | #1151 PASS [process-services] Restart the Windows service named Browser using PowerShell.
+[1151/1400] 82.2% | PASS 973 FAIL 178 | 3457s | #1147 PASS [process-services] Restart the Windows service named ShellHWDetection using PowerShell.
+[1152/1400] 82.3% | PASS 974 FAIL 178 | 3457s | #1152 PASS [process-services] Start the Windows service named Browser using PowerShell.
+[1153/1400] 82.4% | PASS 975 FAIL 178 | 3490s | #1156 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 9999 using P
+[1154/1400] 82.4% | PASS 976 FAIL 178 | 3493s | #1154 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8082 using P
+[1155/1400] 82.5% | PASS 977 FAIL 178 | 3493s | #1155 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8888 using P
+[1156/1400] 82.6% | PASS 978 FAIL 178 | 3493s | #1157 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 4443 using P
+[1157/1400] 82.6% | PASS 979 FAIL 178 | 3493s | #1158 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 500 using Po
+[1158/1400] 82.7% | PASS 980 FAIL 178 | 3498s | #1159 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8008 using P
+[1159/1400] 82.8% | PASS 981 FAIL 178 | 3498s | #1160 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 3001 using P
+[1160/1400] 82.9% | PASS 982 FAIL 178 | 3501s | #1153 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8081 using P
+[1161/1400] 82.9% | PASS 983 FAIL 178 | 3518s | #1165 PASS [monitoring] Show System/Application events with Event ID 101 in PowerShell.
+[1162/1400] 83.0% | PASS 984 FAIL 178 | 3518s | #1164 PASS [monitoring] Show System/Application events with Event ID 100 in PowerShell.
+[1163/1400] 83.1% | PASS 985 FAIL 178 | 3518s | #1166 PASS [monitoring] Show System/Application events with Event ID 102 in PowerShell.
+[1164/1400] 83.1% | PASS 986 FAIL 178 | 3525s | #1162 PASS [monitoring] Show System/Application events with Event ID 2 in PowerShell.
+[1165/1400] 83.2% | PASS 987 FAIL 178 | 3525s | #1163 PASS [monitoring] Show System/Application events with Event ID 3 in PowerShell.
+[1166/1400] 83.3% | PASS 988 FAIL 178 | 3525s | #1168 PASS [monitoring] Show System/Application events with Event ID 106 in PowerShell.
+[1167/1400] 83.4% | PASS 989 FAIL 178 | 3531s | #1167 PASS [monitoring] Show System/Application events with Event ID 103 in PowerShell.
+[1168/1400] 83.4% | PASS 990 FAIL 178 | 3534s | #1161 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 50000 using 
+[1169/1400] 83.5% | PASS 991 FAIL 178 | 3544s | #1169 PASS [monitoring] Show System/Application events with Event ID 200 in PowerShell.
+[1170/1400] 83.6% | PASS 992 FAIL 178 | 3544s | #1171 PASS [monitoring] Show System/Application events with Event ID 1000 in PowerShell.
+[1171/1400] 83.6% | PASS 993 FAIL 178 | 3552s | #1170 PASS [monitoring] Show System/Application events with Event ID 201 in PowerShell.
+[1172/1400] 83.7% | PASS 994 FAIL 178 | 3555s | #1172 PASS [monitoring] Show the last 3 Error-level events from the System event log in PowerS
+[1173/1400] 83.8% | PASS 995 FAIL 178 | 3555s | #1178 PASS [security] Delete the local user account lina using PowerShell.
+[1174/1400] 83.9% | PASS 996 FAIL 178 | 3556s | #1173 PASS [monitoring] Show the last 7 Error-level events from the System event log in PowerS
+[1175/1400] 83.9% | PASS 997 FAIL 178 | 3558s | #1174 PASS [monitoring] Show the last 15 Error-level events from the System event log in Power
+[1176/1400] 84.0% | PASS 998 FAIL 178 | 3564s | #1175 PASS [monitoring] Show the last 30 Error-level events from the System event log in Power
+[1177/1400] 84.1% | PASS 999 FAIL 178 | 3567s | #1176 PASS [monitoring] Show the last 40 Error-level events from the System event log in Power
+[1178/1400] 84.1% | PASS 1000 FAIL 178 | 3568s | #1180 PASS [security] Delete the local user account maria using PowerShell.
+[1179/1400] 84.2% | PASS 1001 FAIL 178 | 3568s | #1182 PASS [security] Delete the local user account james using PowerShell.
+[1180/1400] 84.3% | PASS 1002 FAIL 178 | 3576s | #1184 PASS [security] Delete the local user account noah using PowerShell.
+[1181/1400] 84.4% | PASS 1003 FAIL 178 | 3579s | #1186 PASS [security] Delete the local user account sara using PowerShell.
+[1182/1400] 84.4% | PASS 1004 FAIL 178 | 3584s | #1179 PASS [security] Create a new local user named maria using PowerShell.
+[1183/1400] 84.5% | PASS 1005 FAIL 178 | 3586s | #1177 PASS [security] Create a new local user named lina using PowerShell.
+[1184/1400] 84.6% | PASS 1006 FAIL 178 | 3586s | #1181 PASS [security] Create a new local user named james using PowerShell.
+[1185/1400] 84.6% | PASS 1007 FAIL 178 | 3587s | #1188 PASS [security] Delete the local user account peter using PowerShell.
+[1186/1400] 84.7% | PASS 1008 FAIL 178 | 3591s | #1183 PASS [security] Create a new local user named noah using PowerShell.
+[1187/1400] 84.8% | PASS 1009 FAIL 178 | 3591s | #1189 PASS [process-services] Restart the Windows service named DcomLaunch using PowerShell.
+[1188/1400] 84.9% | PASS 1010 FAIL 178 | 3597s | #1192 PASS [process-services] Restart the Windows service named FontCache using PowerShell.
+[1189/1400] 84.9% | PASS 1011 FAIL 178 | 3598s | #1190 PASS [process-services] Restart the Windows service named Dnscache using PowerShell.
+[1190/1400] 85.0% | PASS 1012 FAIL 178 | 3598s | #1193 PASS [process-services] Restart the Windows service named gpsvc using PowerShell.
+[1191/1400] 85.1% | PASS 1013 FAIL 178 | 3598s | #1191 PASS [process-services] Restart the Windows service named EventSystem using PowerShell.
+[1192/1400] 85.1% | PASS 1014 FAIL 178 | 3598s | #1185 PASS [security] Create a new local user named sara using PowerShell.
+[1193/1400] 85.2% | PASS 1015 FAIL 178 | 3598s | #1187 PASS [security] Create a new local user named peter using PowerShell.
+[1194/1400] 85.3% | PASS 1016 FAIL 178 | 3604s | #1194 PASS [process-services] Restart the Windows service named IKEEXT using PowerShell.
+[1195/1400] 85.4% | PASS 1017 FAIL 178 | 3607s | #1195 PASS [process-services] Restart the Windows service named iphlpsvc using PowerShell.
+[1196/1400] 85.4% | PASS 1018 FAIL 178 | 3611s | #1200 PASS [process-services] Stop the Windows service named CryptSvc using PowerShell.
+[1197/1400] 85.5% | PASS 1019 FAIL 178 | 3611s | #1199 PASS [process-services] Stop the Windows service named BFE using PowerShell.
+[1198/1400] 85.6% | PASS 1020 FAIL 178 | 3611s | #1196 PASS [process-services] Restart the Windows service named LanmanServer using PowerShell.
+[1199/1400] 85.6% | PASS 1021 FAIL 178 | 3611s | #1197 PASS [process-services] Stop the Windows service named WinDefend using PowerShell.
+[1200/1400] 85.7% | PASS 1022 FAIL 178 | 3611s | #1201 PASS [process-services] Stop the Windows service named Netlogon using PowerShell.
+[1201/1400] 85.8% | PASS 1023 FAIL 178 | 3611s | #1198 PASS [process-services] Stop the Windows service named MpsSvc using PowerShell.
+[1202/1400] 85.9% | PASS 1024 FAIL 178 | 3617s | #1202 PASS [process-services] Stop the Windows service named RpcSs using PowerShell.
+[1203/1400] 85.9% | PASS 1025 FAIL 178 | 3621s | #1205 PASS [process-services] Stop the Windows service named SENS using PowerShell.
+[1204/1400] 86.0% | PASS 1026 FAIL 178 | 3621s | #1203 PASS [process-services] Stop the Windows service named SamSs using PowerShell.
+[1205/1400] 86.1% | PASS 1027 FAIL 178 | 3624s | #1204 PASS [process-services] Stop the Windows service named Schedule using PowerShell.
+[1206/1400] 86.1% | PASS 1028 FAIL 178 | 3624s | #1208 PASS [process-services] Stop the Windows service named Browser using PowerShell.
+[1207/1400] 86.2% | PASS 1029 FAIL 178 | 3625s | #1206 PASS [process-services] Stop the Windows service named ShellHWDetection using PowerShell.
+[1208/1400] 86.3% | PASS 1030 FAIL 178 | 3628s | #1207 PASS [process-services] Stop the Windows service named Audiosrv using PowerShell.
+[1209/1400] 86.4% | PASS 1030 FAIL 179 | 3633s | #1209 FAIL [process-services] Set the startup type of the service WinDefend to Manual using PowerShe :: got: Start-Service -Name WinDefend -StartupType Manual
+[1210/1400] 86.4% | PASS 1031 FAIL 179 | 3635s | #1210 PASS [process-services] Set the startup type of the service MpsSvc to Manual using PowerShell.
+[1211/1400] 86.5% | PASS 1031 FAIL 180 | 3638s | #1212 FAIL [process-services] Set the startup type of the service CryptSvc to Manual using PowerShel :: got: Start-Service -Name CryptSvc -StartupType Manual
+[1212/1400] 86.6% | PASS 1032 FAIL 180 | 3638s | #1211 PASS [process-services] Set the startup type of the service BFE to Manual using PowerShell.
+[1213/1400] 86.6% | PASS 1032 FAIL 181 | 3642s | #1214 FAIL [process-services] Set the startup type of the service RpcSs to Manual using PowerShell. :: got: Start-Service -Name RpcSs -StartupType Manual
+[1214/1400] 86.7% | PASS 1032 FAIL 182 | 3642s | #1213 FAIL [process-services] Set the startup type of the service Netlogon to Manual using PowerShel :: got: Start-Service -Name Netlogon -StartupType Manual
+[1215/1400] 86.8% | PASS 1033 FAIL 182 | 3642s | #1215 PASS [process-services] Set the startup type of the service SamSs to Manual using PowerShell.
+[1216/1400] 86.9% | PASS 1034 FAIL 182 | 3642s | #1216 PASS [process-services] Set the startup type of the service Schedule to Manual using PowerShel
+[1217/1400] 86.9% | PASS 1035 FAIL 182 | 3647s | #1217 PASS [system-admin] Install Adobe Acrobat Reader using winget.
+[1218/1400] 87.0% | PASS 1036 FAIL 182 | 3650s | #1218 PASS [system-admin] Install Mozilla Firefox ESR using winget.
+[1219/1400] 87.1% | PASS 1037 FAIL 182 | 3651s | #1222 PASS [system-admin] Install AnyDesk using winget.
+[1220/1400] 87.1% | PASS 1038 FAIL 182 | 3651s | #1223 PASS [system-admin] Install TeamViewer using winget.
+[1221/1400] 87.2% | PASS 1039 FAIL 182 | 3651s | #1220 PASS [system-admin] Install FileZilla using winget.
+[1222/1400] 87.3% | PASS 1040 FAIL 182 | 3653s | #1224 PASS [system-admin] Install Bitwarden using winget.
+[1223/1400] 87.4% | PASS 1040 FAIL 183 | 3657s | #1219 FAIL [system-admin] Install WinRAR using winget. :: got: winget install 7zip.7zipRar
+[1224/1400] 87.4% | PASS 1041 FAIL 183 | 3659s | #1221 PASS [system-admin] Install RealVNC Viewer using winget.
+[1225/1400] 87.5% | PASS 1042 FAIL 183 | 3659s | #1227 PASS [system-admin] Install Opera Browser using winget.
+[1226/1400] 87.6% | PASS 1043 FAIL 183 | 3662s | #1228 PASS [system-admin] Install Microsoft Edge using winget.
+[1227/1400] 87.6% | PASS 1044 FAIL 183 | 3662s | #1225 PASS [system-admin] Install KeePassXC using winget.
+[1228/1400] 87.7% | PASS 1044 FAIL 184 | 3665s | #1229 FAIL [system-admin] Install OpenJDK using winget. :: got: winget install Adoptium.OpenJ17
+[1229/1400] 87.8% | PASS 1045 FAIL 184 | 3666s | #1226 PASS [system-admin] Install Brave Browser using winget.
+[1230/1400] 87.9% | PASS 1045 FAIL 185 | 3666s | #1231 FAIL [system-admin] Install Go programming language using winget. :: got: winget install go
+[1231/1400] 87.9% | PASS 1046 FAIL 185 | 3671s | #1233 PASS [system-admin] Install AWS CLI using winget.
+[1232/1400] 88.0% | PASS 1047 FAIL 185 | 3672s | #1230 PASS [system-admin] Install Rust toolchain using winget.
+[1233/1400] 88.1% | PASS 1048 FAIL 185 | 3675s | #1232 PASS [system-admin] Install Terraform using winget.
+[1234/1400] 88.1% | PASS 1049 FAIL 185 | 3675s | #1234 PASS [system-admin] Install Azure CLI using winget.
+[1235/1400] 88.2% | PASS 1050 FAIL 185 | 3690s | #1237 PASS [monitoring] Show System/Application events with Event ID 51 in PowerShell.
+[1236/1400] 88.3% | PASS 1051 FAIL 185 | 3690s | #1236 PASS [monitoring] Show System/Application events with Event ID 43 in PowerShell.
+[1237/1400] 88.4% | PASS 1052 FAIL 185 | 3697s | #1239 PASS [monitoring] Show System/Application events with Event ID 1003 in PowerShell.
+[1238/1400] 88.4% | PASS 1053 FAIL 185 | 3697s | #1235 PASS [monitoring] Show System/Application events with Event ID 42 in PowerShell.
+[1239/1400] 88.5% | PASS 1054 FAIL 185 | 3699s | #1238 PASS [monitoring] Show System/Application events with Event ID 52 in PowerShell.
+[1240/1400] 88.6% | PASS 1055 FAIL 185 | 3700s | #1242 PASS [monitoring] Show System/Application events with Event ID 1014 in PowerShell.
+[1241/1400] 88.6% | PASS 1056 FAIL 185 | 3706s | #1240 PASS [monitoring] Show System/Application events with Event ID 1004 in PowerShell.
+[1242/1400] 88.7% | PASS 1057 FAIL 185 | 3717s | #1243 PASS [monitoring] Show System/Application events with Event ID 1015 in PowerShell.
+[1243/1400] 88.8% | PASS 1058 FAIL 185 | 3718s | #1244 PASS [monitoring] Show System/Application events with Event ID 2001 in PowerShell.
+[1244/1400] 88.9% | PASS 1059 FAIL 185 | 3723s | #1245 PASS [monitoring] Show System/Application events with Event ID 2003 in PowerShell.
+[1245/1400] 88.9% | PASS 1060 FAIL 185 | 3726s | #1247 PASS [monitoring] Show System/Application events with Event ID 7035 in PowerShell.
+[1246/1400] 89.0% | PASS 1061 FAIL 185 | 3731s | #1246 PASS [monitoring] Show System/Application events with Event ID 2009 in PowerShell.
+[1247/1400] 89.1% | PASS 1062 FAIL 185 | 3735s | #1248 PASS [monitoring] Show System/Application events with Event ID 7036 in PowerShell.
+[1248/1400] 89.1% | PASS 1063 FAIL 185 | 3740s | #1249 PASS [monitoring] Show System/Application events with Event ID 7040 in PowerShell.
+[1249/1400] 89.2% | PASS 1064 FAIL 185 | 3743s | #1241 PASS [monitoring] Show System/Application events with Event ID 1005 in PowerShell.
+[1250/1400] 89.3% | PASS 1065 FAIL 185 | 3752s | #1250 PASS [monitoring] Show System/Application events with Event ID 7041 in PowerShell.
+[1251/1400] 89.4% | PASS 1066 FAIL 185 | 3754s | #1251 PASS [monitoring] Show System/Application events with Event ID 7042 in PowerShell.
+[1252/1400] 89.4% | PASS 1067 FAIL 185 | 3760s | #1252 PASS [monitoring] Show System/Application events with Event ID 7043 in PowerShell.
+[1253/1400] 89.5% | PASS 1068 FAIL 185 | 3764s | #1253 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 20 using Pow
+[1254/1400] 89.6% | PASS 1069 FAIL 185 | 3771s | #1254 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 69 using Pow
+[1255/1400] 89.6% | PASS 1070 FAIL 185 | 3776s | #1255 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 88 using Pow
+[1256/1400] 89.7% | PASS 1071 FAIL 185 | 3781s | #1256 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 179 using Po
+[1257/1400] 89.8% | PASS 1072 FAIL 185 | 3783s | #1257 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 389 using Po
+[1258/1400] 89.9% | PASS 1073 FAIL 185 | 3793s | #1258 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 514 using Po
+[1259/1400] 89.9% | PASS 1074 FAIL 185 | 3797s | #1259 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 587 using Po
+[1260/1400] 90.0% | PASS 1075 FAIL 185 | 3802s | #1260 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 636 using Po
+[1261/1400] 90.1% | PASS 1076 FAIL 185 | 3808s | #1261 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 993 using Po
+[1262/1400] 90.1% | PASS 1077 FAIL 185 | 3812s | #1262 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 995 using Po
+[1263/1400] 90.2% | PASS 1078 FAIL 185 | 3819s | #1264 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 1723 using P
+[1264/1400] 90.3% | PASS 1079 FAIL 185 | 3823s | #1263 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 1194 using P
+[1265/1400] 90.4% | PASS 1080 FAIL 185 | 3826s | #1265 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 2000 using P
+[1266/1400] 90.4% | PASS 1081 FAIL 185 | 3836s | #1266 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 3000 using P
+[1267/1400] 90.5% | PASS 1082 FAIL 185 | 3842s | #1267 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 3128 using P
+[1268/1400] 90.6% | PASS 1083 FAIL 185 | 3843s | #1268 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 4444 using P
+[1269/1400] 90.6% | PASS 1084 FAIL 185 | 3855s | #1270 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 5061 using P
+[1270/1400] 90.7% | PASS 1085 FAIL 185 | 3858s | #1269 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 5060 using P
+[1271/1400] 90.8% | PASS 1086 FAIL 185 | 3862s | #1273 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 6443 using P
+[1272/1400] 90.9% | PASS 1087 FAIL 185 | 3866s | #1271 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 5985 using P
+[1273/1400] 90.9% | PASS 1088 FAIL 185 | 3870s | #1272 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 5986 using P
+[1274/1400] 91.0% | PASS 1089 FAIL 185 | 3873s | #1279 PASS [security] Disable the local user account eva using PowerShell.
+[1275/1400] 91.1% | PASS 1090 FAIL 185 | 3878s | #1274 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8080 using P
+[1276/1400] 91.1% | PASS 1091 FAIL 185 | 3885s | #1275 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8888 using P
+[1277/1400] 91.2% | PASS 1092 FAIL 185 | 3888s | #1278 PASS [security] Create a new local user named eva using PowerShell.
+[1278/1400] 91.3% | PASS 1093 FAIL 185 | 3889s | #1283 PASS [security] Disable the local user account kevin using PowerShell.
+[1279/1400] 91.4% | PASS 1094 FAIL 185 | 3893s | #1276 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 9090 using P
+[1280/1400] 91.4% | PASS 1095 FAIL 185 | 3894s | #1281 PASS [security] Disable the local user account david using PowerShell.
+[1281/1400] 91.5% | PASS 1096 FAIL 185 | 3895s | #1280 PASS [security] Create a new local user named david using PowerShell.
+[1282/1400] 91.6% | PASS 1097 FAIL 185 | 3899s | #1285 PASS [security] Disable the local user account linda using PowerShell.
+[1283/1400] 91.6% | PASS 1098 FAIL 185 | 3900s | #1277 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 9100 using P
+[1284/1400] 91.7% | PASS 1099 FAIL 185 | 3904s | #1282 PASS [security] Create a new local user named kevin using PowerShell.
+[1285/1400] 91.8% | PASS 1099 FAIL 186 | 3909s | #1289 FAIL [security] Disable the local user account nina using PowerShell. :: got: net user nina /active:off
+[1286/1400] 91.9% | PASS 1100 FAIL 186 | 3911s | #1291 PASS [security] Disable the local user account omar using PowerShell.
+[1287/1400] 91.9% | PASS 1100 FAIL 187 | 3911s | #1287 FAIL [security] Disable the local user account mike using PowerShell. :: got: Remove-Item "C:\Users\mike" -Force
+[1288/1400] 92.0% | PASS 1101 FAIL 187 | 3918s | #1293 PASS [security] Disable the local user account paul using PowerShell.
+[1289/1400] 92.1% | PASS 1102 FAIL 187 | 3922s | #1295 PASS [security] Disable the local user account rita using PowerShell.
+[1290/1400] 92.1% | PASS 1103 FAIL 187 | 3922s | #1286 PASS [security] Create a new local user named mike using PowerShell.
+[1291/1400] 92.2% | PASS 1104 FAIL 187 | 3923s | #1284 PASS [security] Create a new local user named linda using PowerShell.
+[1292/1400] 92.3% | PASS 1105 FAIL 187 | 3928s | #1288 PASS [security] Create a new local user named nina using PowerShell.
+[1293/1400] 92.4% | PASS 1106 FAIL 187 | 3931s | #1290 PASS [security] Create a new local user named omar using PowerShell.
+[1294/1400] 92.4% | PASS 1107 FAIL 187 | 3936s | #1292 PASS [security] Create a new local user named paul using PowerShell.
+[1295/1400] 92.5% | PASS 1107 FAIL 188 | 3936s | #1299 FAIL [security] Disable the local user account umar using PowerShell. :: got: Remove-LocalUser -Name umar
+[1296/1400] 92.6% | PASS 1107 FAIL 189 | 3940s | #1297 FAIL [security] Disable the local user account tom using PowerShell. :: got: Remove-Item "C:\Users\tom" -Force
+[1297/1400] 92.6% | PASS 1108 FAIL 189 | 3942s | #1301 PASS [security] Disable the local user account vera using PowerShell.
+[1298/1400] 92.7% | PASS 1109 FAIL 189 | 3945s | #1294 PASS [security] Create a new local user named rita using PowerShell.
+[1299/1400] 92.8% | PASS 1110 FAIL 189 | 3951s | #1296 PASS [security] Create a new local user named tom using PowerShell.
+[1300/1400] 92.9% | PASS 1111 FAIL 189 | 3953s | #1302 PASS [network] Find which process is listening on TCP port 10000 on Windows.
+[1301/1400] 92.9% | PASS 1112 FAIL 189 | 3953s | #1303 PASS [network] Find which process is listening on TCP port 10001 on Windows.
+[1302/1400] 93.0% | PASS 1113 FAIL 189 | 3957s | #1298 PASS [security] Create a new local user named umar using PowerShell.
+[1303/1400] 93.1% | PASS 1114 FAIL 189 | 3957s | #1304 PASS [network] Find which process is listening on TCP port 12345 on Windows.
+[1304/1400] 93.1% | PASS 1115 FAIL 189 | 3960s | #1305 PASS [network] Find which process is listening on TCP port 27018 on Windows.
+[1305/1400] 93.2% | PASS 1116 FAIL 189 | 3961s | #1306 PASS [network] Find which process is listening on TCP port 5433 on Windows.
+[1306/1400] 93.3% | PASS 1117 FAIL 189 | 3964s | #1300 PASS [security] Create a new local user named vera using PowerShell.
+[1307/1400] 93.4% | PASS 1118 FAIL 189 | 3969s | #1307 PASS [network] Find which process is listening on TCP port 6378 on Windows.
+[1308/1400] 93.4% | PASS 1119 FAIL 189 | 3972s | #1309 PASS [network] Find which process is listening on TCP port 8090 on Windows.
+[1309/1400] 93.5% | PASS 1120 FAIL 189 | 3972s | #1308 PASS [network] Find which process is listening on TCP port 8001 on Windows.
+[1310/1400] 93.6% | PASS 1121 FAIL 189 | 3976s | #1310 PASS [network] Find which process is listening on TCP port 8500 on Windows.
+[1311/1400] 93.6% | PASS 1122 FAIL 189 | 3976s | #1311 PASS [network] Find which process is listening on TCP port 9092 on Windows.
+[1312/1400] 93.7% | PASS 1123 FAIL 189 | 3979s | #1312 PASS [network] Find which process is listening on TCP port 15672 on Windows.
+[1313/1400] 93.8% | PASS 1124 FAIL 189 | 3979s | #1313 PASS [network] Find which process is listening on TCP port 25672 on Windows.
+[1314/1400] 93.9% | PASS 1125 FAIL 189 | 3983s | #1314 PASS [network] Find which process is listening on TCP port 47001 on Windows.
+[1315/1400] 93.9% | PASS 1126 FAIL 189 | 3986s | #1317 PASS [network] Find which process is listening on TCP port 7 on Windows.
+[1316/1400] 94.0% | PASS 1127 FAIL 189 | 3989s | #1315 PASS [network] Find which process is listening on TCP port 50000 on Windows.
+[1317/1400] 94.1% | PASS 1128 FAIL 189 | 3989s | #1318 PASS [network] Find which process is listening on TCP port 9 on Windows.
+[1318/1400] 94.1% | PASS 1129 FAIL 189 | 3991s | #1316 PASS [network] Find which process is listening on TCP port 50001 on Windows.
+[1319/1400] 94.2% | PASS 1130 FAIL 189 | 3991s | #1319 PASS [network] Find which process is listening on TCP port 13 on Windows.
+[1320/1400] 94.3% | PASS 1131 FAIL 189 | 3996s | #1320 PASS [network] Find which process is listening on TCP port 17 on Windows.
+[1321/1400] 94.4% | PASS 1132 FAIL 189 | 3996s | #1321 PASS [network] Find which process is listening on TCP port 19 on Windows.
+[1322/1400] 94.4% | PASS 1133 FAIL 189 | 4000s | #1322 PASS [network] Find which process is listening on TCP port 37 on Windows.
+[1323/1400] 94.5% | PASS 1134 FAIL 189 | 4004s | #1323 PASS [network] Find which process is listening on TCP port 49 on Windows.
+[1324/1400] 94.6% | PASS 1135 FAIL 189 | 4006s | #1324 PASS [network] Find which process is listening on TCP port 70 on Windows.
+[1325/1400] 94.6% | PASS 1136 FAIL 189 | 4007s | #1325 PASS [network] Find which process is listening on TCP port 79 on Windows.
+[1326/1400] 94.7% | PASS 1137 FAIL 189 | 4007s | #1326 PASS [network] Find which process is listening on TCP port 98 on Windows.
+[1327/1400] 94.8% | PASS 1138 FAIL 189 | 4010s | #1327 PASS [network] Find which process is listening on TCP port 113 on Windows.
+[1328/1400] 94.9% | PASS 1139 FAIL 189 | 4014s | #1329 PASS [network] Find which process is listening on TCP port 194 on Windows.
+[1329/1400] 94.9% | PASS 1140 FAIL 189 | 4014s | #1328 PASS [network] Find which process is listening on TCP port 119 on Windows.
+[1330/1400] 95.0% | PASS 1141 FAIL 189 | 4018s | #1330 PASS [network] Find which process is listening on TCP port 220 on Windows.
+[1331/1400] 95.1% | PASS 1142 FAIL 189 | 4022s | #1331 PASS [network] Find which process is listening on TCP port 4433 on Windows.
+[1332/1400] 95.1% | PASS 1143 FAIL 189 | 4025s | #1332 PASS [network] Find which process is listening on TCP port 4505 on Windows.
+[1333/1400] 95.2% | PASS 1144 FAIL 189 | 4025s | #1334 PASS [network] Find which process is listening on TCP port 5222 on Windows.
+[1334/1400] 95.3% | PASS 1145 FAIL 189 | 4025s | #1333 PASS [network] Find which process is listening on TCP port 4506 on Windows.
+[1335/1400] 95.4% | PASS 1146 FAIL 189 | 4028s | #1335 PASS [network] Find which process is listening on TCP port 5269 on Windows.
+[1336/1400] 95.4% | PASS 1147 FAIL 189 | 4033s | #1337 PASS [network] Find which process is listening on TCP port 5355 on Windows.
+[1337/1400] 95.5% | PASS 1148 FAIL 189 | 4033s | #1336 PASS [network] Find which process is listening on TCP port 5353 on Windows.
+[1338/1400] 95.6% | PASS 1149 FAIL 189 | 4037s | #1338 PASS [network] Find which process is listening on TCP port 5601 on Windows.
+[1339/1400] 95.6% | PASS 1150 FAIL 189 | 4041s | #1339 PASS [network] Find which process is listening on TCP port 5671 on Windows.
+[1340/1400] 95.7% | PASS 1151 FAIL 189 | 4043s | #1341 PASS [network] Find which process is listening on TCP port 6667 on Windows.
+[1341/1400] 95.8% | PASS 1152 FAIL 189 | 4043s | #1342 PASS [network] Find which process is listening on TCP port 7000 on Windows.
+[1342/1400] 95.9% | PASS 1153 FAIL 189 | 4043s | #1340 PASS [network] Find which process is listening on TCP port 5984 on Windows.
+[1343/1400] 95.9% | PASS 1154 FAIL 189 | 4047s | #1343 PASS [network] Find which process is listening on TCP port 7474 on Windows.
+[1344/1400] 96.0% | PASS 1155 FAIL 189 | 4052s | #1345 PASS [network] Find which process is listening on TCP port 8123 on Windows.
+[1345/1400] 96.1% | PASS 1156 FAIL 189 | 4052s | #1344 PASS [network] Find which process is listening on TCP port 8086 on Windows.
+[1346/1400] 96.1% | PASS 1157 FAIL 189 | 4056s | #1346 PASS [network] Find which process is listening on TCP port 8444 on Windows.
+[1347/1400] 96.2% | PASS 1158 FAIL 189 | 4060s | #1347 PASS [network] Find which process is listening on TCP port 8883 on Windows.
+[1348/1400] 96.3% | PASS 1159 FAIL 189 | 4063s | #1350 PASS [network] Find which process is listening on TCP port 9091 on Windows.
+[1349/1400] 96.4% | PASS 1160 FAIL 189 | 4063s | #1348 PASS [network] Find which process is listening on TCP port 9001 on Windows.
+[1350/1400] 96.4% | PASS 1161 FAIL 189 | 4063s | #1349 PASS [network] Find which process is listening on TCP port 9042 on Windows.
+[1351/1400] 96.5% | PASS 1162 FAIL 189 | 4066s | #1351 PASS [network] Find which process is listening on TCP port 9300 on Windows.
+[1352/1400] 96.6% | PASS 1163 FAIL 189 | 4071s | #1352 PASS [network] Find which process is listening on TCP port 9418 on Windows.
+[1353/1400] 96.6% | PASS 1164 FAIL 189 | 4071s | #1353 PASS [network] Find which process is listening on TCP port 11210 on Windows.
+[1354/1400] 96.7% | PASS 1165 FAIL 189 | 4074s | #1358 PASS [system-admin] Install MongoDB Compass using winget.
+[1355/1400] 96.8% | PASS 1166 FAIL 189 | 4075s | #1357 PASS [system-admin] Install Docker Compose using winget.
+[1356/1400] 96.9% | PASS 1167 FAIL 189 | 4075s | #1354 PASS [network] Find which process is listening on TCP port 15671 on Windows.
+[1357/1400] 96.9% | PASS 1168 FAIL 189 | 4080s | #1355 PASS [network] Find which process is listening on TCP port 27015 on Windows.
+[1358/1400] 97.0% | PASS 1169 FAIL 189 | 4080s | #1361 PASS [system-admin] Install Insomnia using winget.
+[1359/1400] 97.1% | PASS 1170 FAIL 189 | 4082s | #1356 PASS [network] Find which process is listening on TCP port 28017 on Windows.
+[1360/1400] 97.1% | PASS 1171 FAIL 189 | 4082s | #1359 PASS [system-admin] Install DBeaver using winget.
+[1361/1400] 97.2% | PASS 1172 FAIL 189 | 4083s | #1360 PASS [system-admin] Install Postman using winget.
+[1362/1400] 97.3% | PASS 1173 FAIL 189 | 4089s | #1362 PASS [system-admin] Install Sublime Text using winget.
+[1363/1400] 97.4% | PASS 1174 FAIL 189 | 4089s | #1364 PASS [system-admin] Install PyCharm using winget.
+[1364/1400] 97.4% | PASS 1175 FAIL 189 | 4091s | #1363 PASS [system-admin] Install JetBrains IntelliJ IDEA using winget.
+[1365/1400] 97.5% | PASS 1175 FAIL 190 | 4091s | #1365 FAIL [system-admin] Install Android Studio using winget. :: got: winget install Android.Studio
+[1366/1400] 97.6% | PASS 1176 FAIL 190 | 4091s | #1366 PASS [system-admin] Install Unity Hub using winget.
+[1367/1400] 97.6% | PASS 1177 FAIL 190 | 4092s | #1367 PASS [system-admin] Install Blender using winget.
+[1368/1400] 97.7% | PASS 1178 FAIL 190 | 4095s | #1368 PASS [system-admin] Install GIMP using winget.
+[1369/1400] 97.8% | PASS 1179 FAIL 190 | 4099s | #1369 PASS [system-admin] Install Inkscape using winget.
+[1370/1400] 97.9% | PASS 1180 FAIL 190 | 4099s | #1371 PASS [system-admin] Install Audacity using winget.
+[1371/1400] 97.9% | PASS 1181 FAIL 190 | 4101s | #1375 PASS [system-admin] Install Transmission using winget.
+[1372/1400] 98.0% | PASS 1182 FAIL 190 | 4103s | #1374 PASS [system-admin] Install qBittorrent using winget.
+[1373/1400] 98.1% | PASS 1183 FAIL 190 | 4105s | #1373 PASS [system-admin] Install HandBrake using winget.
+[1374/1400] 98.1% | PASS 1184 FAIL 190 | 4107s | #1372 PASS [system-admin] Install OBS Studio using winget.
+[1375/1400] 98.2% | PASS 1185 FAIL 190 | 4111s | #1370 PASS [system-admin] Install LibreOffice using winget.
+[1376/1400] 98.3% | PASS 1186 FAIL 190 | 4123s | #1376 PASS [system-admin] Install Calibre using winget.
+[1377/1400] 98.4% | PASS 1187 FAIL 190 | 4137s | #1377 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 139 using Po
+[1378/1400] 98.4% | PASS 1188 FAIL 190 | 4142s | #1378 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 427 using Po
+[1379/1400] 98.5% | PASS 1189 FAIL 190 | 4142s | #1379 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 548 using Po
+[1380/1400] 98.6% | PASS 1190 FAIL 190 | 4147s | #1380 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 631 using Po
+[1381/1400] 98.6% | PASS 1191 FAIL 190 | 4148s | #1381 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 1433 using P
+[1382/1400] 98.7% | PASS 1192 FAIL 190 | 4152s | #1382 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 1521 using P
+[1383/1400] 98.8% | PASS 1193 FAIL 190 | 4158s | #1383 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 3306 using P
+[1384/1400] 98.9% | PASS 1194 FAIL 190 | 4161s | #1384 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 3389 using P
+[1385/1400] 98.9% | PASS 1195 FAIL 190 | 4179s | #1385 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 4443 using P
+[1386/1400] 99.0% | PASS 1196 FAIL 190 | 4188s | #1388 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 5900 using P
+[1387/1400] 99.1% | PASS 1197 FAIL 190 | 4189s | #1387 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 5672 using P
+[1388/1400] 99.1% | PASS 1198 FAIL 190 | 4194s | #1386 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 5432 using P
+[1389/1400] 99.2% | PASS 1199 FAIL 190 | 4201s | #1390 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8008 using P
+[1390/1400] 99.3% | PASS 1200 FAIL 190 | 4201s | #1389 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 6379 using P
+[1391/1400] 99.4% | PASS 1201 FAIL 190 | 4208s | #1391 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8020 using P
+[1392/1400] 99.4% | PASS 1202 FAIL 190 | 4215s | #1392 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 8443 using P
+[1393/1400] 99.5% | PASS 1203 FAIL 190 | 4223s | #1399 PASS [network] Find which process is listening on TCP port 5050 on Windows.
+[1394/1400] 99.6% | PASS 1204 FAIL 190 | 4226s | #1400 PASS [network] Find which process is listening on TCP port 6060 on Windows.
+[1395/1400] 99.6% | PASS 1205 FAIL 190 | 4228s | #1393 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 9000 using P
+[1396/1400] 99.7% | PASS 1206 FAIL 190 | 4231s | #1394 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 9200 using P
+[1397/1400] 99.8% | PASS 1207 FAIL 190 | 4231s | #1395 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 9300 using P
+[1398/1400] 99.9% | PASS 1208 FAIL 190 | 4232s | #1397 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 11211 using 
+[1399/1400] 99.9% | PASS 1209 FAIL 190 | 4232s | #1396 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 9418 using P
+[1400/1400] 100.0% | PASS 1210 FAIL 190 | 4233s | #1398 PASS [network] Create an inbound Windows Firewall rule allowing TCP port 27017 using 

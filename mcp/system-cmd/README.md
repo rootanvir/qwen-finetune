@@ -1,4 +1,4 @@
-# windows-cmd MCP Server
+# system-cmd MCP Server
 
 `server.mjs` is a self-contained Model Context Protocol (MCP) server for LM Studio. It uses Node.js built-ins only and speaks newline-delimited JSON-RPC 2.0 over stdio.
 
@@ -11,11 +11,11 @@
 
 ```powershell
 # Start the stdio server (waits for JSON-RPC lines; Ctrl+C to stop)
-& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\system-cmd\server.mjs'
 
 # Test the critical-command classifier without starting the server
-& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs' --check-critical 'Get-Date'
-& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\windows-cmd\server.mjs' --check-critical 'Remove-Item C:\temp\x.txt'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\system-cmd\server.mjs' --check-critical 'Get-Date'
+& 'C:\Program Files\nodejs\node.exe' 'D:\qwen-finetune\mcp\system-cmd\server.mjs' --check-critical 'Remove-Item C:\temp\x.txt'
 ```
 
 Example LM Studio `mcp.json` entry:
@@ -23,9 +23,9 @@ Example LM Studio `mcp.json` entry:
 ```json
 {
   "mcpServers": {
-    "windows-cmd": {
+    "system-cmd": {
       "command": "C:\\Program Files\\nodejs\\node.exe",
-      "args": ["D:\\qwen-finetune\\mcp\\windows-cmd\\server.mjs"]
+      "args": ["D:\\qwen-finetune\\mcp\\system-cmd\\server.mjs"]
     }
   }
 }
