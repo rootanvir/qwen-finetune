@@ -1,0 +1,420 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "get_system_info",
+   "description": "OS/build, architecture, hostname, user, uptime, CPU, RAM, drives, GPU.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_disk_health",
+   "description": "Physical disks and volumes with health, status, size, free space.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_processes",
+   "description": "Top processes by memory (PID, MB, name).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "How many processes (1-50, default 10)."
+     }
+    }
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_services",
+   "description": "List Windows services with status and start type.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "filter": {
+      "type": "string",
+      "description": "Optional name/display-name substring filter."
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "running",
+       "stopped",
+       "all"
+      ],
+      "default": "running",
+      "description": "Service status filter (default running)."
+     },
+     "max": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 30,
+      "description": "Max rows (1-100, default 30)."
+     }
+    }
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_event_logs",
+   "description": "Recent Error/Critical events from System and Application logs.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10,
+      "description": "How many events (1-50, default 10)."
+     }
+    }
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_network_info",
+   "description": "Active adapters, IP, gateway, DNS, DHCP, and listening TCP ports with PID/process.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_firewall_rules",
+   "description": "Firewall rules summary (name, direction, action, enabled, port), max 50.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Optional display-name substring filter."
+     }
+    }
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_installed_apps",
+   "description": "Installed programs from registry uninstall keys (name + version, max 80).",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_hotfixes",
+   "description": "Installed Windows updates/hotfixes, newest first (max 30).",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_startup_items",
+   "description": "Auto-start programs from Run/RunOnce registry keys and startup folders.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_scheduled_tasks",
+   "description": "Scheduled tasks with state, last run time, and last result (max 40).",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "search_files",
+   "description": "Search files by name pattern under a folder (max depth 2, max 30 results, read-only).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "path": {
+      "type": "string",
+      "description": "Folder to search, e.g. C:\\Users\\me\\Downloads."
+     },
+     "pattern": {
+      "type": "string",
+      "description": "File-name wildcard pattern, e.g. *.log or report*.docx."
+     }
+    },
+    "required": [
+     "path",
+     "pattern"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "read_file_text",
+   "description": "Read a text file, up to the first 200 lines.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "path": {
+      "type": "string",
+      "description": "Full path of the text file to read."
+     }
+    },
+    "required": [
+     "path"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_restore_points",
+   "description": "List System Restore points.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_recent_changes",
+   "description": "Apps installed/modified in the last 14 days plus recent updates.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_problem_devices",
+   "description": "PnP devices with Status Error or Unknown (class, name, status, instance ID).",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_defender_status",
+   "description": "Microsoft Defender AV status, signature age, real-time protection, last scans.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_bitlocker_status",
+   "description": "BitLocker volume protection, status, and encryption percent.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_printers",
+   "description": "Printers (status, port, shared) and their print jobs.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_audio_devices",
+   "description": "Sound devices and PnP audio devices with status.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_wifi_profiles",
+   "description": "Saved Wi-Fi profiles (including saved passwords when elevated) and current Wi-Fi connection details.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_proxy_settings",
+   "description": "WinINET proxy registry values, WinHTTP proxy, and proxy env vars.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_hosts_file",
+   "description": "Show the hosts file (first 80 lines) and active entry count.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_minidumps",
+   "description": "List crash dumps (Minidump folder and MEMORY.DMP).",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_smart_status",
+   "description": "SMART/storage reliability counters and health for physical disks (best effort).",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_battery_health",
+   "description": "Battery health summary via powercfg battery report if a battery is present.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_env_summary",
+   "description": "PATH, TEMP, user profile, PowerShell version, execution policy.",
+   "parameters": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "run_command",
+   "description": "Run ANY PowerShell or cmd command. Leave elevated false for normal commands; use elevated true only if a command truly needs Administrator. Critical commands show a Yes/No popup. Ask the user in chat before any critical or irreversible action if you are unsure.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "command": {
+      "type": "string",
+      "description": "Exact command text to run."
+     },
+     "shell": {
+      "type": "string",
+      "enum": [
+       "powershell",
+       "cmd"
+      ],
+      "default": "powershell",
+      "description": "powershell (default) or cmd."
+     },
+     "timeout_seconds": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 900,
+      "default": 120,
+      "description": "Timeout in seconds (1-900, default 120)."
+     },
+     "elevated": {
+      "type": "boolean",
+      "default": false,
+      "description": "Run as administrator via UAC. Leave false for normal commands; ignored when LM Studio is already running as Administrator."
+     }
+    },
+    "required": [
+     "command"
+    ]
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "create_restore_point",
+   "description": "Create a System Restore point (Checkpoint-Computer). Asks via Yes/No popup, then UAC. Ask the user in chat before any critical or irreversible action if you are unsure.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "description": {
+      "type": "string",
+      "default": "Before LM Studio fix",
+      "description": "Restore point description."
+     }
+    }
+   }
+  }
+ }
+]

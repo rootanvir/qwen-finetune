@@ -3,6 +3,7 @@
 # Env options:
 #   USE_4BIT=1   -> use 4-bit QLoRA (fallback if 16-bit LoRA OOMs on 16 GB T4; Unsloth notes Qwen3.5 prefers 16-bit)
 #   SAVE_GGUF=1  -> also export GGUF q4_k_m (slower on Kaggle CPU)
+import json
 import os
 from pathlib import Path
 
@@ -34,9 +35,12 @@ OUT_DIR = Path(os.environ.get("OUT_DIR", "/kaggle/working/finetuned"))
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 MODEL_NAME = os.environ.get("MODEL_NAME", "DreamFast/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive-Safetensor-Benchmark")
-USE_4BIT = os.environ.get("USE_4BIT", "0") == "1"
+# Training rows include the live "# Tools" block (~2.3k tokens) plus the trajectory,
+# so MAX_SEQ_LENGTH must be ~3072 to avoid truncating tool rows. That length needs
+# QLoRA on a 16 GB T4; set USE_4BIT=0 only on a bigger GPU.
+USE_4BIT = os.environ.get("USE_4BIT", "1") == "1"
 SAVE_GGUF = os.environ.get("SAVE_GGUF", "0") == "1"
-MAX_SEQ_LENGTH = int(os.environ.get("MAX_SEQ_LENGTH", "1024"))
+MAX_SEQ_LENGTH = int(os.environ.get("MAX_SEQ_LENGTH", "3072"))
 
 # ----------------------------- model -----------------------------
 model, tokenizer = FastLanguageModel.from_pretrained(
@@ -60,10 +64,19 @@ model = FastLanguageModel.get_peft_model(
 )
 
 # ----------------------------- dataset -----------------------------
-# Files are JSONL with a "messages" column: [system, user, assistant]
+# Files are JSONL with a "messages" column: [system, user, assistant, ...].
+# IMPORTANT: pass the same tool schemas LM Studio sends at inference so the
+# model is trained with the exact "# Tools" system block it will see live.
+TOOLS_PATH = DATASET_DIR / "tools.json"
+TOOLS = json.loads(TOOLS_PATH.read_text(encoding="utf-8")) if TOOLS_PATH.exists() else None
+print("Training with tool schemas:", len(TOOLS) if TOOLS else 0, flush=True)
+
 def to_text(example):
+    # Tool-use trajectories are trained with the exact "# Tools" block LM Studio
+    # injects; plain QA rows stay short so training keeps a fast average sequence length.
+    has_tool = any(m.get("role") == "tool" for m in example["messages"])
     example["text"] = tokenizer.apply_chat_template(
-        example["messages"], tokenize=False, add_generation_prompt=False
+        example["messages"], tools=TOOLS if has_tool else None, tokenize=False, add_generation_prompt=False
     )
     return example
 

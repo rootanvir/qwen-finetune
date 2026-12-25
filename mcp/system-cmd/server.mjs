@@ -4,7 +4,7 @@
 // Read-only convenience tools use validated parameters passed via environment
 // variables to PowerShell; run_command and create_restore_point are unrestricted.
 
-import { spawn } from 'node:child_process';
+import { spawn, execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -24,6 +24,25 @@ const MAX_READ_OUTPUT = 4000;
 const MAX_CMD_OUTPUT = 8000;
 const READ_TIMEOUT_MS = 30000;
 const CONFIRM_TITLE = 'LM Studio wants to run a critical command';
+
+// If LM Studio itself was started as Administrator, this MCP server inherits
+// the elevated token. Detect that once so elevated:true calls run directly
+// instead of launching a new UAC prompt for every command.
+function detectElevated() {
+  if (process.platform !== 'win32') return false;
+  try {
+    const out = execFileSync(
+      PS_EXE,
+      ['-NoProfile', '-NonInteractive', '-Command',
+        "([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)"],
+      { encoding: 'utf8', timeout: 10000, windowsHide: true }
+    );
+    return /^true$/i.test(String(out).trim());
+  } catch {
+    return false;
+  }
+}
+const CURRENTLY_ELEVATED = detectElevated();
 
 const PS_PREFIX = [
   "$ErrorActionPreference = 'Continue'",
@@ -1081,7 +1100,14 @@ foreach ($line in ($profilesRaw -split '\r?\n')) {
 $profiles = @($profiles | Select-Object -Unique)
 if ($profiles.Count -gt 0) {
   Write-Output ("Saved Wi-Fi profiles ({0}):" -f $profiles.Count)
-  foreach ($p in $profiles) { Write-Output ("- {0}" -f $p) }
+  foreach ($p in $profiles) {
+    Write-Output ("- {0}" -f $p)
+    $detail = [string](& netsh.exe wlan show profile "name=$p" key=clear 2>$null | Out-String)
+    $keyContent = ''
+    if ($detail -match '(?im)^\s*Key Content\s*:\s*(.*?)\s*$') { $keyContent = $Matches[1].Trim() }
+    if ($keyContent) { Write-Output ("  Password: {0}" -f $keyContent) }
+    else { Write-Output '  Password: not available (Administrator/elevated rights may be required)' }
+  }
 } else {
   $trim = $profilesRaw.Trim()
   if ($trim) { Write-Output 'Saved Wi-Fi profiles (raw netsh output):'; Write-Output $trim }
@@ -1463,7 +1489,7 @@ const READ_TOOL_DEFS = [
   },
   {
     name: 'get_wifi_profiles',
-    description: 'Saved Wi-Fi profiles and current Wi-Fi connection details.',
+    description: 'Saved Wi-Fi profiles (including saved passwords when elevated) and current Wi-Fi connection details.',
     inputSchema: noArgsSchema,
     prepare: () => ({ env: {}, script: SCRIPT_WIFI_PROFILES })
   },
@@ -1513,14 +1539,14 @@ const TOOL_DEFINITIONS = [
   ...READ_TOOL_DEFS.map((t) => ({ name: t.name, description: t.description, inputSchema: t.inputSchema })),
   {
     name: 'run_command',
-    description: 'Run ANY PowerShell or cmd command. Critical commands show a Yes/No popup. Ask the user in chat before any critical or irreversible action if you are unsure.',
+    description: 'Run ANY PowerShell or cmd command. Leave elevated false for normal commands; use elevated true only if a command truly needs Administrator. Critical commands show a Yes/No popup. Ask the user in chat before any critical or irreversible action if you are unsure.',
     inputSchema: {
       type: 'object',
       properties: {
         command: { type: 'string', description: 'Exact command text to run.' },
         shell: { type: 'string', enum: ['powershell', 'cmd'], default: 'powershell', description: 'powershell (default) or cmd.' },
         timeout_seconds: { type: 'integer', minimum: 1, maximum: 900, default: 120, description: 'Timeout in seconds (1-900, default 120).' },
-        elevated: { type: 'boolean', default: false, description: 'Run as administrator via UAC (Start-Process -Verb RunAs).' }
+        elevated: { type: 'boolean', default: false, description: 'Run as administrator via UAC. Leave false for normal commands; ignored when LM Studio is already running as Administrator.' }
       },
       required: ['command']
     }
@@ -1587,7 +1613,10 @@ async function handleRunCommand(args) {
   }
 
   const timeoutSeconds = intArg(args.timeout_seconds, 120, 1, 900);
-  const elevated = boolArg(args.elevated, 'elevated', false);
+  const requestedElevated = boolArg(args.elevated, 'elevated', false);
+  // When LM Studio is already running as Administrator, do not spawn another
+  // RunAs process (which causes a UAC prompt on every elevated request).
+  const elevated = requestedElevated && !CURRENTLY_ELEVATED;
   const critical = needsConfirmation(commandText);
 
   if (critical) {

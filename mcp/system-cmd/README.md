@@ -63,7 +63,7 @@ All convenience-tool parameters are validated and passed to PowerShell through e
 | `get_bitlocker_status` | BitLocker volume protection, status, encryption % (requires admin) |
 | `get_printers` | Printers (status, port, shared) + active jobs |
 | `get_audio_devices` | Win32_SoundDevice + PnP AudioEndpoint/MEDIA/Sound devices with status |
-| `get_wifi_profiles` | Saved Wi-Fi profiles + current connection (from `netsh wlan`) |
+| `get_wifi_profiles` | Saved Wi-Fi profiles + saved password/Key Content (when elevated) + current connection (from `netsh wlan`) |
 | `get_proxy_settings` | WinINET registry proxy values, WinHTTP proxy, proxy env vars |
 | `get_hosts_file` | Hosts file first 80 lines + active entry count |
 | `get_minidumps` | `C:\Windows\Minidump` files and `C:\Windows\MEMORY.DMP` if present |
@@ -79,7 +79,8 @@ Parameters: `command` (required), `shell` (`powershell` default, or `cmd`), `tim
 
 - No allowlist, denylist, or flag blocking.
 - Non-elevated commands run directly as the current user in a temp script under `logs\tmp`.
-- `elevated: true` runs through `Start-Process -Verb RunAs` (UAC prompt). Output/exit code are captured via temp files by an elevated helper script.
+- `elevated: true` runs through `Start-Process -Verb RunAs` (UAC prompt) when LM Studio is not elevated. Output/exit code are captured via temp files by an elevated helper script.
+- **One-time UAC option:** launch LM Studio once as Administrator with `scripts\start-lmstudio-admin.cmd`. The MCP server inherits the elevated token, so `elevated: true` commands run directly without per-call UAC prompts.
 - Critical commands trigger a native **Yes/No** confirmation dialog **before** execution (title: `LM Studio wants to run a critical command`; default button: No; TopMost). If declined or the dialog cannot be shown: `Cancelled by user. Command was not run.`
 
 ### `create_restore_point`

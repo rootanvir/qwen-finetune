@@ -1,6 +1,6 @@
 {
-  "total": 1859,
-  "train": 1766,
+  "total": 2144,
+  "train": 2051,
   "val": 93,
   "from_1400_pass": 1210,
   "from_1400_manual_audit": 24,
@@ -31,5 +31,8 @@
     "recovery": 31,
     "win-more": 14
   },
-  "sha256_train": "14c00a349bf46591943f3bdb3c86c35f0a9afea8eedc41d91a04db2cb8a815a3"
+  "sha256_train": "e5dec611d6f766411f873c6b8a6711dd063eae9e71282f47f7ca7758db4357f0",
+  "tool_use_unique": 95,
+  "tool_use_train_rows": 285,
+  "tool_use_examples": 95
 }

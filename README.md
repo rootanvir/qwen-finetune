@@ -70,7 +70,7 @@ If you clone the repository to another folder, update the path in `args` (and th
 
 ### 2. Restart LM Studio and enable tools
 
-1. Quit LM Studio completely (including the tray icon) and reopen it so `mcp.json` reloads.
+1. For **one UAC prompt per session** (no per-command UAC), launch LM Studio with `scripts\start-lmstudio-admin.cmd` (Desktop shortcut: **LM Studio (Admin)**). If launching normally, quit LM Studio completely (including the tray icon) and reopen it so `mcp.json` reloads.
 2. Open the **MCP panel** and confirm **system-cmd** is listed and enabled/connected.
 3. Open a chat with **Qwen3.5-4B-Uncensored** and switch on the **tools / MCP toggle** for that chat.
 4. Paste `docs/guides/LMSTUDIO-SYSTEM-PROMPT.md` into the chat or preset **System Prompt**.

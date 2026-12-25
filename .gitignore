@@ -24,3 +24,9 @@ Desktop.ini
 # Local model artifacts (not committed)
 model-out/
 *.gguf
+
+# Local conversion / training tools (recreated on demand)
+llama.cpp/
+llama_tools/
+.venv/
+model-out/
